@@ -1,0 +1,52 @@
+{
+  "bootstrapComplete": true,
+  "jobs": {
+    "bdgovtjob-10614": {
+      "lastClosingDateNotified": "2026-12-10",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-14115": {
+      "lastClosingDateNotified": "2026-12-22",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-4336": {
+      "lastClosingDateNotified": "2026-12-23",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-8252": {
+      "lastClosingDateNotified": "2026-12-23",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-25098": {
+      "lastClosingDateNotified": "2026-12-26",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-14406": {
+      "lastClosingDateNotified": "2026-12-27",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-8476": {
+      "lastClosingDateNotified": "2026-12-30",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "teletalk-848-2027-01-05": {
+      "lastClosingDateNotified": "2027-01-05",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "teletalk-1187-2027-01-08": {
+      "lastClosingDateNotified": "2027-01-08",
+      "newSentAt": "2026-12-09T17:30:34.701Z"
+    }
+  },
+  "recentLogs": [
+    {
+      "timestamp": "2026-12-09T17:30:34.701Z",
+      "type": "bootstrap",
+      "jobId": "bootstrap",
+      "title": "Activated with 9 active circulars",
+      "closingDate": null,
+      "provider": "ntfy",
+      "status": "sent"
+    }
+  ]
+}

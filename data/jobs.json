@@ -182,7 +182,7 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-14115",
@@ -238,7 +238,7 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-4336",
@@ -341,7 +341,7 @@
       "teletalk"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-8252",
@@ -458,7 +458,7 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-25098",
@@ -504,7 +504,7 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-14406",
@@ -592,7 +592,7 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-8476",
@@ -651,7 +651,78 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
+  },
+  {
+    "id": "teletalk-848-2027-01-05",
+    "title": "Bangladesh Competition Commission(CCB) Job Circular (2 posts)",
+    "organization": "Bangladesh Competition Commission(CCB)",
+    "grades": [
+      9
+    ],
+    "matchingPosts": [
+      {
+        "title": "Assistant Director (Research) (সহকারী পরিচালক (গবেষণা))",
+        "grade": 9,
+        "vacancies": "01",
+        "ageLimit": "18-32 years"
+      },
+      {
+        "title": "Assistant Director (সহকারী পরিচালক)",
+        "grade": 9,
+        "vacancies": "02",
+        "ageLimit": "18-32 years"
+      }
+    ],
+    "totalVacancies": "3",
+    "publishedDate": "2026-12-14",
+    "closingDate": "2027-01-05",
+    "applyUrl": "https://ccb.teletalk.com.bd/",
+    "circularUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796798511210.pdf",
+    "pdfUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796798511210.pdf",
+    "additionalInfo": {
+      "ageLimit": "18-32 years",
+      "applyMethod": "Online (Teletalk)",
+      "notes": "Memo: 26.12.0000.104.11.020.26-498"
+    },
+    "sources": [
+      "teletalk"
+    ],
+    "firstSeenAt": "2026-12-09T17:30:34.701Z",
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
+  },
+  {
+    "id": "teletalk-1187-2027-01-08",
+    "title": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG) Job Circular (1 post)",
+    "titleBn": "রেঞ্জ ডিআইজির কার্যালয় চট্টগ্রাম",
+    "organization": "Office of the Range Deputy Inspector General (DIG) , Chattogram(DIGCTG)",
+    "grades": [
+      9
+    ],
+    "matchingPosts": [
+      {
+        "title": "Office Assistant Cum Computer Typist (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
+        "grade": 9,
+        "vacancies": "04",
+        "ageLimit": "18-32 years"
+      }
+    ],
+    "totalVacancies": "4",
+    "publishedDate": "2026-12-09",
+    "closingDate": "2027-01-08",
+    "applyUrl": "https://digctg.teletalk.com.bd/",
+    "circularUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796720783690.pdf",
+    "pdfUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796720783690.pdf",
+    "additionalInfo": {
+      "ageLimit": "18-32 years",
+      "applyMethod": "Online (Teletalk)",
+      "notes": "Memo: Prosha/02-2026/13712"
+    },
+    "sources": [
+      "teletalk"
+    ],
+    "firstSeenAt": "2026-12-09T17:30:34.701Z",
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   },
   {
     "id": "bdgovtjob-5051",
@@ -710,6 +781,6 @@
       "bdgovtjob"
     ],
     "firstSeenAt": "2026-12-09T16:05:52.141Z",
-    "lastSeenAt": "2026-12-09T16:05:52.141Z"
+    "lastSeenAt": "2026-12-09T17:30:34.701Z"
   }
 ]
