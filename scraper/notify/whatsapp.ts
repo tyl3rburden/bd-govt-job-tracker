@@ -285,15 +285,34 @@ async function sendViaMetaCloudApi(
   }
 }
 
-async function sendViaNtfy(topic: string, title: string, message: string): Promise<void> {
+async function sendViaNtfy(
+  topic: string,
+  title: string,
+  message: string,
+  clickUrl?: string
+): Promise<void> {
+  // Node fetch requires HTTP headers to be ISO-8859-1 safe; encode UTF-8 title per RFC 2047 (supported by ntfy)
+  const safeTitle = /[^\x20-\x7e]/.test(title)
+    ? `=?UTF-8?B?${Buffer.from(title, 'utf-8').toString('base64')}?=`
+    : title;
+
+  // Convert WhatsApp *bold* markers to standard Markdown **bold** for ntfy mobile app
+  const mdBody = message.replace(/(^|\s)\*([^*\n]+)\*/g, '$1**$2**');
+
+  const headers: Record<string, string> = {
+    Title: safeTitle,
+    Priority: 'high',
+    Tags: 'briefcase,bangladesh',
+    Markdown: 'yes',
+  };
+  if (clickUrl && /^https?:\/\//i.test(clickUrl)) {
+    headers.Click = clickUrl;
+  }
+
   const res = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
     method: 'POST',
-    headers: {
-      Title: title,
-      Priority: 'high',
-      Tags: 'briefcase,bangladesh',
-    },
-    body: message,
+    headers,
+    body: mdBody,
   });
   if (!res.ok) {
     throw new Error(`ntfy.sh HTTP ${res.status}`);
@@ -309,7 +328,8 @@ export interface SendResult {
 export async function deliverWhatsAppMessage(
   message: string,
   shortTitle: string,
-  env: NotificationEnv
+  env: NotificationEnv,
+  clickUrl?: string
 ): Promise<SendResult> {
   if (env.dryRun) {
     return { ok: true, provider: 'dry_run' };
@@ -345,7 +365,7 @@ export async function deliverWhatsAppMessage(
   // 3. Optional backup: ntfy.sh push notification if WhatsApp failed or wasn't configured
   if (env.ntfyTopic) {
     try {
-      await sendViaNtfy(env.ntfyTopic, shortTitle, message);
+      await sendViaNtfy(env.ntfyTopic, shortTitle, message, clickUrl ?? env.dashboardUrl);
       return { ok: true, provider: 'ntfy' };
     } catch (err) {
       const ntfyErr = err instanceof Error ? err.message : String(err);

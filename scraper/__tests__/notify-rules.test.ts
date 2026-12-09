@@ -1,7 +1,11 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import type { JobCircular, PersistedState } from '../../shared/types.js';
 import { evaluateNotifications, markNotificationSent } from '../notify/rules.js';
-import { formatJobAlertMessage, splitMessageChunks } from '../notify/whatsapp.js';
+import {
+  deliverWhatsAppMessage,
+  formatJobAlertMessage,
+  splitMessageChunks,
+} from '../notify/whatsapp.js';
 
 function makeJob(overrides: Partial<JobCircular> = {}): JobCircular {
   return {
@@ -125,5 +129,27 @@ describe('notification rules & message formatting', () => {
       expect(c.length).toBeLessThanOrEqual(300);
     }
     expect(chunks.join('\n')).toBe(longMsg);
+  });
+
+  it('encodes Bengali titles safely for ntfy.sh HTTP headers and converts bold markdown', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(new Response('ok', { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+    try {
+      const res = await deliverWhatsAppMessage(
+        '🆕 *NEW*\n🏛️ *Org:* জাতীয় নিরাপত্তা গোয়েন্দা',
+        'new: জাতীয় নিরাপত্তা গোয়েন্দা',
+        { ntfyTopic: 'test-topic-910' },
+        'https://ndr.teletalk.com.bd'
+      );
+      expect(res).toEqual({ ok: true, provider: 'ntfy' });
+      const [, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+      const headers = init.headers as Record<string, string>;
+      expect(headers.Title).toMatch(/^=\?UTF-8\?B\?/);
+      expect(headers.Click).toBe('https://ndr.teletalk.com.bd');
+      expect(headers.Markdown).toBe('yes');
+      expect(init.body).toContain('**NEW**');
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });

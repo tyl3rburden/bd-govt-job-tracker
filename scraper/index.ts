@@ -175,7 +175,8 @@ async function main(): Promise<void> {
       const res = await deliverWhatsAppMessage(
         summaryMsg,
         'BD Govt Job Tracker Activated',
-        env
+        env,
+        env.dashboardUrl
       );
       newLogs.push({
         timestamp: nowIso,
@@ -208,7 +209,8 @@ async function main(): Promise<void> {
       const res = await deliverWhatsAppMessage(
         msg,
         `${alert.type}: ${alert.job.organization}`,
-        env
+        env,
+        alert.job.applyUrl ?? alert.job.circularUrl
       );
       newLogs.push({
         timestamp: nowIso,
