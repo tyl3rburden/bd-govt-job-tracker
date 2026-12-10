@@ -1,17 +1,17 @@
 {
   "meta": {
-    "lastRunAt": "2026-12-09T17:30:34.701Z",
-    "lastRunBst": "09 Dec 2026, 11:30 pm BST",
+    "lastRunAt": "2026-12-10T05:20:29.538Z",
+    "lastRunBst": "10 Dec 2026, 11:20 am BST",
     "sourceStatus": {
       "bdgovtjob": {
         "ok": true,
         "fetched": 30,
-        "matched": 9
+        "matched": 8
       },
       "teletalk": {
         "ok": true,
-        "fetched": 388,
-        "matched": 3
+        "fetched": 395,
+        "matched": 4
       },
       "bpsc": {
         "ok": true,
@@ -19,10 +19,28 @@
         "matched": 0
       }
     },
-    "totalActive": 9,
-    "totalStored": 10,
-    "notificationsSentThisRun": 1,
+    "totalActive": 10,
+    "totalStored": 11,
+    "notificationsSentThisRun": 2,
     "recentLogs": [
+      {
+        "timestamp": "2026-12-10T05:20:29.538Z",
+        "type": "remind_2d",
+        "jobId": "bdgovtjob-10614",
+        "title": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+        "closingDate": "2026-12-10",
+        "provider": "ntfy",
+        "status": "sent"
+      },
+      {
+        "timestamp": "2026-12-10T05:20:29.538Z",
+        "type": "new",
+        "jobId": "bdgovtjob-20913",
+        "title": "বাংলাদেশ প্রতিযোগিতা কমিশন",
+        "closingDate": "2026-12-21",
+        "provider": "ntfy",
+        "status": "sent"
+      },
       {
         "timestamp": "2026-12-09T17:30:34.701Z",
         "type": "bootstrap",
@@ -218,7 +236,75 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+    },
+    {
+      "id": "bdgovtjob-20913",
+      "title": "১৩ পদে বাংলাদেশ প্রতিযোগিতা কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ CCB Job Circular 2026",
+      "titleBn": "১৩ পদে বাংলাদেশ প্রতিযোগিতা কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ CCB Job Circular 2026",
+      "organization": "বাংলাদেশ প্রতিযোগিতা কমিশন",
+      "grades": [
+        9
+      ],
+      "matchingPosts": [
+        {
+          "title": "সহকারী পরিচালক",
+          "grade": 9,
+          "vacancies": "২টি",
+          "salaryScale": "৯ম গ্রেড (৪৪,০০০ – ১,০৫,৯০০/-)",
+          "qualification": "(ক) কোনো স্বীকৃত বিশ্ববিদ্যালয় হতে অর্থনীতি, আইন বা বাণিজ্য অনুষদের যে কোনো বিষয়ে: (অ) প্রথম শ্রেণি বা সমমানের সিজিপিএতে স্নাতকোত্তর বা সমমানের ডিগ্রি; অথবা (আ) অন্যূন দ্বিতীয় শ্রেণি বা সমমানের সিজিপিএতে স্নাতক (সম্মান) সহ অন্যূন দ্বিতীয় শ্রেণি বা সমমানের সিজিপিএতে স্নাতকোত্তর বা সমমানের ডিগ্রি; এবং (খ) শিক্ষাজীবনের কোনো স্তরে তৃতীয় শ্রেণি বা বিভাগ বা সমমানের সিজিপিএ বা জিপিএ গ্রহণযোগ্য নয়।"
+        },
+        {
+          "title": "সহকারী পরিচালক (গবেষণা)",
+          "grade": 9,
+          "vacancies": "১টি",
+          "salaryScale": "৯ম গ্রেড (৪৪,০০০ – ১,০৫,৯০০/-)",
+          "qualification": "(ক) কোনো স্বীকৃত বিশ্ববিদ্যালয় হতে অর্থনীতি, আইন, পরিসংখ্যান বা বাণিজ্য অনুষদের যে কোনো বিষয়ে: (অ) প্রথম শ্রেণি বা সমমানের সিজিপিএতে স্নাতকোত্তর বা সমমানের ডিগ্রি; অথবা (আ) অন্যূন দ্বিতীয় শ্রেণি বা সমমানের সিজিপিএতে স্নাতক (সম্মান) সহ অন্যূন দ্বিতীয় শ্রেণি বা সমমানের সিজিপিএতে স্নাতকোত্তর বা সমমানের ডিগ্রি। (খ) শিক্ষাজীবনের কোনো স্তরে তৃতীয় শ্রেণি বা বিভাগ বা সমমানের সিজিপিএ বা জিপিএ গ্রহণযোগ্য নয়; এবং (গ) তথ্যপ্রযুক্তি ও কম্পিউটার পরিচালনায় দক্ষতা।"
+        },
+        {
+          "title": "Office Assistant Cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+          "grade": 9,
+          "vacancies": "04",
+          "ageLimit": "18-32 years"
+        },
+        {
+          "title": "Personal Assistant (ব্যক্তিগত সহকারি)",
+          "grade": 9,
+          "vacancies": "06",
+          "ageLimit": "18-32 years"
+        }
+      ],
+      "totalVacancies": "১৩ জন (০৩+১০)",
+      "publishedDate": "2026-12-10",
+      "closingDate": "2026-12-21",
+      "allClosingDates": [
+        "2026-12-21",
+        "2027-01-05"
+      ],
+      "closingDateRaw": "পদভেদে ২১ ডিসেম্বর ২০২৬ ও ০৫ জানুয়ারি ২০২৭ বিকাল ৫:০০ টা",
+      "applyUrl": "https://ccb.teletalk.com.bd",
+      "circularUrl": "https://bdgovtjob.net/ccb-job-circular/",
+      "pdfUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795060171472.pdf",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/c2-ccb-job-circular-2026.jpg",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/ccb-job-circular-2026_1.jpg",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/ccb-job-circular-2026_2.jpg",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/ccb-job-circular-2026_3.jpg"
+      ],
+      "additionalInfo": {
+        "ageLimit": "পদভেদে ১৮ থেকে ৩২ বছর",
+        "applyMethod": "Online (Teletalk)",
+        "notes": "Memo: 26.12.0000.104.108.018.002.23(2nd)-460",
+        "applicationFee": "পদভেদে ১১২/- ও ২২৩/- টাকা (অনগ্রসর প্রার্থীদের ক্ষেত্রে ৫৬/- টাকা)",
+        "location": "ঢাকা (রমনা)",
+        "qualificationSummary": "এইচএসসি, স্নাতক ও স্নাতকোত্তর পাস"
+      },
+      "sources": [
+        "bdgovtjob",
+        "teletalk"
+      ],
+      "firstSeenAt": "2026-12-10T05:20:29.538Z",
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-14115",
@@ -274,7 +360,7 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-4336",
@@ -377,7 +463,7 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-8252",
@@ -494,7 +580,7 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-25098",
@@ -516,10 +602,6 @@
       "totalVacancies": "৪০০০ জন",
       "publishedDate": "2026-12-08",
       "closingDate": "2026-12-26",
-      "allClosingDates": [
-        "2026-12-26",
-        "2027-01-08"
-      ],
       "closingDateRaw": "২৬ ডিসেম্বর ২০২৬ রাত ২৩.৫৯ ঘটিকা",
       "applyUrl": "https://police.teletalk.com.bd",
       "circularUrl": "https://bdgovtjob.net/police-si-job-circular/",
@@ -532,7 +614,6 @@
       ],
       "additionalInfo": {
         "applicationFee": "১ম ধাপ (PET): ৯৮/- টাকা; ২য় ধাপ (লিখিত): ২২৩/- টাকা",
-        "location": "রংপুর, চট্টগ্রাম, লালমনিরহাট ও সমগ্র বাংলাদেশ",
         "ageLimit": "০১ সেপ্টেম্বর ২০২৬ তারিখে ১৯ থেকে ২৭ বছর (বীর মুক্তিযোদ্ধা কোটায় ৩২ বছর)",
         "qualificationSummary": "স্নাতক/সমমান পাস ও ৩ সপ্তাহের কম্পিউটার প্রশিক্ষণ সনদ"
       },
@@ -540,7 +621,7 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-14406",
@@ -687,7 +768,7 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "teletalk-848-2027-01-05",
@@ -725,7 +806,7 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T17:30:34.701Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "teletalk-1187-2027-01-08",
@@ -758,7 +839,7 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T17:30:34.701Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     },
     {
       "id": "bdgovtjob-5051",
@@ -817,13 +898,14 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-09T17:30:34.701Z"
+      "lastSeenAt": "2026-12-10T05:20:29.538Z"
     }
   ],
   "notificationState": {
     "bdgovtjob-10614": {
       "lastClosingDateNotified": "2026-12-10",
-      "newSentAt": "2026-12-09T17:30:34.701Z"
+      "newSentAt": "2026-12-09T17:30:34.701Z",
+      "remind2dSentAt": "2026-12-10T05:20:29.538Z"
     },
     "bdgovtjob-14115": {
       "lastClosingDateNotified": "2026-12-22",
@@ -856,6 +938,10 @@
     "teletalk-1187-2027-01-08": {
       "lastClosingDateNotified": "2027-01-08",
       "newSentAt": "2026-12-09T17:30:34.701Z"
+    },
+    "bdgovtjob-20913": {
+      "lastClosingDateNotified": "2026-12-21",
+      "newSentAt": "2026-12-10T05:20:29.538Z"
     }
   }
 }
