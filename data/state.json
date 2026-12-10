@@ -41,9 +41,34 @@
     "bdgovtjob-20913": {
       "lastClosingDateNotified": "2026-12-21",
       "newSentAt": "2026-12-10T05:20:29.538Z"
+    },
+    "bank-bdgovtjob-1573": {
+      "lastClosingDateNotified": "2026-12-10",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bdjobs-bank-1559814": {
+      "lastClosingDateNotified": "2026-12-10",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bank-bdgovtjob-1687": {
+      "lastClosingDateNotified": "2026-12-27",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bank-bdgovtjob-13082": {
+      "lastClosingDateNotified": "2026-12-30",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
     }
   },
   "recentLogs": [
+    {
+      "timestamp": "2026-12-10T07:47:20.196Z",
+      "type": "bootstrap",
+      "jobId": "bank-bootstrap",
+      "title": "Bank & MTO section added (4 circulars)",
+      "closingDate": null,
+      "provider": "ntfy",
+      "status": "sent"
+    },
     {
       "timestamp": "2026-12-10T05:20:29.538Z",
       "type": "remind_2d",
@@ -71,5 +96,6 @@
       "provider": "ntfy",
       "status": "sent"
     }
-  ]
+  ],
+  "bankBootstrapComplete": true
 }

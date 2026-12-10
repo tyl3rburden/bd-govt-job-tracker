@@ -1,28 +1,42 @@
 {
   "meta": {
-    "lastRunAt": "2026-12-10T05:20:29.538Z",
-    "lastRunBst": "10 Dec 2026, 11:20 am BST",
+    "lastRunAt": "2026-12-10T07:47:20.196Z",
+    "lastRunBst": "10 Dec 2026, 01:47 pm BST",
     "sourceStatus": {
       "bdgovtjob": {
         "ok": true,
-        "fetched": 30,
-        "matched": 8
+        "fetched": 60,
+        "matched": 37
       },
       "teletalk": {
         "ok": true,
-        "fetched": 395,
+        "fetched": 396,
         "matched": 4
       },
       "bpsc": {
         "ok": true,
         "fetched": 30,
         "matched": 0
+      },
+      "bdjobs": {
+        "ok": true,
+        "fetched": 147,
+        "matched": 49
       }
     },
-    "totalActive": 10,
-    "totalStored": 11,
-    "notificationsSentThisRun": 2,
+    "totalActive": 55,
+    "totalStored": 72,
+    "notificationsSentThisRun": 1,
     "recentLogs": [
+      {
+        "timestamp": "2026-12-10T07:47:20.196Z",
+        "type": "bootstrap",
+        "jobId": "bank-bootstrap",
+        "title": "Bank & MTO section added (4 circulars)",
+        "closingDate": null,
+        "provider": "ntfy",
+        "status": "sent"
+      },
       {
         "timestamp": "2026-12-10T05:20:29.538Z",
         "type": "remind_2d",
@@ -55,6 +69,7 @@
   "jobs": [
     {
       "id": "bdgovtjob-10614",
+      "category": "govt_grade_9_10",
       "title": "৪৬ পদে পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ PSTU Job Circular 2026",
       "titleBn": "৪৬ পদে পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ PSTU Job Circular 2026",
       "organization": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
@@ -236,10 +251,1474 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-24399",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "সীমান্ত ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Shimanto Bank Job Circular 2026",
+      "titleBn": "সীমান্ত ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Shimanto Bank Job Circular 2026",
+      "organization": "সীমান্ত ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "চিফ রিস্ক অফিসার (এসভিপি – ইভিপি)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে (ব্যাংকের নীতিমালা অনুযায়ী অন্যান্য সুবিধাদি)",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর ডিগ্রি। কোর রিস্ক ম্যানেজমেন্ট এবং ইন্টারনাল কন্ট্রোল ও কমপ্লায়েন্স (ICC) সম্পর্কে গভীর ধারণা। • ক্যাপিটাল ম্যানেজমেন্ট, ব্র্যাঞ্চ ব্যাংকিং এবং কোর ব্যাংকিং সিস্টেম (CBS) বিষয়ে দক্ষতা। • রিস্ক-বেসড সার্টিফিকেশন থাকা প্রার্থীদের অগ্রাধিকার দেওয়া হবে। • ক্রেডিট ম্যানেজমেন্ট, রিস্ক মিটিগেশন এবং কৌশলগত বিশ্লেষণে দক্ষ হতে হবে। • চমৎকার যোগাযোগ দক্ষতা এবং নেতৃত্ব দেওয়ার সক্ষমতা। • গাণিতিক ও পরিসংখ্যানগত বিশ্লেষণে পারদর্শী হতে হবে।",
+          "experience": "ব্যাংকিং খাতে ন্যূনতম ১৫ বছরের অভিজ্ঞতা থাকতে হবে। এর মধ্যে রিস্ক ম্যানেজমেন্ট ডিভিশনে (RMD) ন্যূনতম ৩ বছরের এবং ক্রেডিট রিস্ক ম্যানেজমেন্ট (CRM) ডিভিশনে কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-04",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "১০ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1563392?ln=1",
+      "circularUrl": "https://bdgovtjob.net/shimanto-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/chief_risk_officer_svp-evp_-_shimanto_bank_plc_job_circular_2026_1205_080523.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "সর্বোচ্চ ৫০ বছর",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতকোত্তর / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-26304",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "আল আরাফাহ ইসলামী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "আল আরাফাহ ইসলামী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "আল-আরাফাহ ইসলামী ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ডাইরেক্ট সেলস অফিসার – লা-রিবা ইসলামিক ক্রেডিট কার্ড (কর্পোরেট পদবি: TARO/ARO/SARO/TL)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "ইউজিসি অনুমোদিত যেকোনো বিশ্ববিদ্যালয় থেকে যেকোনো বিষয়ে স্নাতক (সম্মান) বা স্নাতকোত্তর / এমবিএ / বিবিএ ডিগ্রি। শিক্ষাজীবনে কোনো তৃতীয় বিভাগ/শ্রেণি বা সমমানের ফলাফল গ্রহণযোগ্য নয়। চমৎকার যোগাযোগ ও আন্তঃব্যক্তিক দক্ষতা এবং চাপের মধ্যে কাজ করে লক্ষ্যমাত্রা অর্জনের সক্ষমতা। • গ্রাহককেন্দ্রিক দৃষ্টিভঙ্গি, সহানুভূতিশীল, সমাধানমুখী এবং আধুনিক প্রযুক্তি ও ডিজিটাল যোগাযোগ মাধ্যমে পারদর্শী। • কম্পিউটার পরিচালনায় দক্ষতা (এমএস অফিস, চ্যাট/ইমেইল প্ল্যাটফর্ম) এবং ব্যাংকিং সিস্টেম দ্রুত আয়ত্ত করার সক্ষমতা। • গ্রাহকদের মতামত সারসংক্ষেপ তৈরি, ট্রেন্ড শনাক্তকরণ এবং উচ্চপদস্থ কর্মকর্তাদের নিকট রিপোর্ট করার দক্ষতা। • পেশাগত সততা এবং গ্রাহকের তথ্যের সর্বোচ্চ গোপনীয়তা বজায় রাখার সক্ষমতা। • ডাইরেক্ট সেলস, ব্যাংক কার্ড সেলস, সেলস টার্গেট অর্জন, লিড জেনারেশন, রেগুলেটরি কমপ্লায়েন্স এবং শরীয়াহ কমপ্লায়েন্সে দক্ষতা।",
+          "experience": "ফ্রেশ গ্র্যাজুয়েটরা টিএআরও (TARO) পদের জন্য আবেদন করতে পারবেন। সংশ্লিষ্ট ক্ষেত্রে অভিজ্ঞ প্রার্থীদের অগ্রাধিকার দেওয়া হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-04",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "১০ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1559902?ln=1",
+      "circularUrl": "https://bdgovtjob.net/al-arafah-islami-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/direct_sales_officer-_la-riba_islamic_credit_card_contractual_-_al-arafah_islami_bank_plc_job_circular_2026_1205_080419.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-1573",
+      "category": "bank_mto",
+      "isMto": true,
+      "bankType": "private_bank",
+      "title": "কমিউনিটি ব্যাংক বাংলাদেশ পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "কমিউনিটি ব্যাংক বাংলাদেশ পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "কমিউনিটি ব্যাংক বাংলাদেশ পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হেড অব এসএমই অ্যান্ড এগ্রিকালচার ডিভিশন (এসভিপি – ইভিপি)",
+          "vacancies": "০১ টি",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক (সম্মান) বা স্নাতকোত্তর ডিগ্রি। শিক্ষাজীবনের কোনো পর্যায়ে তৃতীয় বিভাগ বা সমমানের জিপিএ/সিজিপিএ গ্রহণযোগ্য নয়। পরবর্তী উচ্চতর গ্রেডে বিবেচনা/নিয়োগের ক্ষেত্রে জেএআইবিবি (JAIBB) এবং ডিএআইবিবি (DAIBB) সম্পন্ন থাকা বাধ্যতামূলক। • সংশ্লিষ্ট ক্ষেত্রে প্রফেশনাল সার্টিফিকেশন থাকলে অতিরিক্ত যোগ্যতা হিসেবে গণ্য হবে। • ক্রেডিট ম্যানেজমেন্ট ও রিকভারিতে উচ্চ সাফল্যের রেকর্ড এবং এসএমই ও কৃষি ব্যাংকিং খাতে উল্লেখযোগ্য অবদান থাকতে হবে। • বাণিজ্যিক পণ্য, ক্লায়েন্ট ম্যানেজমেন্ট, কমপ্লায়েন্স শর্তাবলী এবং অপারেশনাল বিষয়ে সম্যক জ্ঞান থাকতে হবে। • ব্যাংকিং রেগুলেটরি ফ্রেমওয়ার্ক এবং এসএমই ব্যাংকিং বিষয়ক নীতিমালায় গভীর জ্ঞান থাকা আবশ্যক। • ক্রেডিট রিস্ক অ্যাসেসমেন্ট, পোর্টফোলিও ম্যানেজমেন্ট এবং রেগুলেটরি কমপ্লায়েন্সে বিশেষ দক্ষতা থাকতে হবে।",
+          "experience": "সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ১৫ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ক্রেডিট অফিসার (জেও-এসপিও) (Credit Officer (JO-SPO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো বিষয়ে স্নাতক (সম্মান) বা স্নাতকোত্তর ডিগ্রি। শিক্ষাজীবনের কোনো পর্যায়ে তৃতীয় বিভাগ বা শ্রেণি গ্রহণযোগ্য নয়। পরবর্তী উচ্চতর গ্রেডে পদোন্নতি বা নিয়োগের ক্ষেত্রে JAIBB এবং AIBB সম্পন্ন থাকা বাধ্যতামূলক • ব্যাংকিংয়ের মৌলিক বিষয়, ব্যাংকিং প্রোডাক্ট, কমপ্লায়েন্স এবং ঝুঁকি প্রশমন (Risk Mitigation) সম্পর্কে গভীর ধারণা • ব্যাংকের নীতিমালা অনুযায়ী ক্রেডিট প্রস্তাবনা মূল্যায়নের ক্ষেত্রে শক্তিশালী বিশ্লেষণাত্মক দক্ষতা • চমৎকার যোগাযোগ ও আন্তঃব্যক্তিক দক্ষতা • এমএস অফিস অ্যাপ্লিকেশনে পারদর্শিতা • গ্রাহক সেবা মনোভাবাপন্ন, স্বপ্রণোদিত এবং নির্দিষ্ট সময়ের মধ্যে কাজ সম্পন্ন করার মানসিকতা • ক্রেডিট রিস্ক অ্যানালাইসিস, ফিন্যান্সিয়াল স্টেটমেন্ট বিশ্লেষণ এবং রেগুলেটরি কমপ্লায়েন্স সংক্রান্ত দক্ষতা",
+          "experience": "ব্যাংকিং খাতে ক্রেডিট আন্ডাররাইটিং ও ক্রেডিট প্রোডাক্ট ম্যানেজমেন্ট বা সংশ্লিষ্ট ক্ষেত্রে ন্যূনতম ৩ বছরের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "হেড অব স্পেশাল অ্যাসেট ম্যানেজমেন্ট ডিভিশন (ভিপি – ইভিপি) / Head of Special Asset Management Division (VP-EVP)",
+          "vacancies": "০১টি",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক (সম্মান) ও স্নাতকোত্তর (Bachelor/Honors, Masters) ডিগ্রি। বৃহৎ এনপিএল (NPL) পোর্টফোলিও পরিচালনা এবং উল্লেখযোগ্য রিকভারি ফলাফল অর্জনের প্রমাণিত ট্র্যাক রেকর্ড থাকতে হবে। • বাংলাদেশ ব্যাংকের রেগুলেশনস, ক্রেডিট রিস্ক ম্যানেজমেন্ট, ঋণ শ্রেণীকরণ, প্রোভিশনিং এবং রিকভারি প্রক্রিয়া সম্পর্কে গভীর জ্ঞান থাকতে হবে। • অর্থ ঋণ আদালত আইন ২০০৩, ব্যাংক কোম্পানি আইন এবং অন্যান্য সংশ্লিষ্ট ব্যাংকিং ও আর্থিক আইন সম্পর্কে সুস্পষ্ট ধারণা থাকতে হবে। • জটিল রিকভারি এবং রিস্ট্রাকচারিং সংক্রান্ত বিষয়ে নেগোসিয়েশন বা মধ্যস্থতা করার প্রমাণিত দক্ষতা থাকতে হবে। • শক্তিশালী নেতৃত্ব, বিশ্লেষণমূলক ক্ষমতা, যোগাযোগ দক্ষতা এবং সিদ্ধান্ত গ্রহণের সক্ষমতা থাকতে হবে। • পেশাগত সততা ও গোপনীয়তা বজায় রেখে সংবেদনশীল ও উচ্চমূল্যের দুর্দশাগ্রস্ত ঋণ অ্যাকাউন্ট পরিচালনার সক্ষমতা থাকতে হবে। • অ্যাসেট ম্যানেজমেন্ট, স্টেকহোল্ডার ম্যানেজমেন্ট, রেগুলেটরি কমপ্লায়েন্স ও লিটিগেশন এবং ক্রেডিট রিস্ক অ্যানালাইসিসে বিশেষ দক্ষতা থাকতে হবে।",
+          "experience": "ব্যাংকিং বা আর্থিক সেবা খাতে ন্যূনতম ১৫ বছরের কাজের অভিজ্ঞতা (স্বনামধন্য বাণিজ্যিক ব্যাংকে কাজের অভিজ্ঞতা অগ্রাধিকারযোগ্য)। এর মধ্যে স্পেশাল অ্যাসেট ম্যানেজমেন্ট, ক্রেডিট রিস্ক ম্যানেজমেন্ট, লোন রিকভারি বা কর্পোরেট ব্যাংকিং সংক্রান্ত সিনিয়র ম্যানেজমেন্ট পদে কমপক্ষে ৫ বছরের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ম্যানেজমেন্ট ট্রেইনি (Management Trainee)",
+          "isMto": true,
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "সফলভাবে ১ (এক) বছর এমটি (MT) প্রোগ্রাম সম্পন্ন করার পর ব্যাংকের নিয়মিত পে-স্কেলে সিনিয়র অফিসার (Senior Officer) হিসেবে পদায়ন করা হবে।",
+          "qualification": "ইউজিসি (UGC) অনুমোদিত বিশ্ববিদ্যালয় থেকে যেকোনো বিষয়ে ৪ বছর মেয়াদি স্নাতকসহ স্নাতকোত্তর ডিগ্রি। স্নাতক ও স্নাতকোত্তর উভয় পরীক্ষায় ন্যূনতম সিজিপিএ ৩.২৫ (৪.০০ এর স্কেলে) থাকতে হবে। এসএসসি ও এইচএসসি উভয় পরীক্ষায় ন্যূনতম জিপিএ ৪.৫০ (৫.০০ এর স্কেলে) বা তদূর্ধ্ব থাকতে হবে। ও লেভেল এবং এ লেভেল শিক্ষার্থীদের ক্ষেত্রে ও লেভেলে ন্যূনতম ৩টি ‘A’ এবং এ লেভেলে ন্যূনতম ২টি ‘B’ থাকতে হবে। চমৎকার যোগাযোগ ও সহযোগিতাপূর্ণ মনোভাব (Communication and collaboration) • গ্রাহক সম্পর্ক ব্যবস্থাপনা দক্ষতা (Customer Relationship) • জেনারেল ব্যাংকিং সম্পর্কিত ধারণা (General Banking) • আন্তর্জাতিক ব্যাংকিং সম্পর্কিত সম্যক ধারণা (International Banking)",
+          "experience": "অভিজ্ঞতার প্রয়োজন নেই (ফ্রেশারদের আবেদন করার জন্য উৎসাহিত করা হচ্ছে)"
+        }
+      ],
+      "totalVacancies": "২ জন + নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "পদভেদে ০৫, ০৬, ১০ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1563260?ln=1",
+      "circularUrl": "https://bdgovtjob.net/community-bank-bangladesh-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/head_of_sme_agriculture_division_svp-evp_-_community_bank_bangladesh_plc_job_circular_2026_1205_080533.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/credit_officer_jo-spo_-_community_bank_bangladesh_plc_job_circular_2026_1205_080232.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/head_of_special_asset_management_division_vp-evp_-_community_bank_bangladesh_plc_job_circular_2026_1205_080238.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/management_trainee_-_community_bank_bangladesh_plc_job_circular_2026_1205_080426.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা / বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বনিম্ন ২১ থেকে সর্বোচ্চ ৩২ বছর (পদভেদে)",
+        "salarySummary": "সফলভাবে ১ (এক) বছর এমটি (MT) প্রোগ্রাম সম্পন্ন করার পর ব্যাংকের নিয়মিত পে-স্কেলে সিনিয়র অফিসার (Senior Officer) হিসেবে পদায়ন করা হবে।",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1559814",
+      "category": "bank_mto",
+      "isMto": true,
+      "bankType": "private_bank",
+      "title": "Management Trainee Programme",
+      "organization": "Shanta Asset Management Limited",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Management Trainee Programme",
+          "isMto": true,
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Freshers with Bachelor`s degree can apply"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-23",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "Dec 10, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1559814",
+      "circularUrl": "https://bdjobs.com/h/details/1559814",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Freshers with Bachelor`s degree can apply"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1563392",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Chief Risk Officer (SVP-EVP)",
+      "organization": "SHIMANTO BANK PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Chief Risk Officer (SVP-EVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 15 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "Dec 10, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1563392",
+      "circularUrl": "https://bdjobs.com/h/details/1563392",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1563260",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Head of SME & Agriculture Division (SVP-EVP)",
+      "organization": "Community Bank Bangladesh PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Head of SME & Agriculture Division (SVP-EVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 15 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "Dec 10, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1563260",
+      "circularUrl": "https://bdjobs.com/h/details/1563260",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1559902",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Direct Sales Officer- La-Riba Islamic Credit Card (Contractual)",
+      "organization": "Al-Arafah Islami Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Direct Sales Officer- La-Riba Islamic Credit Card (Contractual)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor degree in any discipline Masters degree in any discipline Graduation or Post-Graduation in any discipline/MBA/BBA from any UGC approved local or reputable foreign university with no 3rd Class or equivalent result."
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-24",
+      "closingDate": "2026-12-10",
+      "closingDateRaw": "Dec 10, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1559902",
+      "circularUrl": "https://bdjobs.com/h/details/1559902",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor degree in any discipline Masters degree in any discipline Graduation or Post-Graduation in any discipline/MBA/BBA from any UGC approved local or reputable foreign university with no 3rd Class or equivalent result."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564175",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Teller (AO to Officer), Sylhet Region",
+      "organization": "Trust Bank PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Teller (AO to Officer), Sylhet Region",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 3 years"
+        },
+        {
+          "title": "Assistant Relationship Manager (JO to PO), Sylhet Region",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 5 years"
+        },
+        {
+          "title": "Customer Service Officer (JO-SO), Sylhet Region",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 3 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-06",
+      "closingDate": "2026-12-12",
+      "closingDateRaw": "Dec 12, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564175",
+      "circularUrl": "https://bdjobs.com/h/details/1564175",
+      "additionalInfo": {
+        "location": "Sylhet",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1564501",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Company Secretary (CS)",
+      "organization": "National Bank PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Company Secretary (CS)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Masters degree in any discipline A Master`s degree from a recognized university in any relevant discipline.",
+          "experience": "20 to 25 years"
+        },
+        {
+          "title": "HR Officer (Law & Compliance)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Law (LLB) LL.M./LL.B/MBA/Master`s degree in HRM, Management, or a relevant discipline from a recognized university, with demonstrated experience in HR-related legal and compliance functions.",
+          "experience": "6 to 10 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-07",
+      "closingDate": "2026-12-12",
+      "closingDateRaw": "Dec 12, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564501",
+      "circularUrl": "https://bdjobs.com/h/details/1564501",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Masters degree in any discipline A Master`s degree from a recognized university in any relevant discipline."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1561302",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "nbfi",
+      "title": "Manager - Accounts & Finance",
+      "organization": "Padma Bank Securities PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Manager - Accounts & Finance",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Business Administration (BBA) in Accounting Master of Business Administration (MBA) in Accounting Master’s or Bachelor’s degree in Accounting, Finance, or a related discipline from a recognized university.Candidates with Bachelor/Masters major in Accounting or Finance will be preferred.Professional certification such as CA, ACCA, CMA, or partly qualified CA/ACCA/CMA will be considered an added advantage.",
+          "experience": "3 to 6 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-28",
+      "closingDate": "2026-12-12",
+      "closingDateRaw": "Dec 12, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1561302",
+      "circularUrl": "https://bdjobs.com/h/details/1561302",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor of Business Administration (BBA) in Accounting Master of Business Administration (MBA) in Accounting Master’s or Bachelor’s degree in Accounting, Finance, or a related discipline from a recognized university.Candidates with Bachelor/Masters major in Accounting or Finance will be preferred.Professional certification such as CA, ACCA, CMA, or partly qualified CA/ACCA/CMA will be considered an added advantage."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-6246",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ইস্টার্ন ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ EBL Job Circular 2026",
+      "titleBn": "ইস্টার্ন ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ EBL Job Circular 2026",
+      "organization": "ইস্টার্ন ব্যাংক",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "কাস্টমার সার্ভিস অফিসার (টেলার) – Customer Service Officer (Teller)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "প্রবেশনকালীন মাসিক সর্বসাকুল্যে বেতন ৩৬,০০০ টাকা (প্রবেশনকাল ন্যূনতম ৬ মাস)। প্রবেশনকাল সফলভাবে সম্পন্ন করার পর মাসিক বেতন হবে ৪৫,০০০ টাকা এবং ব্যাংকের নীতিমালা অনুযায়ী অন্যান্য সুবিধা।",
+          "qualification": "বিজনেস বিষয়ে ফ্রেশ গ্র্যাজুয়েট (Fresh Business graduate), সিজিপিএ ৪.০০ স্কেলে ন্যূনতম ৩.০০ বা তদূর্ধ্ব থাকতে হবে। চমৎকার যোগাযোগ দক্ষতা এবং স্বাধীনভাবে কাজ করার সক্ষমতা • ব্যাংকের প্রোডাক্ট ও সার্ভিস সম্পর্কিত তথ্য দ্রুত ও বিশদভাবে শেখার আগ্রহ • বাংলাদেশ ব্যাংকের নীতিমালা, এএমএল (AML) রেগুলেশন এবং মানি লন্ডারিং প্রতিরোধ নির্দেশিকা মেনে চলার ইতিবাচক মানসিকতা • বাংলাদেশের যেকোনো স্থানে কাজ করার মানসিকতা",
+          "experience": "কোনো স্বনামধন্য ব্যাংকে সমপদে ১ থেকে ২ বছরের অভিজ্ঞতা (ঐচ্ছিক)। ফ্রেশাররাও আবেদন করতে পারবেন।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-05",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "১৩ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://www.ebl.com.bd/career",
+      "circularUrl": "https://bdgovtjob.net/eastern-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/jobdetailnew_job_circular_2026_1205_080527.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী",
+        "salarySummary": "প্রবেশনকালীন বেতন ও স্থায়ীকরণে নিয়মিত স্কেল (বিজ্ঞপ্তি অনুযায়ী)",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-6733",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ট্রাস্ট ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Trust Bank Job Circular 2026",
+      "titleBn": "ট্রাস্ট ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Trust Bank Job Circular 2026",
+      "organization": "ট্রাস্ট ব্যাংক",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "অফিসার – অ্যান্টি মানি লন্ডারিং ডিভিশন (JO-PO)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "স্নাতক বা সম্মান ডিগ্রি। CAMS, CEAF বা সমমানের পেশাদার সার্টিফিকেশন থাকা প্রার্থীদের অগ্রাধিকার দেওয়া হবে। • আইটি অ্যাপ্লিকেশন এবং ডেটা অ্যানালিটিক্স টুলস ব্যবহারে পারদর্শী হতে হবে। • রেগুলেটরি কমপ্লায়েন্স, ডিউ ডিলিজেন্স এবং ডেটা অ্যানালাইসিসে বিশেষ দক্ষতা। • AML/CFT আইন ও প্রবিধান, বিএফআইইউ (BFIU) সার্কুলার, বাংলাদেশ ব্যাংক গাইডলাইন এবং FATF সুপারিশমালা সম্পর্কে গভীর জ্ঞান। • জেনারেল ব্যাংকিং, ক্রেডিট এবং ফরেন ট্রেড অপারেশনসহ CBML এবং TBML সংক্রান্ত ঝুঁকি সম্পর্কে ধারণা।",
+          "experience": "কমপক্ষে ৩ বছরের অভিজ্ঞতা থাকতে হবে। আবেদনকারীদের ব্যাংক খাতে কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-05",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "১৩ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://career.tblbd.com",
+      "circularUrl": "https://bdgovtjob.net/trust-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/officer-anti_money_laundering_division_jo-po_-_trust_bank_ltd_job_circular_2026_1205_080329.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "২৪ থেকে ৪৫ বছর",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-1425",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "আইএফআইসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ IFIC Bank Job Circular 2026",
+      "titleBn": "আইএফআইসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ IFIC Bank Job Circular 2026",
+      "organization": "আইএফআইসি ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "রিটেইল বিজনেস অ্যাসোসিয়েটস (এইচআর চুক্তিভিত্তিক) / Retail Business Associates (HR Contractual)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় ফিক্সড বেতন এবং ডিপোজিট বা ইনভেস্টমেন্ট বিজনেসের ওপর আকর্ষণীয় পারফরম্যান্স-ভিত্তিক ইনসেন্টিভ",
+          "qualification": "যেকোনো বিষয়ে ন্যূনতম স্নাতক (Bachelor’s degree) ডিগ্রি ব্যাংকিং প্রোডাক্ট এবং ক্রেডিট কনসেপ্ট সম্পর্কে মৌলিক ধারণা • সেলস নলেজ, কাস্টমার সার্ভিস টেকনিক ও স্ট্র্যাটেজিতে পারদর্শিতা • চমৎকার যোগাযোগ দক্ষতা, নেগোসিয়েশন এবং কাস্টমার রিলেশনশিপ স্কিল • টার্গেট-ভিত্তিক কাজে আগ্রহী, সক্রিয় এবং সেলফ-মোটিভেটেড",
+          "experience": "সংশ্লিষ্ট কাজে ন্যূনতম ২ বছরের অভিজ্ঞতাসম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "১৩ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/ific-bank-plc/ific102.html",
+      "circularUrl": "https://bdgovtjob.net/ific-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/ific_bank_plc_-_ific_bank_job_circular_2026_1205_080455.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বোচ্চ ৩৮ বছর (অভিজ্ঞ প্রার্থীদের ক্ষেত্রে বয়সসীমা শিথিলযোগ্য)",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1563241",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Customer Service Officer (Teller)",
+      "organization": "Eastern Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Customer Service Officer (Teller)",
+          "vacancies": "1",
+          "salaryScale": "Tk. 36000 - 45000 (Monthly)",
+          "qualification": "Bachelor of Business Administration (BBA) Fresh Business graduate with CGPA of 3.00 or above out of 4.0",
+          "experience": "1 to 2 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "Dec 13, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1563241",
+      "circularUrl": "https://bdjobs.com/h/details/1563241",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "salarySummary": "Tk. 36000 - 45000 (Monthly)",
+        "qualificationSummary": "Bachelor of Business Administration (BBA) Fresh Business graduate with CGPA of 3.00 or above out of 4.0"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1562903",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Retail Business Associates (HR Contractual)",
+      "organization": "IFIC Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Retail Business Associates (HR Contractual)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Minimum bachelor`s degree.",
+          "experience": "At least 2 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-02",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "Dec 13, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1562903",
+      "circularUrl": "https://bdjobs.com/h/details/1562903",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Minimum bachelor`s degree."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1561080",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Officer-Anti Money Laundering Division (JO-PO)",
+      "organization": "Trust Bank PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Officer-Anti Money Laundering Division (JO-PO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 3 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-26",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "Dec 13, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1561080",
+      "circularUrl": "https://bdjobs.com/h/details/1561080",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564190",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Court Operations Manager, Special Asset Management Division",
+      "organization": "City Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Court Operations Manager, Special Asset Management Division",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Law (LLB)",
+          "experience": "At least 6 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-06",
+      "closingDate": "2026-12-13",
+      "closingDateRaw": "Dec 13, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564190",
+      "circularUrl": "https://bdjobs.com/h/details/1564190",
+      "additionalInfo": {
+        "location": "Chattogram",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor of Law (LLB)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-10741",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "মধুমতি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Modhumoti Bank Job Circular 2026",
+      "titleBn": "মধুমতি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Modhumoti Bank Job Circular 2026",
+      "organization": "মধুমতি ব্যাংক",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হিউম্যান রিসোর্সেস অফিসার (ইও – এফএভিপি) (Human Resources Officer (EO – FAVP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক বা সমমানের ডিগ্রি। ম্যানেজমেন্ট বা এইচআরএম (HRM) বিষয়ে স্নাতক/স্নাতকোত্তর ডিগ্রি থাকলে অগ্রাধিকার দেওয়া হবে। এলএলবি (অনার্স) এবং এলএলএম (LL.B (Hons) & LL.M) ডিগ্রিধারীদের অতিরিক্ত যোগ্যতা হিসেবে অগ্রাধিকার দেওয়া হবে। এইচআর সম্পর্কিত পেশাদার ডিগ্রি (HR Professional Degree) থাকলে তা অতিরিক্ত যোগ্যতা হিসেবে বিবেচিত হবে। • বাংলাদেশ শ্রম আইন (BLA) এবং বাংলাদেশ শ্রম বিধিমালা (BLR) সম্পর্কে সুস্পষ্ট ও গভীর জ্ঞান থাকতে হবে। • এমএস অফিস প্যাকেজ (MS Word, Excel, PowerPoint ইত্যাদি)-এ দক্ষ হতে হবে। • চমৎকার আন্তঃব্যক্তিক যোগাযোগ দক্ষতা থাকতে হবে। • কনফ্লিক্ট রেজোলিউশন, গ্রিভেন্স হ্যান্ডলিং, রেগুলেটরি কমপ্লায়েন্স এবং এইচআর পলিসি বাস্তবায়নে পারদর্শী হতে হবে।",
+          "experience": "ব্যাংকিং খাতে সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে। (ফ্রেশারদের আবেদন করার প্রয়োজন নেই এবং কর্মজীবনে বিরতি থাকলে আবেদন গ্রহণযোগ্য নয়)।"
+        },
+        {
+          "title": "হেড অব কমন সার্ভিসেস ডিভিশন (এভিপি-ভিপি) (Head of Common Services Division (AVP-VP))",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর ডিগ্রি। স্টেকহোল্ডার ম্যানেজমেন্ট, সাপ্লাই চেইন ম্যানেজমেন্ট ও রেগুলেটরি কমপ্লায়েন্সে গভীর দক্ষতা। • ভেন্ডর এনলিস্টমেন্ট, মূল্যায়ন, চুক্তি ব্যবস্থাপনা ও সময় ব্যবস্থাপনায় অসাধারণ সক্ষমতা।",
+          "experience": "বাণিজ্যিক ব্যাংকের কমন সার্ভিসেস / জেনারেল সার্ভিসেস, প্রকিউরমেন্ট, সাপ্লাই চেইন ও ফ্যাসিলিটিজ ম্যানেজমেন্টে ন্যূনতম ১০ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "১ জন + নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-04",
+      "closingDate": "2026-12-14",
+      "closingDateRaw": "পদভেদে ০৯, ১৪ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://career.modhumotibank.net/JobCircular/JobDetails?jobId=T6Y0m01e0qEZRy5QZaMpA==",
+      "circularUrl": "https://bdgovtjob.net/modhumoti-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/human_resources_officer_eo_-_favp_-_modhumoti_bank_plc_job_circular_2026_1205_080244.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/modhumoti_bank_plc_-_head_of_common_services_division_avp-vp_job_circular_2026_1122_213318.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা (ঢাকা কোর্ট) / ঢাকা",
+        "ageLimit": "সর্বনিম্ন ২৮ থেকে ৩০ বছর (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1565332",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Head of MIS & Monitoring",
+      "organization": "National Bank PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Head of MIS & Monitoring",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Master of Business Administration (MBA) in Finance Master of Business Administration (MBA) in Accounting Master of Science (MSc) in Statistics Master of Science (MSc) in Mathematics Master of Science (MSc) in Computer Science Master of Science (MSc) in Data Science Master of Social Science (MSS) in Economics Master`s degree in Statistics, Mathematics, Economics, Finance, Accounting, Business Administration, Computer Science, Data Science or any other relevant discipline from a recognized university.",
+          "experience": "20 to 25 years"
+        },
+        {
+          "title": "Payroll Specialist",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Business Administration (BBA) in Accounting Bachelor of Business Administration (BBA) in Finance Bachelor of Business Administration (BBA) in Human Resource Management Bachelor of Business Administration (BBA) in Management Master of Business Administration (MBA) in Accounting Master of Business Administration (MBA) in Finance Master of Business Administration (MBA) in Human Resource Management Master of Business Administration (MBA) in Management Bachelor`s or Master`s degree in Accounting, Finance, Human Resource Management, Management, or a relevant discipline from a recognized university.Professional certifications or training in payroll management, taxation, accounting, HRIS, or related fields will be considered an added advantage.",
+          "experience": "10 to 15 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-08",
+      "closingDate": "2026-12-14",
+      "closingDateRaw": "Dec 14, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565332",
+      "circularUrl": "https://bdjobs.com/h/details/1565332",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Master of Business Administration (MBA) in Finance Master of Business Administration (MBA) in Accounting Master of Science (MSc) in Statistics Master of Science (MSc) in Mathematics Master of Science (MSc) in Computer Science Master of Science (MSc) in Data Science Master of Social Science (MSS) in Economics Master`s degree in Statistics, Mathematics, Economics, Finance, Accounting, Business Administration, Computer Science, Data Science or any other relevant discipline from a recognized university."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-14"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1559687",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Human Resources Officer (EO - FAVP)",
+      "organization": "Modhumoti Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Human Resources Officer (EO - FAVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 3 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-23",
+      "closingDate": "2026-12-14",
+      "closingDateRaw": "Dec 14, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1559687",
+      "circularUrl": "https://bdjobs.com/h/details/1559687",
+      "additionalInfo": {
+        "location": "Dhaka Court",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-911",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ব্র্যাক ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ BRAC Bank Job Circular 2026",
+      "titleBn": "ব্র্যাক ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ BRAC Bank Job Circular 2026",
+      "organization": "ব্র্যাক ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "অফিসার / অ্যাসোসিয়েট ম্যানেজার – মিডিয়াম বিজনেস ডকুমেন্টেশন, সিএডি (অপারেশনস ডিভিশন)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক ডিগ্রি এবং সন্তোষজনক একাডেমিক ফলাফল। স্থানীয় ব্যাংকিং আইন, প্রবিধান এবং ক্রেডিট পলিসি সম্পর্কে ভালো জ্ঞান। • ক্রেডিট অ্যাডমিনিস্ট্রেশন, ঋণ এবং সিকিউরিটি ডকুমেন্টেশন প্রক্রিয়ায় দক্ষ। • সিকিউরিটি, বন্ধক, চার্জ, জামানত এবং ডকুমেন্টেশন প্রয়োজনীয়তা সম্পর্কে গভীর ধারণা। • গ্রাহক-কেন্দ্রিক, স্ব-প্রণোদিত এবং লক্ষ্য অর্জনে সক্ষম।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে ৩-৪ বছরের কাজের অভিজ্ঞতা।"
+        },
+        {
+          "title": "অ্যাসোসিয়েট ম্যানেজার, কমার্শিয়াল ইনওয়ার্ড রেমিট্যান্স, পেমেন্টস অ্যান্ড ট্রানজ্যাকশনস অপারেশনস",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "ইউজিসি (UGC) অনুমোদিত যেকোনো বিশ্ববিদ্যালয় থেকে স্নাতক বা স্নাতকোত্তর ডিগ্রি। একাডেমিক ফলাফলে ভালো রেকর্ড থাকতে হবে। বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রা বিনিময় নীতিমালা (Foreign Exchange Regulations) সম্পর্কে গভীর জ্ঞান থাকতে হবে। • স্থানীয় ও আন্তর্জাতিক AML/CFT ইস্যু, FDI রিপোর্টিং এবং ফ্রেইট ফরোয়ার্ডার রেমিট্যান্স সম্পর্কে ধারণা থাকতে হবে। • ইনওয়ার্ড ও আউটওয়ার্ড রেমিট্যান্সের ওপর ভ্যাট/ট্যাক্স (Tax/VAT) এবং এনজিও (NGO) রেমিট্যান্স সম্পর্কে জানাশোনা থাকতে হবে। • সুইফট মেসেজিং (SWIFT messaging) সম্পর্কে জ্ঞান থাকতে হবে। • গ্রাহক-কেন্দ্রিক মনোভাব, স্ব-প্রণোদিত এবং দলগতভাবে কাজ করার সক্ষমতা থাকতে হবে। • নির্দিষ্ট সময়সীমার মধ্যে কাজ সম্পন্ন করার দক্ষতা থাকতে হবে।",
+          "experience": "কমার্শিয়াল ইনওয়ার্ড রেমিট্যান্স প্রসেসিং-এ ৪ থেকে ৫ বছরের সংশ্লিষ্ট ব্যাংকিং অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-10",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "১৫ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/brac-bank-plc/bracbank961.html",
+      "circularUrl": "https://bdgovtjob.net/brac-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/brac_bank_plc_-_2_job_circular_2026_1210_132452.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/brac_bank_plc_job_circular_2026_1210_132448.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর / প্রফেশনাল ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-26069",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "স্টেট ব্যাংক অব ইন্ডিয়া নিয়োগ বিজ্ঞপ্তি ২০২৬ State Bank of India Job Circular 2026",
+      "titleBn": "স্টেট ব্যাংক অব ইন্ডিয়া নিয়োগ বিজ্ঞপ্তি ২০২৬ State Bank of India Job Circular 2026",
+      "organization": "State Bank of India (SBI) Bangladesh",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "সিনিয়র এক্সিকিউটিভ (জেনারেল)",
+          "vacancies": "০৫টি",
+          "salaryScale": "ব্যাংকের নীতিমালা অনুযায়ী (অন্যান্য সুযোগ-সুবিধা ইন্ডাস্ট্রির প্রচলিত নিয়ম অনুযায়ী)",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে যেকোনো বিষয়ে ৪ বছর মেয়াদী স্নাতক ডিগ্রি। ৪.০০ পয়েন্ট স্কেলে ন্যূনতম সিজিপিএ ৩.০০ এবং ৫.০০ পয়েন্ট স্কেলে ৩.৫০ অথবা প্রথম বিভাগ থাকতে হবে। এমবিএ (MBA), এমবিএম (MBM) বা এমএসসি (MSc) ডিগ্রিধারীদের অগ্রাধিকার দেওয়া হবে। এসএসসি ও এইচএসসি পরীক্ষায় ৫.০০ স্কেলে ন্যূনতম জিপিএ ৪.০০ থাকতে হবে। বিদেশি বিশ্ববিদ্যালয়ের ডিগ্রির ক্ষেত্রে ইউজিসি (UGC) বাংলাদেশ কর্তৃক ইস্যুকৃত সমমান সার্টিফিকেট থাকতে হবে। উদ্যমী, স্ব-প্রণোদিত এবং শেখার ইতিবাচক মানসিকতা সম্পন্ন হতে হবে। • চমৎকার আন্তঃব্যক্তিক যোগাযোগ দক্ষতা। • কম্পিউটার লিটারেসি এবং এমএস ওয়ার্ড ও এমএস এক্সেলে উন্নত জ্ঞান থাকতে হবে। • কাস্টমার সার্ভিস প্রদানের মানসিকতা। • কাজের খুঁটিনাটি বিষয়ে মনোযোগ এবং নির্দেশাবলী অনুসরণের ক্ষমতা।",
+          "experience": "ব্যাংকিং কাজে পূর্ব অভিজ্ঞতা, বিশেষ করে অ্যাকাউন্টস, ভ্যাট ও ট্যাক্স সংক্রান্ত কাজে অভিজ্ঞতা থাকলে তা অতিরিক্ত যোগ্যতা হিসেবে গণ্য হবে। এটি একটি এন্ট্রি লেভেল পদ।"
+        },
+        {
+          "title": "Senior Executive (General)",
+          "vacancies": "5",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "04 years’ graduation in any discipline from any reputed UGS approved University with minimum CGPA 3.00 on 4.00-point scale and GGPA 3.50 on 5.00-point scale or 1st Class.Preference will be given on MBA, MBM, MSc.GPA 4.00 on a 5.00 scale in SSC & HSC.Candidates having degrees from foreign universities (Must have equivalent certificate issued by UGS Bangladesh) may also apply."
+        }
+      ],
+      "totalVacancies": "৫ জন",
+      "publishedDate": "2026-12-06",
+      "closingDate": "2026-12-15",
+      "allClosingDates": [
+        "2026-12-15"
+      ],
+      "closingDateRaw": "১৫ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/state-bank-of-india/sbi21.html",
+      "circularUrl": "https://bdgovtjob.net/state-bank-of-india-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/state_bank_of_india_job_circular_2026_1205_080459.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "applyMethod": "Online (bdjobs.com)",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি",
+        "ageLimit": "সর্বনিম্ন ২২ বছর এবং সর্বোচ্চ ৩২ বছর"
+      },
+      "sources": [
+        "bdgovtjob",
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-27257",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "nbfi",
+      "title": "লংকাবাংলা ফাইন্যান্স পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "লংকাবাংলা ফাইন্যান্স পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "লংকাবাংলা ফাইন্যান্স পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হেড অব লিগ্যাল অ্যাফেয়ার্স (Head of Legal Affairs)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে (অন্যান্য সুযোগ-সুবিধা: প্রভিডেন্ট ফান্ড, গ্র্যাচুইটি, মেডিকেল ভাতা, মোবাইল বিল, পারফরম্যান্স বোনাস, বিমা সুবিধা, বছরে ২টি উৎসব বোনাস, বার্ষিক বেতন পর্যালোচনা এবং সপ্তাহে ২ দিন ছুটি)",
+          "qualification": "আইন বিষয়ে স্নাতক (LLB) এবং স্নাতকোত্তর (LLM) ডিগ্রি। Bar-at-Law ডিগ্রিধারীদের বিশেষভাবে উৎসাহিত করা হচ্ছে। বাংলাদেশ বার কাউন্সিলের তালিকাভুক্ত বা সনদপ্রাপ্ত প্রার্থীদের অগ্রাধিকার দেওয়া হবে। লিটিগেশন, আর্থিক রিকভারি এবং করপোরেট লিগ্যাল অ্যাফেয়ার্সে বাস্তব ও পর্যাপ্ত কাজের অভিজ্ঞতা। • সক্রিয় এনরোলমেন্টসহ অর্থ ঋণ আদালত, ম্যাজিস্ট্রেট আদালত, হাইকোর্ট এবং সুপ্রিম কোর্টের আপিল বিভাগে মামলা পরিচালনার বাস্তব অভিজ্ঞতা সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে। • ব্যাংক, ব্যাংকবহির্ভূত আর্থিক প্রতিষ্ঠান (NBFI), ল ফার্ম বা সুপ্রতিষ্ঠিত ইন-হাউস লিগ্যাল বিভাগে কাজের অভিজ্ঞতা থাকলে অগ্রাধিকার। • স্ট্র্যাটেজিক লিগ্যাল লিডারশিপ, পিপল লিডারশিপ এবং টিম পরিচালনায় পারদর্শিতা। • বাংলাদেশের ব্যাংকিং, ফাইন্যান্স ও বাণিজ্যিক আইন সম্পর্কে সম্যক জ্ঞান এবং লিগ্যাল ড্রাফটিং ও নেগোসিয়েশন দক্ষতা। • ইন্টারনাল ও এক্সটারনাল স্টেকহোল্ডারদের সাথে সমন্বয় ও সিদ্ধান্ত গ্রহণের সক্ষমতা।",
+          "experience": "সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ১৪ বছরের অভিজ্ঞতা (ব্যাংক, লিজিং, ইনভেস্টমেন্ট/মার্চেন্ট ব্যাংকিং বা ল ফার্মে কাজের অভিজ্ঞতা থাকতে হবে)।"
+        },
+        {
+          "title": "ভাইস প্রেসিডেন্ট – ক্রেডিট রিস্ক ম্যানেজমেন্ট (Vice President – Credit Risk Management)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে (অন্যান্য সুবিধা: প্রভিডেন্ট ফান্ড, গ্র্যাচুইটি, চিকিৎসা ভাতা, মোবাইল বিল, সপ্তাহে ২ দিন ছুটি, পারফরম্যান্স বোনাস, ইনস্যুরেন্স সুবিধা, বার্ষিক বেতন পর্যালোচনা এবং বছরে ২টি উৎসব বোনাস)",
+          "qualification": "স্বীকৃত বিশ্ববিদ্যালয় থেকে ফিন্যান্স, অ্যাকাউন্টিং, ব্যাংকিং, ইকোনমিক্স, বিজনেস অ্যাডমিনিস্ট্রেশন, ম্যানেজমেন্ট বা সংশ্লিষ্ট বিষয়ে মাস্টার অব বিজনেস অ্যাডমিনিস্ট্রেশন (MBA) ডিগ্রি। ব্যাংকিং, ফিন্যান্স, ক্রেডিট রিস্ক ম্যানেজমেন্ট বা ফিন্যান্সিয়াল রিস্ক ম্যানেজমেন্ট সংশ্লিষ্ট পেশাগত ডিগ্রি বা সার্টিফিকেশন (CFA, FRM, CA, CMA, JAIBB বা AIBB) থাকলে অতিরিক্ত অগ্রাধিকার দেওয়া হবে। গভর্ন্যান্স, ক্রেডিট রিস্ক ম্যানেজমেন্ট, করপোরেট ক্রেডিট, এসএমই ক্রেডিট এবং স্ট্র্যাটেজিক ফিন্যান্সিয়াল লিডারশিপে বিশেষ দক্ষতা। • কৌশলগত ও বাণিজ্যিক দূরদর্শিতা এবং মাল্টি-সেগমেন্ট ক্রেডিট ব্যবস্থাপনায় পারদর্শিতা। • ফিন্যান্সিয়াল স্টেটমেন্ট অ্যানালাইসিস, ক্যাশ ফ্লো অ্যাসেসমেন্ট, ক্রেডিট স্ট্রাকচারিং, ইন্ডাস্ট্রি অ্যানালাইসিস ও রিস্ক গ্রেডিংয়ে গভীর জ্ঞান। • জটিল ও বৃহৎ অঙ্কের ক্রেডিট লেনদেনে স্বাধীন ও বস্তুনিষ্ঠ সিদ্ধান্ত গ্রহণের সক্ষমতা। • পেশাদার টিম পরিচালনা, মেন্টরিং এবং পারফরম্যান্স সংস্কৃতি গড়ে তোলার নেতৃত্বগুণ। • সিনিয়র লিডারশিপ, ব্যবসায়িক বিভাগ ও রেগুলেটরদের সাথে অংশীদারিত্ব ও কার্যকর স্টেকহোল্ডার ম্যানেজমেন্ট দক্ষতা। • বাংলাদেশ ব্যাংকের রেগুলেশন, প্রুডেনশিয়াল গাইডলাইনস ও রিস্ক গভর্ন্যান্স ফ্রেমওয়ার্ক সম্পর্কে সম্যক ধারণা। • ডিজিটাল রূপান্তর, ক্রেডিট অ্যানালিটিক্স ব্যবহার এবং আধুনিক প্রযুক্তি-ভিত্তিক ঝুঁকি ব্যবস্থাপনায় আগ্রহ। • উচ্চপর্যায়ের যোগাযোগ, প্রেজেন্টেশন ও নেগোসিয়েশন দক্ষতা। • পেশাগত সততা, গোপনীয়তা রক্ষা এবং কঠোর ক্রেডিট শৃঙ্খলা মেনে চলার মানসিকতা।",
+          "experience": "স্বনামধন্য ব্যাংক বা আর্থিক প্রতিষ্ঠানে ক্রেডিট রিস্ক ম্যানেজমেন্টে ন্যূনতম ১৪ বছরের সংশ্লিষ্ট কাজের অভিজ্ঞতা। CMSME, রিটেল এবং করপোরেট ক্রেডিটে প্রত্যক্ষ অভিজ্ঞতা এবং সিনিয়র ক্রেডিট লিডারশিপ পদে একাধিক ক্রেডিট ফাংশন ও টিম পরিচালনার বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-02",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "১৫ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/lankabangla-finance-plc-/lankabangla103a.html",
+      "circularUrl": "https://bdgovtjob.net/lankabangla-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/lankabangla_finance_plc_-_head_of_legal_affairs_job_circular_2026_1205_080451.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/lankabangla_finance_plc_-_vice_president_-_credit_risk_management_job_circular_2026_1205_080447.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা / বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বনিম্ন ৩৫ বছর",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর / প্রফেশনাল ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1565140",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Associate Manager, Commercial Inward Remittance, Payments and Transactions Operations",
+      "organization": "BRAC Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Associate Manager, Commercial Inward Remittance, Payments and Transactions Operations",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor’s or Master’s degree from a UGC-approved university with a strong academic record.",
+          "experience": "4 to 5 years"
+        },
+        {
+          "title": "Officer / Associate Manager - Medium Business Documentation, CAD",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor’s degree from a reputed university with a satisfactory academic track record.",
+          "experience": "3 to 4 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-08",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "Dec 15, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565140",
+      "circularUrl": "https://bdjobs.com/h/details/1565140",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor’s or Master’s degree from a UGC-approved university with a strong academic record."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1565414",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "CAD Officer - Inspection & Assessment Unit(Up to EO)",
+      "organization": "Bank Asia PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "CAD Officer - Inspection & Assessment Unit(Up to EO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Minimum Bachelor`s degree from a recognized university in Science or Commerce.Graduates in Mathematics, Statistics, Accounting, Finance, Supply Chain Management, or other relevant disciplines will be preferred.Candidates with strong numerical, analytical, and financial assessment skills will be given preference.",
+          "experience": "At least 2 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-08",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "Dec 15, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565414",
+      "circularUrl": "https://bdjobs.com/h/details/1565414",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Minimum Bachelor`s degree from a recognized university in Science or Commerce.Graduates in Mathematics, Statistics, Accounting, Finance, Supply Chain Management, or other relevant disciplines will be preferred.Candidates with strong numerical, analytical, and financial assessment skills will be given preference."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1562083",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "MIS Officer - Card & Retail Recovery (JO to Officer)",
+      "organization": "The Premier Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "MIS Officer - Card & Retail Recovery (JO to Officer)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Science (BSc) in Computer Science & Engineering Bachelor of Business Administration (BBA) Bachelor’s degree in any reputed university with no third Division/Class.",
+          "experience": "At least 3 years"
+        },
+        {
+          "title": "MIS Officer Up to SEO",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Master of Business Administration (MBA) Bachelor of Science (BSc) in Computer Science & Engineering Bachelor’s degree in any reputed university.",
+          "experience": "At least 3 years"
+        },
+        {
+          "title": "Retail Recovery Officer (JO to Officer)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "2 to 3 years"
+        },
+        {
+          "title": "Card Recovery Officer (JO to Officer)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Graduation in any reputed university.",
+          "experience": "2 to 3 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-30",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "Dec 15, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1562083",
+      "circularUrl": "https://bdjobs.com/h/details/1562083",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor of Science (BSc) in Computer Science & Engineering Bachelor of Business Administration (BBA) Bachelor’s degree in any reputed university with no third Division/Class."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1564843",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Head of Islamic Banking Division (SAVP-SVP)",
+      "organization": "Community Bank Bangladesh PLC.",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Head of Islamic Banking Division (SAVP-SVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Post-Graduation preferably in Banking & Finance/Marketing/Economics/Islamic Banking & Finance/Business Administration or other related discipline from UGC approved reputed university.Professional degree in Shariah Law/certification in Islamic Banking will be an added advantage.",
+          "experience": "At least 12 years"
+        },
+        {
+          "title": "Company Secretary (VP-EVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 15 years"
+        },
+        {
+          "title": "Chief Risk Officer (VP-EVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 15 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-07",
+      "closingDate": "2026-12-15",
+      "closingDateRaw": "Dec 15, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564843",
+      "circularUrl": "https://bdjobs.com/h/details/1564843",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Post-Graduation preferably in Banking & Finance/Marketing/Economics/Islamic Banking & Finance/Business Administration or other related discipline from UGC approved reputed university.Professional degree in Shariah Law/certification in Islamic Banking will be an added advantage."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-15"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1558307",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Head of Common Services Division (AVP-VP)",
+      "organization": "Modhumoti Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Head of Common Services Division (AVP-VP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 10 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-19",
+      "closingDate": "2026-12-17",
+      "closingDateRaw": "Dec 17, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1558307",
+      "circularUrl": "https://bdjobs.com/h/details/1558307",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564909",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Recruitment Partner (Up to SEO)",
+      "organization": "Bank Asia PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Recruitment Partner (Up to SEO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Minimum four-year graduation in Human Resource Management, Business Administration, Management, Finance, Economics, or a relevant discipline from an UGC recognized university.MBA or Master`s degree, preferably with a major in Human Resource Management, will be considered as an added advantage.Professional certification in Human Resource Management will be preferred.",
+          "experience": "At least 5 years"
+        },
+        {
+          "title": "CRM Specialist -Retail Credit(Up to EO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Graduation/Post-graduation from a recognized university.Sound knowledge of credit assessment, consumer financing, credit risk management and Bangladesh Bank regulations.",
+          "experience": "At least 4 years"
+        },
+        {
+          "title": "CRM Specialist - Card Credit (Up to SEO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Graduation/Post-graduation from a recognized university.Sound knowledge of credit assessment, consumer financing,credit risk management and Bangladesh Bank regulations.",
+          "experience": "At least 4 years"
+        },
+        {
+          "title": "Head of Special Asset Management Division (SAMD) - SEVP / DMD",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Business Administration (BBA) in Accounting Bachelor of Business Administration (BBA) in Finance Graduation or equivalent in Business Administration, Finance, Banking, Economics, Accounting, Law or any other relevant discipline from a reputed university.Relevant professional qualifications will be considered an added advantage.",
+          "experience": "At least 15 years"
+        },
+        {
+          "title": "Head of Credit Risk Management Division (CRMD)-EVP to SEVP",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Business Administration (BBA) Bachelor of Business Studies (BBS) in Accounting Bachelor of Business Studies (BBS) in Finance Bachelor of Business Studies (BBS) in Banking Graduation or equivalent in Business Administration, Finance, Banking, Economics, Accounting or any other relevant discipline from a reputed university.Relevant professional qualifications will be considered an added advantage.",
+          "experience": "At least 15 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-07",
+      "closingDate": "2026-12-17",
+      "closingDateRaw": "Dec 17, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564909",
+      "circularUrl": "https://bdjobs.com/h/details/1564909",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Minimum four-year graduation in Human Resource Management, Business Administration, Management, Finance, Economics, or a relevant discipline from an UGC recognized university.MBA or Master`s degree, preferably with a major in Human Resource Management, will be considered as an added advantage.Professional certification in Human Resource Management will be preferred."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1563069",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Associate",
+      "organization": "A Reputed Bank",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Associate",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor’s degree from a UGC-approved university, with no third division"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-18",
+      "closingDateRaw": "Dec 18, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1563069",
+      "circularUrl": "https://bdjobs.com/h/details/1563069",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor’s degree from a UGC-approved university, with no third division"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1558354",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Project Specialist (Consultant Terms)",
+      "organization": "King Abdullah Bin Abdulaziz Program, Islamic Development Bank",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Project Specialist (Consultant Terms)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Science (BSc) Bachelor of Social Science (BSS) in Development Studies Bachelor`s degree in Engineering, Project Management, Development Studies or a relevant discipline. Master`s degree is preferable.",
+          "experience": "At least 5 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-19",
+      "closingDate": "2026-12-18",
+      "closingDateRaw": "Dec 18, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1558354",
+      "circularUrl": "https://bdjobs.com/h/details/1558354",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor of Science (BSc) Bachelor of Social Science (BSS) in Development Studies Bachelor`s degree in Engineering, Project Management, Development Studies or a relevant discipline. Master`s degree is preferable."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-3428",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "প্রিমিয়ার ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Premier Bank Job Circular 2026",
+      "titleBn": "প্রিমিয়ার ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Premier Bank Job Circular 2026",
+      "organization": "প্রিমিয়ার ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "বিজনেস সাপোর্ট অফিসার (বিএসও) – ক্রেডিট কার্ড সেলস অ্যান্ড অ্যালায়েন্স ম্যানেজমেন্ট (এইচআর কন্ট্রাকচুয়াল)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ এবং পারফরম্যান্স-ভিত্তিক কমিশন",
+          "qualification": "ন্যূনতম স্নাতক বা সমমানের ডিগ্রি। শিক্ষা জীবনের কোনো স্তরেই ৩য় বিভাগ বা শ্রেণি গ্রহণযোগ্য নয়। ব্যাংকিং প্রোডাক্ট, ক্রেডিট কার্ড ডকুমেন্টেশন, কেওয়াইসি (KYC) এবং ক্রেডিট কার্ডের যোগ্যতা যাচাই সংক্রান্ত বিষয়ে প্রাথমিক ধারণা। • ফিল্ড-বেজড এবং লক্ষ্যমাত্রা (KPI) ভিত্তিক পরিবেশে কাজ করার মানসিকতা। • চমৎকার যোগাযোগ দক্ষতা, পারস্পরিক সম্পর্ক স্থাপন এবং নেগোসিয়েশন দক্ষতা। • স্ব-প্রণোদিত, উদ্যমী এবং সেলস টার্গেট পূরণে আগ্রহী হতে হবে।",
+          "experience": "সংশ্লিষ্ট ক্ষেত্রে ন্যূনতম ০১ বছরের অভিজ্ঞতা। ব্যাংক বা গ্রুপ অব কোম্পানিতে কাজের অভিজ্ঞতা সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে।"
+        },
+        {
+          "title": "MIS Officer – Card & Retail Recovery (JO to Officer)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ এবং গ্রুপ ইন্স্যুরেন্স সুবিধা।",
+          "qualification": "কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং-এ বিএসসি (BSc), বিবিএ (BBA) অথবা যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক ডিগ্রি। শিক্ষা জীবনের কোনো পর্যায়েই ৩য় বিভাগ বা শ্রেণি গ্রহণযোগ্য নয়। ব্যাংক বা আর্থিক প্রতিষ্ঠানে রিপোর্টিং, ডাটা অ্যানালাইসিস বা রেগুলেটরি রিপোর্টিংয়ে ন্যূনতম ৩ বছরের অভিজ্ঞতা। • এমআইএস (MIS), ম্যানেজমেন্ট রিপোর্টিং, ডাটা অ্যানালাইসিস বা পোর্টফোলিও মনিটরিংয়ে সংশ্লিষ্ট অভিজ্ঞতা। • কার্ড বিজনেস, রিটেইল ব্যাংকিং বা কালেকশন ও রিকভারি বিভাগে অভিজ্ঞ প্রার্থীদের অগ্রাধিকার দেওয়া হবে। • কোর ব্যাংকিং প্ল্যাটফর্ম যেমন: Bank Ultimus, T24, Finacle, Oracle, FLEXCUBE, Flora Bank বা অনুরূপ সিস্টেম পরিচালনায় দক্ষ। • ডাটা এক্সট্রাকশন এবং সিস্টেম ইন্টিগ্রেশন (APIs) সম্পর্কে জানাশোনা। • অ্যানালিটিক্যাল স্কিল, বিজনেস অ্যানালাইসিস এবং ডাটা ম্যানেজমেন্টে দক্ষতা।",
+          "experience": "কমপক্ষে ৩ বছরের অভিজ্ঞতা।"
+        },
+        {
+          "title": "এমআইএস অফিসার (এসইও পর্যন্ত)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ এবং গ্রুপ ইন্স্যুরেন্স সুবিধা",
+          "qualification": "এমবিএ (MBA) বিএসসি ইন কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং (BSc in CSE) অথবা যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক ডিগ্রি। এমএস এক্সেল, পাওয়ার বিআই (Power BI), ট্যাবলিউ (Tableau), স্যাপ ক্রিস্টাল রিপোর্টস (SAP Crystal Reports) বা এসএসআরএস (SSRS) টুলসে দক্ষতা। • এসকিউএল (SQL) এবং ডাটাবেস (Oracle বা SQL Server) বিষয়ে জানাশোনা। • কোর ব্যাংকিং প্ল্যাটফর্ম (Bank Ultimus, T24, Finacle, Oracle, FLEXCUBE, FloraBank ইত্যাদি) সম্পর্কে ধারণা। • ডাটা এক্সট্রাকশন এবং সিস্টেম ইন্টিগ্রেশন (APIs) সম্পর্কে দক্ষতা। • রেগুলেটরি রিপোর্টিং এবং সিবিএস অপারেশনস (CL, RIT, RBS, CIB) সম্পর্কে ধারণা।",
+          "experience": "ন্যূনতম ৩ বছরের অভিজ্ঞতা (ব্যাংক বা আর্থিক প্রতিষ্ঠানে রিপোর্টিং, ডাটা অ্যানালাইসিস বা রেগুলেটরি রিপোর্টিংয়ে অভিজ্ঞতা সম্পন্নদের অগ্রাধিকার দেওয়া হবে)।"
+        },
+        {
+          "title": "Card Recovery Officer (JO to Officer)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজসহ গ্রুপ ইন্স্যুরেন্স সুবিধা।",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় হতে স্নাতক বা সম্মান ডিগ্রি। ক্রেডিট কার্ড কালেকশন এবং রিকভারি ম্যানেজমেন্টে দক্ষতা। • ডিলিনকুয়েন্সি বাকেট অ্যানালাইসিস এবং পোর্টফোলিও মনিটরিং করার সক্ষমতা। • সেটেলমেন্ট নেগোসিয়েশন এবং রিকভারি স্ট্র্যাটেজি নির্ধারণে দক্ষ। • টিম এবং আউটসোর্সড এজেন্সি ম্যানেজমেন্টে অভিজ্ঞতা। • কার্ড অপারেশন, ব্যাংকিং নীতিমালা এবং রেগুলেটরি রিকোয়ারমেন্টস সম্পর্কে সম্যক ধারণা। • এমআইএস (MIS) অ্যানালিটিক্যাল রিপোর্টিং এবং স্টেকহোল্ডার কোঅর্ডিনেশনে দক্ষ হতে হবে।",
+          "experience": "২ থেকে ৩ বছরের অভিজ্ঞতা। প্রার্থীকে অবশ্যই ব্যাংক বা আর্থিক প্রতিষ্ঠানে ক্রেডিট কার্ড বিজনেস, কালেকশন ও রিকভারি অথবা ডিলিনকুয়েন্সি ম্যানেজমেন্টে অভিজ্ঞ হতে হবে।"
+        },
+        {
+          "title": "রিটেইল রিকভারি অফিসার (জুনিয়র অফিসার থেকে অফিসার)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ এবং গ্রুপ ইন্স্যুরেন্স সুবিধা।",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক বা সমমানের ডিগ্রি। কার্ড রিকভারি টিম পরিচালনায় অভিজ্ঞতা সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে। • বাংলাদেশ ব্যাংক এবং অন্যান্য নিয়ন্ত্রক সংস্থার সাথে লিয়াজোঁ বা যোগাযোগের অভিজ্ঞতা অগ্রাধিকার পাবে। • চমৎকার ড্রাফটিং, সমন্বয় এবং ফলো-আপ করার দক্ষতা। • নির্ভুলতা এবং পেশাদারিত্বের সাথে প্রাতিষ্ঠানিক গোপনীয় ও সময়সাপেক্ষ বিষয়গুলো পরিচালনার সক্ষমতা। • ক্রেডিট রিকভারি এবং রেগুলেটরি কমপ্লায়েন্স বিষয়ে জ্ঞান।",
+          "experience": "ব্যাংকিং বা আর্থিক প্রতিষ্ঠানে ন্যূনতম ২ থেকে ৩ বছরের অভিজ্ঞতা থাকতে হবে (বিশেষ করে ক্রেডিট কার্ড বিজনেস, কালেকশন ও রিকভারি বা ডেলিঙ্কুয়েন্সি ম্যানেজমেন্টে অভিজ্ঞতা থাকতে হবে)।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-06",
+      "closingDate": "2026-12-20",
+      "closingDateRaw": "পদভেদে ১৫, ২০ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://recruitment.thepremierbankplc.com",
+      "circularUrl": "https://bdgovtjob.net/premier-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/bso-_credit_card_sales_alliance_management_hr_contractual_-_the_premier_bank_plc_job_circular_2026_1205_080518.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/mis_officer_-_card_retail_recovery_jo_to_officer_-_the_premier_bank_plc_job_circular_2026_1205_080257.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/mis_officer_up_to_seo_-_the_premier_bank_plc_job_circular_2026_1205_080304.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/card_recovery_officer_jo_to_officer_-_the_premier_bank_plc_job_circular_2026_1205_080309.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/retail_recovery_officer_jo_to_officer_-_the_premier_bank_plc_job_circular_2026_1205_080316.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা / বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বনিম্ন ২৫ থেকে সর্বোচ্চ ৪২ বছর (পদভেদে)",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "qualificationSummary": "বিএসসি ইঞ্জিনিয়ারিং / স্নাতক / স্নাতকোত্তর ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564947",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Transaction Service Officer",
+      "organization": "IFIC Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Transaction Service Officer",
+          "vacancies": "1",
+          "salaryScale": "Tk. 36700 (Monthly)",
+          "qualification": "Minimum Qualifications to Apply: Minimum Graduate with no 3rd Class/Division/Equivalent CGPA at any stage of the Education. Academic results must be officially published at the time of application."
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-08",
+      "closingDate": "2026-12-20",
+      "closingDateRaw": "Dec 20, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564947",
+      "circularUrl": "https://bdjobs.com/h/details/1564947",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "salarySummary": "Tk. 36700 (Monthly)",
+        "qualificationSummary": "Minimum Qualifications to Apply: Minimum Graduate with no 3rd Class/Division/Equivalent CGPA at any stage of the Education. Academic results must be officially published at the time of application."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564523",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Shariah Compliance Officer (Muraquib): Senior Officer to Senior Executive Officer",
+      "organization": "Bengal Commercial Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Shariah Compliance Officer (Muraquib): Senior Officer to Senior Executive Officer",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Graduation/ Post-Graduation/ Equivalent degree from a recognized university with no 3rd division or class in any academic record"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-07",
+      "closingDate": "2026-12-20",
+      "closingDateRaw": "Dec 20, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564523",
+      "circularUrl": "https://bdjobs.com/h/details/1564523",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Graduation/ Post-Graduation/ Equivalent degree from a recognized university with no 3rd division or class in any academic record"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1563630",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "BSO- Credit Card Sales & Alliance Management (HR Contractual)",
+      "organization": "The Premier Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "BSO- Credit Card Sales & Alliance Management (HR Contractual)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Minimum Bachelor’s Degree with No Third Division in any examination.",
+          "experience": "At least 1 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-20",
+      "closingDateRaw": "Dec 20, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1563630",
+      "circularUrl": "https://bdjobs.com/h/details/1563630",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Minimum Bachelor’s Degree with No Third Division in any examination."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1565163",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Associate Manager to Manager, Security Governance, Risk & Compliance (GRC)",
+      "organization": "Mutual Trust Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Associate Manager to Manager, Security Governance, Risk & Compliance (GRC)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Graduation from a UGC-approved university with a satisfactory academic track record in Computer Science or similar fields.No third division/class or equivalent CGPA is allowed at any stage of the academic career",
+          "experience": "At least 4 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-08",
+      "closingDate": "2026-12-20",
+      "closingDateRaw": "Dec 20, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565163",
+      "circularUrl": "https://bdjobs.com/h/details/1565163",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Graduation from a UGC-approved university with a satisfactory academic track record in Computer Science or similar fields.No third division/class or equivalent CGPA is allowed at any stage of the academic career"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-20913",
+      "category": "govt_grade_9_10",
       "title": "১৩ পদে বাংলাদেশ প্রতিযোগিতা কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ CCB Job Circular 2026",
       "titleBn": "১৩ পদে বাংলাদেশ প্রতিযোগিতা কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬ CCB Job Circular 2026",
       "organization": "বাংলাদেশ প্রতিযোগিতা কমিশন",
@@ -304,7 +1783,41 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-10T05:20:29.538Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1565807",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Head of Loan Recovery Division (AVP - SVP)",
+      "organization": "Modhumoti Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Head of Loan Recovery Division (AVP - SVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor degree in any discipline Minimum Graduation in any discipline from any reputed university with no 3rd class in whole academic record.",
+          "experience": "At least 10 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-09",
+      "closingDate": "2026-12-21",
+      "closingDateRaw": "Dec 21, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565807",
+      "circularUrl": "https://bdjobs.com/h/details/1565807",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor degree in any discipline Minimum Graduation in any discipline from any reputed university with no 3rd class in whole academic record."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-14115",
@@ -364,6 +1877,7 @@
     },
     {
       "id": "bdgovtjob-4336",
+      "category": "govt_grade_9_10",
       "title": "৭৪৬ পদে জাতীয় নিরাপত্তা গোয়েন্দা নিয়োগ বিজ্ঞপ্তি ২০২৬ – NSI Job Circular 2026",
       "titleBn": "৭৪৬ পদে জাতীয় নিরাপত্তা গোয়েন্দা নিয়োগ বিজ্ঞপ্তি ২০২৬ – NSI Job Circular 2026",
       "organization": "জাতীয় নিরাপত্তা গোয়েন্দা",
@@ -463,10 +1977,11 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-8252",
+      "category": "govt_grade_9_10",
       "title": "৪৪ পদে রবীন্দ্র বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬",
       "titleBn": "৪৪ পদে রবীন্দ্র বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬",
       "organization": "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ",
@@ -580,10 +2095,191 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1564763",
+      "category": "bank_mto",
+      "bankType": "private_bank",
+      "title": "Back Office Manager - Retail and Card Recovery (SEO-AVP)",
+      "organization": "The Premier Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Back Office Manager - Retail and Card Recovery (SEO-AVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Four years graduation in any reputed university with no third division",
+          "experience": "At least 8 years"
+        },
+        {
+          "title": "Profile Assessment Officer - Card & Retail Recovery (JO - Officer)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "experience": "At least 2 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-07",
+      "closingDate": "2026-12-24",
+      "closingDateRaw": "Dec 24, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1564763",
+      "circularUrl": "https://bdjobs.com/h/details/1564763",
+      "additionalInfo": {
+        "location": "Dhaka",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Four years graduation in any reputed university with no third division"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "id": "bank-bdgovtjob-21382",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "nbfi",
+      "title": "সাউথ বাংলা এগ্রিকালচার এন্ড কমার্স (SBAC) ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "সাউথ বাংলা এগ্রিকালচার এন্ড কমার্স (SBAC) ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "এসবিএসি ব্যাংক ইনভেস্টমেন্ট লিমিটেড",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Business Development Executive (EO to FAVP)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "প্রতিষ্ঠানের নীতি অনুযায়ী। অন্যান্য সুবিধার মধ্যে রয়েছে- উৎসব বোনাস, প্রভিডেন্ট ফান্ড (PF) এবং গ্র্যাচুইটি ফান্ড (GF)।",
+          "qualification": "ইউজিসি (UGC) অনুমোদিত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর বা ৪ বছর মেয়াদী স্নাতক ডিগ্রি (ফাইন্যান্স, অ্যাকাউন্টিং, ম্যানেজমেন্ট বা মার্কেটিং বিষয় অগ্রাধিকার পাবে)। শিক্ষাজীবনের কোনো স্তরেই ৩য় বিভাগ/শ্রেণি বা সিজিপিএ ৩.০০ এর নিচে গ্রহণযোগ্য হবে না। ক্যাপিটাল মার্কেট, ইনভেস্টমেন্ট বা ফাইন্যান্স সংশ্লিষ্ট পেশাদার যোগ্যতা থাকলে অগ্রাধিকার দেওয়া হবে। ব্রোকারেজ বিজনেস ডেভেলপমেন্ট এবং ক্লায়েন্ট সংগ্রহের ট্র্যাক রেকর্ড থাকতে হবে। • DSE, CSE, CDBL, সিকিউরিটিজ ট্রেডিং এবং ব্রোকারেজ অপারেশন সম্পর্কে বাস্তব জ্ঞান থাকতে হবে। • অনলাইন ট্রেডিং, ডিজিটাল ব্রোকারেজ বা ফিনটেক (FinTech) কাজে অভিজ্ঞতা অতিরিক্ত যোগ্যতা হিসেবে বিবেচিত হবে। • বিশ্লেষণাত্মক ক্ষমতা (Analytical Skill), কাস্টমার সার্ভিস, ডেটা ম্যানেজমেন্ট এবং রিপোর্টিংয়ে দক্ষতা।",
+          "experience": "বাংলাদেশের পুঁজিবাজার, সিকিউরিটিজ বা স্টক ব্রোকারেজ ইন্ডাস্ট্রিতে ন্যূনতম ৫ থেকে ৭ বছরের পেশাদার অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ব্রাঞ্চ ম্যানেজার (Branch Manager)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "কোম্পানির নীতিমালা অনুযায়ী। অন্যান্য সুযোগ-সুবিধা হিসেবে সপ্তাহে ২ দিন ছুটি, উৎসব বোনাস, পারফরম্যান্স বোনাস, প্রভিডেন্ট ফান্ড (PF) এবং গ্র্যাচুইটি (GF) প্রদান করা হবে।",
+          "qualification": "ইউজিসি অনুমোদিত যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ফিন্যান্স, অ্যাকাউন্টিং, ম্যানেজমেন্ট অথবা মার্কেটিং বিষয়ে ৪ বছর মেয়াদী স্নাতক বা স্নাতকোত্তর ডিগ্রি। শিক্ষাজীবনের কোনো স্তরে ৩য় বিভাগ/শ্রেণি বা ৩.০০ এর নিচে সিজিপিএ (CGPA) গ্রহণযোগ্য হবে না। ক্যাপিটাল মার্কেট, ইনভেস্টমেন্ট, ফিন্যান্স বা সংশ্লিষ্ট বিষয়ে প্রফেশনাল ডিগ্রিধারীরা অগ্রাধিকার পাবেন। ব্রোকারেজ ব্যবসার উন্নয়ন, রেভিনিউ জেনারেশন এবং ক্লায়েন্ট বৃদ্ধিতে সফল ট্র্যাক রেকর্ড থাকতে হবে। • ডিএসই (DSE), সিএসই (CSE), সিডিবিএল (CDBL), সিকিউরিটিজ ট্রেডিং এবং ব্রোকারেজ অপারেশন সম্পর্কে গভীর জ্ঞান। • বাংলাদেশের পুঁজিবাজারের রেগুলেটরি এনভায়রনমেন্ট বা নীতিমালা সম্পর্কে ভালো ধারণা। • অনলাইন ট্রেডিং, ডিজিটাল ব্রোকারেজ অথবা ফিনটেক (FinTech) বিষয়ে অভিজ্ঞতা অতিরিক্ত যোগ্যতা হিসেবে বিবেচিত হবে। • বিজনেস টিম পরিচালনা ও উন্নয়নে পারদর্শী হতে হবে।",
+          "experience": "শেয়ার ব্রোকারেজ বা সিকিউরিটিজ হাউসে ন্যূনতম ৫ বছরের পেশাদার অভিজ্ঞতা থাকতে হবে। বাংলাদেশের পুঁজিবাজার, সিকিউরিটিজ বা স্টক ব্রোকারেজ শিল্পে কাজ করার বাস্তব অভিজ্ঞতা প্রয়োজন। সিকিউরিটিজ/ব্রোকারেজ হাউস বা সংশ্লিষ্ট প্রতিষ্ঠানে সিনিয়র ম্যানেজমেন্ট অথবা বিজনেস লিডারশিপ রোলে কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "বিজনেস ডেভেলপমেন্ট এক্সিকিউটিভ (অফিসার – এফইও)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "প্রতিষ্ঠানের নীতিমালা অনুযায়ী (অন্যান্য সুবিধার মধ্যে উৎসব বোনাস, প্রভিডেন্ট ফান্ড এবং গ্র্যাচুইটি বিদ্যমান)",
+          "qualification": "ইউজিসি অনুমোদিত কোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ফিন্যান্স, অ্যাকাউন্টিং, ম্যানেজমেন্ট অথবা মার্কেটিং বিষয়ে ৪ বছরের স্নাতক বা স্নাতকোত্তর ডিগ্রি। কোনো পরীক্ষায় ৩য় বিভাগ/শ্রেণী বা সমমানের সিজিপিএ (৩.০০ এর নিচে) গ্রহণযোগ্য হবে না। ক্যাপিটাল মার্কেট, ইনভেস্টমেন্ট, ফিন্যান্স বা সংশ্লিষ্ট বিষয়ে পেশাদার যোগ্যতা থাকলে অতিরিক্ত সুবিধা হিসেবে গণ্য হবে। ব্রোকারেজ বিজনেস ডেভেলপমেন্ট, রেভিনিউ জেনারেশন এবং ক্লায়েন্ট একুইজিশনে প্রমাণিত ট্র্যাক রেকর্ড। • ডিএসই (DSE), সিএসই (CSE), সিডিবিএল (CDBL), সিকিউরিটিজ ট্রেডিং এবং ব্রোকারেজ অপারেশন সম্পর্কে শক্তিশালী বাস্তব জ্ঞান। • বাংলাদেশের পুঁজিবাজার নিয়ন্ত্রণকারী নিয়মকানুন সম্পর্কে ভালো ধারণা। • অনলাইন ট্রেডিং, ডিজিটাল ব্রোকারেজ অথবা ফিনটেক (FinTech) ক্ষেত্রে অভিজ্ঞতা থাকলে অগ্রাধিকার দেওয়া হবে। • বিশ্লেষণাত্মক দক্ষতা, ডেটা ম্যানেজমেন্ট, রিপোর্টিং এবং কাস্টমার সার্ভিসে পারদর্শিতা।",
+          "experience": "বাংলাদেশের পুঁজিবাজার, সিকিউরিটিজ অথবা স্টক ব্রোকারেজ শিল্পে ন্যূনতম ২ বছরের পেশাদার অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-04",
+      "closingDate": "2026-12-25",
+      "closingDateRaw": "২৫ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/sbac-bank-investment-limited/sbacinv3a.html",
+      "circularUrl": "https://bdgovtjob.net/sbac-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/sbac_bank_investment_limited_-_2_job_circular_2026_1205_080512.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/sbac_bank_investment_limited_-_branch_manager_job_circular_2026_1205_080503.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/sbac_bank_investment_limited_job_circular_2026_1205_080508.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী (পদভেদে)",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1561069",
+      "category": "bank_mto",
+      "bankType": "nbfi",
+      "title": "Branch Manager",
+      "organization": "SBAC BANK Investment Limited",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Branch Manager",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Post-Graduation / 4 years graduation, preferably in Finance / Accounting / Management / Marketing from a recognized UGC-approved University.3rd division/class or equivalent CGPA (below 3.00) in any examination will not be allowed.Professional qualifications in capital market, investment, finance, or related areas will be an advantage.",
+          "experience": "At least 5 years"
+        },
+        {
+          "title": "Business Development Executive (EO to FAVP)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Post-Graduation / 4 years graduation, preferably in Finance / Accounting / Management / Marketing from a recognized UGC-approved University.3rd division/class or equivalent CGPA (below 3.00) in any examinations will not be allowed.Professional qualifications in capital market, investment, finance, or related areas will be an advantage.",
+          "experience": "5 to 7 years"
+        },
+        {
+          "title": "Business Development Executive (Officer - FEO)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Post-Graduation / 4 years graduation, preferably in Finance / Accounting / Management / Marketing from a recognized UGC-approved University.3rd division/class or equivalent CGPA (below 3.00) in any examinations will not be allowed.Professional qualifications in capital market, investment, finance, or related areas will be an advantage.",
+          "experience": "At least 2 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-11-26",
+      "closingDate": "2026-12-25",
+      "closingDateRaw": "Dec 25, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1561069",
+      "circularUrl": "https://bdjobs.com/h/details/1561069",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Post-Graduation / 4 years graduation, preferably in Finance / Accounting / Management / Marketing from a recognized UGC-approved University.3rd division/class or equivalent CGPA (below 3.00) in any examination will not be allowed.Professional qualifications in capital market, investment, finance, or related areas will be an advantage."
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z",
+      "allClosingDates": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "id": "bdjobs-bank-1565402",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Sub-Branch In-Charge / Manager (Officer to Executive Officer)",
+      "organization": "Bengal Commercial Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Sub-Branch In-Charge / Manager (Officer to Executive Officer)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor of Business Administration (BBA) Graduation degree preferably in a business-related discipline, from any reputed public/private University with no Third Class/Division"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-09",
+      "closingDate": "2026-12-25",
+      "closingDateRaw": "Dec 25, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1565402",
+      "circularUrl": "https://bdjobs.com/h/details/1565402",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor of Business Administration (BBA) Graduation degree preferably in a business-related discipline, from any reputed public/private University with no Third Class/Division"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-25098",
+      "category": "govt_grade_9_10",
       "title": "৪০০০ পদে পুলিশ সাব-ইন্সপেক্টর এসআই নিয়োগ বিজ্ঞপ্তি ২০২৬ Police SI job circular 2026",
       "titleBn": "৪০০০ পদে পুলিশ সাব-ইন্সপেক্টর এসআই নিয়োগ বিজ্ঞপ্তি ২০২৬ Police SI job circular 2026",
       "organization": "বাংলাদেশ পুলিশ",
@@ -621,7 +2317,49 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-1687",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "govt_bank",
+      "title": "১৫০ পদে বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Bangladesh Bank Job Circular 2026",
+      "titleBn": "১৫০ পদে বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Bangladesh Bank Job Circular 2026",
+      "organization": "বাংলাদেশ ব্যাংক",
+      "grades": [
+        9
+      ],
+      "matchingPosts": [
+        {
+          "title": "সহকারী পরিচালক",
+          "grade": 9,
+          "vacancies": "১৫০টি",
+          "salaryScale": "নবম গ্রেড (জাতীয় বেতন স্কেল, ২০২৬ অনুযায়ী টাকা ৪৪০০০-৪৬২০০-৪৮৬০০-৫১০০০-৫৩৫০০-৫৬২০০-৫৯০০০-৬২০০০-৬৫১০০-৬৮৩০০-৭১৭০০-৭৫৩০০-৭৯১০০-৮৩০০০-৮৭২০০-৯১৫০০-৯৬১০০-১০০৯০০-১০৫৯০০ স্কেল)",
+          "qualification": "ক. স্বীকৃত বোর্ড হতে এইচ.এস.সি/সমমান পরীক্ষা পাসের পর স্বীকৃত কোন বিশ্ববিদ্যালয় হতে ০৪ বছর মেয়াদী স্নাতক ডিগ্রী অথবা স্বীকৃত কোন বিশ্ববিদ্যালয় হতে স্নাতকসহ যে কোন বিষয়ে স্নাতকোত্তর ডিগ্রী। স্নাতকোত্তর ডিগ্রীর ক্ষেত্রে স্নাতক ও স্নাতকোত্তর ডিগ্রীর সম্মিলিত মেয়াদ ন্যূনতম ০৪ বছর হতে হবে। মাধ্যমিক স্কুল সার্টিফিকেট এবং তদূর্ধ্ব পর্যায়ের পরীক্ষাসমূহে ন্যূনতম ০২ টিতে প্রথম বিভাগ/শ্রেণি বা সমমানের জি.পি.এ থাকতে হবে। খ. শিক্ষা জীবনের কোনো পর্যায়েই ৩য় বিভাগ/শ্রেণি বা সমমানের জি.পি.এ গ্রহণযোগ্য হবে না।"
+        }
+      ],
+      "totalVacancies": "১৫০ জন",
+      "publishedDate": "2026-12-01",
+      "closingDate": "2026-12-27",
+      "closingDateRaw": "২৭ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://erecruitment.bb.org.bd",
+      "circularUrl": "https://bdgovtjob.net/bangladesh-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/c6-bangladesh-bank-job-circular-2026_1.jpg",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/c6-bangladesh-bank-job-circular-2026_2.jpg"
+      ],
+      "additionalInfo": {
+        "applicationFee": "২০০/- টাকা",
+        "location": "ঢাকা সহ দেশের বিভিন্ন ব্যাংকের কার্যালয়ে",
+        "ageLimit": "০১ নভেম্বর ২০২৬ তারিখে ২১ থেকে ৩২ বছর",
+        "qualificationSummary": "৪ বছর মেয়াদী স্নাতক বা স্নাতকোত্তর পাস"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-14406",
@@ -712,7 +2450,41 @@
       "lastSeenAt": "2026-12-09T17:30:34.701Z"
     },
     {
+      "id": "bdjobs-bank-1558799",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "Field Executive",
+      "organization": "Akbar Enterprise CLS Agent Pubali Bank PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Field Executive",
+          "vacancies": "550",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "HSC ন্যূনতম এইচএসসি পাস।"
+        }
+      ],
+      "totalVacancies": "550",
+      "publishedDate": "2026-11-28",
+      "closingDate": "2026-12-28",
+      "closingDateRaw": "Dec 28, 2026",
+      "applyUrl": "https://bdjobs.com/h/details/1558799",
+      "circularUrl": "https://bdjobs.com/h/details/1558799",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "HSC ন্যূনতম এইচএসসি পাস।"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
       "id": "bdgovtjob-8476",
+      "category": "govt_grade_9_10",
       "title": "৩ পদে জগন্নাথ বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬",
       "titleBn": "৩ পদে জগন্নাথ বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬",
       "organization": "জগন্নাথ বিশ্ববিদ্যালয়",
@@ -768,7 +2540,79 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-13082",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "govt_bank",
+      "title": "রূপালী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Rupali Bank Job Circular 2026",
+      "titleBn": "রূপালী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Rupali Bank Job Circular 2026",
+      "organization": "রূপালী ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "চিফ ল’ অফিসার (CLO) (মহাব্যবস্থাপক পদমর্যাদা)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "কোনো স্বীকৃত বিশ্ববিদ্যালয় হতে আইন বিষয়ে ন্যূনতম স্নাতক (LL.B) ডিগ্রিধারী হতে হবে। বার-এট-ল, আইন বিষয়ে মাস্টার্স (LL.M), পিএইচডি ডিগ্রি বা আইন বিষয়ে বিশেষায়িত উচ্চতর ডিগ্রি অর্জনকারীদের অগ্রাধিকার প্রদান করা হবে। শিক্ষাজীবনের কোনো পর্যায়ে ৩য় বিভাগ/শ্রেণি বা সমমানের জিপিএ/সিজিপিএ গ্রহণযোগ্য নয়। ব্যাংক কোম্পানি আইন, ব্যবসা বাণিজ্য ও ব্যাংক সংশ্লিষ্ট বিভিন্ন আইন, চুক্তি আইন, সম্পত্তি হস্তান্তর আইন, অর্থ ঋণ আদালত আইন, এন্টি মানি লন্ডারিং আইন ইত্যাদিসহ দেশে প্রচলিত অন্যান্য আইন বিষয়ে দক্ষতা ও অভিজ্ঞতা থাকতে হবে। • বাংলাদেশ বার কাউন্সিল হতে সনদপ্রাপ্ত হতে হবে। • আবেদনকারীকে অবশ্যই বাংলাদেশের প্রকৃত নাগরিক হতে হবে। • চাকরিরত প্রার্থীকে অবশ্যই স্ব স্ব কর্তৃপক্ষের মাধ্যমে আবেদন করতে হবে। • যোগ্যতা ও অভিজ্ঞতার ভিত্তিতে স্বল্পসংখ্যক প্রার্থীকে সাক্ষাৎকারের জন্য আমন্ত্রণ জানানো হবে (সাক্ষাৎকারে অংশগ্রহণের জন্য কোনো প্রকার টিএ/ডিএ প্রদান করা হবে না)।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানের আইন বিভাগ/লিগ্যাল টিমে ন্যূনতম ৫ (পাঁচ) বছর কাজের অভিজ্ঞতাসহ সংশ্লিষ্ট মামলা পরিচালনার ক্ষেত্রে ন্যূনতম ১০ বছরের অভিজ্ঞতা থাকতে হবে। হাইকোর্ট বিভাগে মামলা পরিচালনায় কমপক্ষে ০৭ (সাত) বছরের অভিজ্ঞতা থাকতে হবে। (অবসরপ্রাপ্ত জেলা ও দায়রা জজগণ আবেদন করতে পারবেন; এক্ষেত্রে যোগ্যতা প্রযোজ্য ক্ষেত্রে শিথিলযোগ্য)।"
+        }
+      ],
+      "totalVacancies": "১ জন",
+      "publishedDate": "2026-12-09",
+      "closingDate": "2026-12-30",
+      "closingDateRaw": "৩০ ডিসেম্বর ২০২৬",
+      "circularUrl": "https://bdgovtjob.net/rupali-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/rupali-bank-job-circular-2026.jpg"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা (প্রধান কার্যালয়)",
+        "ageLimit": "৪৫ থেকে ৬২ বছর (৩০ ডিসেম্বর ২০২৬ তারিখের ভিত্তিতে)",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bdjobs-bank-1562741",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "nbfi",
+      "title": "Trainee Business Development Officer-Special Asset Management (Third-Party Employment)",
+      "organization": "IPDC Finance PLC",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Trainee Business Development Officer-Special Asset Management (Third-Party Employment)",
+          "vacancies": "1",
+          "salaryScale": "Competitive / As per Bank Policy",
+          "qualification": "Bachelor/Honors",
+          "experience": "1 to 3 years"
+        }
+      ],
+      "totalVacancies": "1",
+      "publishedDate": "2026-12-02",
+      "closingDate": "2027-01-01",
+      "closingDateRaw": "Jan 01, 2027",
+      "applyUrl": "https://bdjobs.com/h/details/1562741",
+      "circularUrl": "https://bdjobs.com/h/details/1562741",
+      "additionalInfo": {
+        "location": "Anywhere in Bangladesh",
+        "applyMethod": "Online (bdjobs.com)",
+        "qualificationSummary": "Bachelor/Honors"
+      },
+      "sources": [
+        "bdjobs"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "teletalk-848-2027-01-05",
@@ -806,7 +2650,7 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T17:30:34.701Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "teletalk-1187-2027-01-08",
@@ -839,10 +2683,144 @@
         "teletalk"
       ],
       "firstSeenAt": "2026-12-09T17:30:34.701Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-856",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "শাহজালাল ইসলামী ব্যাংক পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "শাহজালাল ইসলামী ব্যাংক পিএলসি নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "শাহজালাল ইসলামী ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ইনভেস্টমেন্ট অফিসার (এক্সিকিউটিভ অফিসার থেকে ফার্স্ট অ্যাসিস্ট্যান্ট ভাইস প্রেসিডেন্ট) – করপোরেট/এসএমই",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন এবং সুযোগ-সুবিধা প্রদান করা হবে। বেতন ও পদবি নির্বাচিত প্রার্থীর অভিজ্ঞতা ও যোগ্যতার ভিত্তিতে নির্ধারিত হবে।",
+          "qualification": "কোনো স্বনামধন্য বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর ডিগ্রি থাকতে হবে। শিক্ষা জীবনের কোনো পর্যায়েই তৃতীয় বিভাগ বা শ্রেণি গ্রহণযোগ্য নয়। ইনভেস্টমেন্ট অ্যাপ্রাইজাল, আর্থিক বিবরণী বিশ্লেষণ এবং গ্রাহক নির্বাচনের বিষয়ে সম্যক জ্ঞান। • ইনভেস্টমেন্ট প্রকল্পে বিদ্যমান বিভিন্ন ধরণের ঝুঁকি শনাক্তকরণ, বিশ্লেষণ এবং ব্যবস্থাপনার ক্ষমতা। • ইনভেস্টমেন্ট আবেদন গ্রহণ থেকে অনুমোদন পর্যায় পর্যন্ত সম্পূর্ণ প্রস্তাবনা প্রক্রিয়াকরণে পারদর্শী। • অ্যাসেট পোর্টফোলিও মানসম্মত রাখার জন্য অফ-সাইট সুপারভিশন এবং অ্যাকাউন্ট মনিটরিং করার সক্ষমতা। • টিম এনভায়রনমেন্টে কার্যকরভাবে কাজ করার পাশাপাশি ব্যক্তিগত দায়িত্ব পালনে সক্ষমতা। • স্মার্ট উপস্থিতি ও সুন্দর ব্যক্তিত্ব।",
+          "experience": "কোনো স্বনামধন্য বেসরকারি বাণিজ্যিক ব্যাংকে ৫ বছর বা তার বেশি অভিজ্ঞতা থাকতে হবে। এর মধ্যে কোনো করপোরেট শাখা অথবা প্রধান কার্যালয়ে ইনভেস্টমেন্ট অপারেশনস এবং রিলেশনশিপ ম্যানেজমেন্ট ডেস্কে কমপক্ষে ৩ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে। শরীয়াহ ব্যাংকিং এবং ইনভেস্টমেন্ট সংক্রান্ত অভিজ্ঞতা অতিরিক্ত যোগ্যতা হিসেবে বিবেচিত হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-05",
+      "closingDate": "2026-12-09",
+      "closingDateRaw": "০৯ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/shahjalal-islami-bank-plc-/shahjalalbank74.html",
+      "circularUrl": "https://bdgovtjob.net/shahjalal-islami-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/shahjalal_islami_bank_plc_job_circular_2026_1205_080443.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "০১ ডিসেম্বর ২০২৬ তারিখে সর্বোচ্চ ৪০ বছর।",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "qualificationSummary": "স্নাতকোত্তর / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-7608",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ন্যাশনাল ব্যাংক লিমিটেড নিয়োগ বিজ্ঞপ্তি ২০২৬ National Bank Job Circular 2026",
+      "titleBn": "ন্যাশনাল ব্যাংক লিমিটেড নিয়োগ বিজ্ঞপ্তি ২০২৬ National Bank Job Circular 2026",
+      "organization": "ন্যাশনাল ব্যাংক লিমিটেড",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "Unit Head (Supply Chain Finance) – Job Grade: AVP – VP",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ ও ব্যাংকের নিয়ম অনুযায়ী অন্যান্য সুবিধাদি (আলোচনা সাপেক্ষে)",
+          "qualification": "স্বনামধন্য বিশ্ববিদ্যালয় থেকে Finance, Banking, Accounting, Economics বা সংশ্লিষ্ট বিষয়ে Master’s degree / MBA ডিজিটাল সাপ্লাই চেইন ফাইন্যান্স / ফ্যাক্টরিং সফটওয়্যার এবং আইটি বাস্তবায়নে সম্যক অভিজ্ঞতা। • ক্রেডিট রিস্ক অ্যানালাইসিস এবং ত্রিপক্ষীয় / রিসিভেবল অ্যাসাইনমেন্ট আইনি ডকুমেন্টেশনে গভীর দক্ষতা। • টিম পরিচালনা এবং বিভিন্ন বিভাগীয় অংশীদারদের (CRMD, ITD, Trade Finance, Legal) সমন্বয় করার প্রমাণিত সক্ষমতা। • ব্যবসায়িক লক্ষ্যমাত্রা স্বাধীনভাবে অর্জন করার দক্ষতা। • আবেদনকারীদের ভিডিও সিভি (Video CV) জমাদানে উৎসাহিত করা হচ্ছে।",
+          "experience": "বাণিজ্যিক ব্যাংক বা নন-ব্যাংক আর্থিক প্রতিষ্ঠানে (NBFI) ন্যূনতম ১২ বছরের প্রগ্রেসিভ অভিজ্ঞতা, যার মধ্যে Supply Chain Finance (Factoring, Reverse Factoring, Distributor Finance)-এ ৫ থেকে ৭ বছরের সরাসরি কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-04",
+      "closingDate": "2026-12-09",
+      "closingDateRaw": "০৯ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1560569?ln=1",
+      "circularUrl": "https://bdgovtjob.net/national-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/unit_head_supply_chain_finance_-_national_bank_plc_job_circular_2026_1205_080349.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-8442",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "মিউচুয়াল ট্রাস্ট ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "মিউচুয়াল ট্রাস্ট ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "মিউচুয়াল ট্রাস্ট ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "প্রিভিলেজ ব্যাংকিং – রিলেশনশিপ ম্যানেজার (Privilege Banking – Relationship Manager) (পদমর্যাদা: অফিসার থেকে এফএভিপি)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "শিক্ষাজীবনের কোনো পর্যায়ে তৃতীয় বিভাগ/শ্রেণি বা সমমানের সিজিপিএ গ্রহণযোগ্য নয়। ব্যাংকিং ডিপ্লোমা কোর্স (JAIBB ও AIBB) সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে। ব্যক্তিগতকৃত ও প্রিমিয়াম গ্রাহক সেবা প্রদানের অঙ্গীকার। • বিত্তবান ও উচ্চমূল্যের (Affluent and High-value) গ্রাহকদের সাথে আস্থা তৈরি ও দীর্ঘমেয়াদী সুসম্পর্ক বজায় রাখার দক্ষতা। • চমৎকার মৌখিক ও লিখিত যোগাযোগ দক্ষতা এবং কার্যকর প্রেজেন্টেশন ও শোনার সক্ষমতা। • গ্রাহকের আর্থিক চাহিদা চিহ্নিত করে উপযুক্ত সমাধান উপস্থাপন এবং তা ব্যবসায় রূপান্তরের দক্ষতা। • নির্ধারিত ব্যবসায়িক লক্ষ্যমাত্রা অর্জনে দৃঢ় দায়িত্ববোধ। • মানসিক চাপের মধ্যে কাজ পরিচালনা ও মাল্টিটাস্কিংয়ের দক্ষতা। • গ্রাহক লেনদেন ও ব্যবসায়িক কার্যক্রমে গোপনীয়তা, পেশাদারিত্ব ও নৈতিক মান বজায় রাখা। • রিটেইল ব্যাংকিং, পোর্টফোলিও ও রিলেশনশিপ ম্যানেজমেন্ট এবং রিস্ক ম্যানেজমেন্টে সম্যক ধারণা।",
+          "experience": "ব্যাংকিং খাতে কমপক্ষে ৩ বছরের কাজের অভিজ্ঞতা।"
+        },
+        {
+          "title": "ইউনিট হেড – ডিজিটাল ইকোসিস্টেম (Unit Head – Digital Ecosystem)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে (গ্রেড: আপ টু এফএভিপি / Up to FAVP)",
+          "qualification": "স্নাতকোত্তর ডিগ্রি (কম্পিউটার সায়েন্স, ডাটা সায়েন্স, এআই, অ্যাপ্লায়েড ম্যাথমেটিক্স অথবা কোয়ান্টিটেটিভ ফাইন্যান্সে ডিগ্রিধারীদের অগ্রাধিকার দেওয়া হবে)। শিক্ষাজীবনের কোনো স্তরে তৃতীয় বিভাগ/শ্রেণি বা সমমানের সিজিপিএ গ্রহণযোগ্য নয়। ব্যাংকিং ডিপ্লোমা (JAIBB ও DAIBB) সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে। মিডলওয়্যার ও এন্টারপ্রাইজ ইন্টিগ্রেশন: IBM ACE/IIB, IBM MQ, ESB, Kafka, RabbitMQ এবং থার্ড-পার্টি সিস্টেম ইন্টিগ্রেশনে দক্ষতা। • এপিআই ম্যানেজমেন্ট ও ওপেন ব্যাংকিং: REST/SOAP APIs, API Gateway, OAuth 2.0, ওপেন ব্যাংকিং এবং সিকিউর এপিআই ইন্টিগ্রেশন। • ডিজিটাল ব্যাংকিং ও পেমেন্ট সিস্টেম: কোর ব্যাংকিং, এমএফএস, ইন্টারনেট/মোবাইল ব্যাংকিং, ক্যাশ ম্যানেজমেন্ট, রেমিট্যান্স এবং ইউটিলিটি বিল কালেকশন সিস্টেম। • এন্টারপ্রাইজ ও সলিউশন আর্কিটেকচার: মাইক্রোসার্ভিসেস, ক্লাউড আর্কিটেকচার, হাই অ্যাভেইলেবিলিটি, ডিজাস্টার রিকভারি এবং স্কেলেবল সিস্টেম ডিজাইন। • আইটি সিকিউরিটি ও টেকনোলজি গভর্নেন্স: API সিকিউরিটি, IAM, ডাটা এনক্রিপশন, রিস্ক ম্যানেজমেন্ট, রেগুলেটরি কমপ্লায়েন্স এবং আর্কিটেকচার গভর্নেন্স।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ৮ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "পে-রোল ব্যাংকিং – বিজনেস ডেভেলপমেন্ট ম্যানেজার (পদমর্যাদা: জুনিয়র অফিসার থেকে জেএভিপি)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক বা সমমানের ডিগ্রি। শিক্ষাজীবনের কোনো পর্যায়ে তৃতীয় বিভাগ/শ্রেণি বা সমমানের সিজিপিএ গ্রহণযোগ্য নয়। ব্যাংকিং ডিপ্লোমা (JAIBB ও AIBB) সম্পন্ন প্রার্থীদের অগ্রাধিকার দেওয়া হবে। চমৎকার মৌখিক ও লিখিত যোগাযোগ দক্ষতা এবং কার্যকর শ্রবণ ও উপস্থাপনা শৈলী। • সিদ্ধান্ত গ্রহণকারীদের প্রভাবিত করা এবং পারস্পরিক লাভজনক ব্যবসায়িক সমঝোতা করার সক্ষমতা। • নতুন করপোরেট লিড ও ব্যবসায়িক সুযোগ সৃষ্টির জন্য শক্তিশালী নেটওয়ার্কিং দক্ষতা। • ব্যবসায়িক লক্ষ্য অর্জন এবং প্রতিশ্রুতি বাস্তবায়নে দৃঢ় দায়িত্ববোধ। • করপোরেট ও গ্রাহক পর্যায়ের সমস্যা সমাধানে সক্রিয় এবং সমাধানমুখী দৃষ্টিভঙ্গি। • গ্রাহক ও ব্যবসায়িক সকল লেনদেনে শতভাগ গোপনীয়তা, পেশাদারিত্ব এবং নৈতিক আচরণ বজায় রাখার মানসিকতা। • চ্যালেঞ্জ মোকাবিলা করে প্রতিকূল পরিস্থিতিকে ইতিবাচক ফলাফলে রূপান্তরের সক্ষমতা।",
+          "experience": "ব্যাংক বা ব্যাংকিং খাতে সংশ্লিষ্ট কাজে কমপক্ষে ২ বছরের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-12-01",
+      "closingDate": "2026-12-09",
+      "closingDateRaw": "পদভেদে ০৫, ০৬, ০৯ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1560512?ln=1",
+      "circularUrl": "https://bdgovtjob.net/mutual-trust-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/privilege_banking_-_relationship_manager_-_mutual_trust_bank_plc_job_circular_2026_1205_080342.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/unit_head_-_digital_ecosystem_-_mutual_trust_bank_plc_job_circular_2026_1205_080408.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/payroll_banking_-_business_development_manager_-_mutual_trust_bank_plc_job_circular_2026_1205_080414.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "সর্বনিম্ন ২৪ বছর (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "বিএসসি ইঞ্জিনিয়ারিং / স্নাতক / স্নাতকোত্তর / প্রফেশনাল ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     },
     {
       "id": "bdgovtjob-5051",
+      "category": "govt_grade_9_10",
       "title": "৩৯৩ পদে চট্টগ্রাম বন্দর কর্তৃপক্ষ নিয়োগ বিজ্ঞপ্তি ২০২৬ CPA Job Circular 2026",
       "titleBn": "৩৯৩ পদে চট্টগ্রাম বন্দর কর্তৃপক্ষ নিয়োগ বিজ্ঞপ্তি ২০২৬ CPA Job Circular 2026",
       "organization": "চট্টগ্রাম বন্দর কর্তৃপক্ষ",
@@ -898,7 +2876,690 @@
         "bdgovtjob"
       ],
       "firstSeenAt": "2026-12-09T16:05:52.141Z",
-      "lastSeenAt": "2026-12-10T05:20:29.538Z"
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-42453",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "nbfi",
+      "title": "নগদ নিয়োগ বিজ্ঞপ্তি ২০২৬ Nagad Job Circular 2026",
+      "titleBn": "নগদ নিয়োগ বিজ্ঞপ্তি ২০২৬ Nagad Job Circular 2026",
+      "organization": "নগদ লিমিটেড",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হেড অব রেমিট্যান্স (Head of Remittance)",
+          "vacancies": "১টি",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বনামধন্য ও ইউজিসি অনুমোদিত বিশ্ববিদ্যালয় থেকে Business Administration, Finance, Economics, Accounting বা সংশ্লিষ্ট বিষয়ে স্নাতক (Bachelor’s) ডিগ্রি। সংশ্লিষ্ট বিষয়ে MBA বা স্নাতকোত্তর ডিগ্রিধারীদের অগ্রাধিকার দেওয়া হবে। Banking, Financial Services, Remittance Operations, AML/CFT বা Regulatory Compliance-এ প্রফেশনাল সার্টিফিকেশন বা বিশেষ প্রশিক্ষণ থাকলে অতিরিক্ত সুবিধা হিসেবে বিবেচিত হবে। ব্যাংকিং, ফাইন্যান্সিয়াল সার্ভিসেস, মোবাইল ফাইন্যান্সিয়াল সার্ভিসেস (MFS), ফিনটেক বা রেমিট্যান্স অপারেশনে ন্যূনতম ১৩ বছরের প্রাসঙ্গিক পেশাগত অভিজ্ঞতা। • রেমিট্যান্স অপারেশনস, রেগুলেটরি কমপ্লায়েন্স এবং AML/CFT ফ্রেমওয়ার্কে বাস্তব অভিজ্ঞতা। • বাংলাদেশের রেমিট্যান্স বাজার, বিশেষ করে মোবাইল-ভিত্তিক রেমিট্যান্স সেবা এবং ফিনটেক খাত সম্পর্কে গভীর জ্ঞান। • ব্যাংক, এমএফএস প্রোভাইডার এবং গ্লোবাল মানি ট্রান্সফার অপারেটরদের (MTOs) মধ্যকার অপারেশনাল ও ব্যবসায়িক সম্পর্ক পরিচালনায় পারদর্শিতা। • ব্যাংকিং, এমএফএস এবং আন্তর্জাতিক রেমিট্যান্স খাতের শীর্ষ স্টেকহোল্ডারদের সাথে শক্তিশালী নেটওয়ার্কিং সক্ষমতা। • Anti Money Laundering, Business Development, Foreign Exchange & Remittance, Risk Management, Strategic Planning ও Negotiation-এ বিশেষ দক্ষতা। • প্রার্থীদের ভিডিও সিভি (Video CV) জমাদানে উৎসাহিত করা হচ্ছে।",
+          "experience": "১৩ থেকে ১৭ বছরের পেশাগত অভিজ্ঞতা। Banks, Financial Technology (Fintech) / Startup, Telecommunication অথবা Manufacturing (FMCG) খাতে কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "সিনিয়র এক্সিকিউটিভ / এক্সিকিউটিভ – প্রাইসিং অ্যান্ড বিজনেস প্ল্যানিং (Senior Executive / Executive – Pricing & Business Planning)",
+          "vacancies": "০১টি",
+          "salaryScale": "আলোচনা সাপেক্ষে (অন্যান্য সুবিধাসমূহ: প্রভিডেন্ট ফান্ড, মোবাইল বিল, সপ্তাহে ২ দিন ছুটি, স্বাস্থ্য ও চিকিৎসা বীমা সুবিধা এবং বছরে ২টি উৎসব বোনাস)",
+          "qualification": "বিজনেস অ্যাডমিনিস্ট্রেশন (BBA), এমআইএস (MIS) বা সংশ্লিষ্ট বিষয়ে স্নাতক ডিগ্রি। এমবিএ (MBA) বা স্নাতকোত্তর ডিগ্রি থাকলে অগ্রাধিকার দেওয়া হবে। এমএফএস (MFS) এবং টেলকো (Telco) খাতে কাজের অভিজ্ঞতা থাকলে অগ্রাধিকার দেওয়া হবে। • ডেটা থেকে ইনসাইট বিশ্লেষণের চমৎকার অ্যানালিটিক্যাল দক্ষতা থাকতে হবে। • চমৎকার যোগাযোগ ও আন্তঃব্যক্তিক দক্ষতা। • মাইক্রোসফট এক্সেলে (MS Excel) পারদর্শিতা আবশ্যক। • এসকিউএল (SQL)-এ কাজের অভিজ্ঞতা বা ব্যবহারিক জ্ঞান অতিরিক্ত যোগ্যতা হিসেবে বিবেচিত হবে। • ক্রস-ফাংশনাল কলাবোরেশন, এমআইএস রিপোর্টিং এবং কৌশলগত পরিকল্পনায় পারদর্শিতা।",
+          "experience": "১ থেকে ৩ বছরের অভিজ্ঞতা (ব্যাংক, ফিনটেক স্টার্টআপ, এফএমসিজি ম্যানুফ্যাকচারিং অথবা টেলিকমিউনিকেশন খাতে কাজের অভিজ্ঞতা থাকতে হবে)। ফ্রেশাররাও আবেদন করতে পারবেন।"
+        }
+      ],
+      "totalVacancies": "২ জন (১ + ১)",
+      "publishedDate": "2026-12-02",
+      "closingDate": "2026-12-08",
+      "closingDateRaw": "পদভেদে ০৫, ০৮ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1562371?ln=1",
+      "circularUrl": "https://bdgovtjob.net/nagad-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/head_of_remittance_-_nagad_limited_job_circular_2026_1205_080439.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/senior_executive_executive_-_pricing_business_planning_-_nagad_limited_job_circular_2026_1205_080322.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-6537",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ওয়ান ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ One Bank Job Circular 2026",
+      "titleBn": "ওয়ান ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ One Bank Job Circular 2026",
+      "organization": "ওয়ান ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "কাস্টমার সার্ভিস এক্সিকিউটিভ (আউটবাউন্ড সেলস টিম), এইচআর কন্ট্রাকচুয়াল, কন্টাক্ট সেন্টার (Customer Service Executive (Outbound Sales Team), HR Contractual, Contact Center)",
+          "vacancies": "০৪টি",
+          "salaryScale": "মাসিক ২২,০০০ টাকা এবং কেপিআই (KPI) ভাতা",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় বা প্রতিষ্ঠান থেকে স্নাতক ডিগ্রি। শিক্ষাজীবনে কোনো তৃতীয় বিভাগ/শ্রেণি গ্রহণযোগ্য নয়। পুরুষ ও নারী উভয় প্রার্থীই আবেদন করতে পারবেন। • বাংলা ও ইংরেজি উভয় ভাষায় চমৎকার মৌখিক ও লিখিত যোগাযোগের দক্ষতা। • গ্রাহককে বোঝানোর ক্ষমতা (convincing skills) এবং উপস্থাপনায় পারদর্শিতা। • লক্ষ্যমাত্রা অর্জনে দৃঢ় বিক্রয়মুখী মনোভাব। • মাইক্রোসফট ওয়ার্ড, এক্সেল এবং সাধারণ কম্পিউটার পরিচালনায় ভালো দক্ষতা। • গ্রাহকের আপত্তি দক্ষতার সাথে সমাধান এবং কার্যকর ফলো-আপ করার সামর্থ্য। • কাজের চাপ সামলানো এবং নির্ধারিত বিক্রয় লক্ষ্যমাত্রা অর্জনের সক্ষমতা। • রোস্টার বা শিফট অনুযায়ী কাজ করার মানসিকতা। • ইতিবাচক মনোভাব, স্ব-প্রণোদনা এবং চমৎকার আন্তঃব্যক্তিক যোগাযোগ দক্ষতা।",
+          "experience": "ব্যাংক, আউটবাউন্ড সেলস, টেলিমার্কেটিং, টেলিসেলস বা কল সেন্টার পরিচালনায় কমপক্ষে ১ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "টিম লিডার (আউটবাউন্ড সেলস টিম), সিনিয়র অফিসার – প্রিন্সিপাল অফিসার, কন্টাক্ট সেন্টার (Team Leader (Outbound Sales Team), Senior Officer-Principal Officer, Contact Center)",
+          "vacancies": "০১ টি",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "বিজনেস অ্যাডমিনিস্ট্রেশন, মার্কেটিং বা যেকোনো প্রাসঙ্গিক বিষয়ে স্নাতক ডিগ্রি (Graduation Degree)। শিক্ষাজীবনে কোনো তৃতীয় বিভাগ/শ্রেণি গ্রহণযোগ্য নয়। সেলস, টেলি-সেলস, টেলি-মার্কেটিং অথবা কল সেন্টার অপারেশনে ন্যূনতম ৫ বছরের অভিজ্ঞতা থাকতে হবে। • টিম সুপারভিশন, সেলস ম্যানেজমেন্ট বা টিম লিডারশিপের পূর্ব অভিজ্ঞতা থাকলে অগ্রাধিকার দেওয়া হবে। • ব্যাংকিং, আর্থিক প্রতিষ্ঠান অথবা ক্রেডিট কার্ড বিক্রয়ে অভিজ্ঞতা থাকলে তা বাড়তি যোগ্যতা হিসেবে বিবেচিত হবে। • চমৎকার নেতৃত্ব, যোগাযোগ ও আন্তঃব্যক্তিক দক্ষতা। • ব্যবসায়িক লক্ষ্যমাত্রা অর্জনে শক্তিশালী সেলস ওরিয়েন্টেশন থাকতে হবে। • ব্যাংকিং প্রডাক্ট ও আর্থিক সেবা সম্পর্কে ভালো জ্ঞান থাকতে হবে। • টিম ম্যানেজমেন্ট, কোচিং ও মোটিভেশনাল দক্ষতা। • শক্তিশালী বিশ্লেষণাত্মক ক্ষমতা ও রিপোর্টিং দক্ষতা। • মাইক্রোসফট ওয়ার্ড, এক্সেল এবং পাওয়ার পয়েন্ট পরিচালনায় পারদর্শিতা। • কাজের চাপ সামলানো এবং একাধিক সেলস ক্যাম্পেইন পরিচালনার সক্ষমতা। • বাংলা ও ইংরেজি উভয় ভাষায় সাবলীলতা। • রোস্টার বা শিফট অনুযায়ী কাজ করার মানসিকতা থাকতে হবে। • স্বপ্রণোদিত, সক্রিয় এবং লক্ষ্যভিত্তিক কাজের মানসিকতা।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ৫ বছরের অভিজ্ঞতা।"
+        }
+      ],
+      "totalVacancies": "৫ জন (৪ + ১)",
+      "publishedDate": "2026-12-03",
+      "closingDate": "2026-12-07",
+      "closingDateRaw": "০৭ ডিসেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1560164?ln=1",
+      "circularUrl": "https://bdgovtjob.net/one-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/customer_service_executive_outbound_sales_team_hr_contractual_contact_center_-_one_bank_plc_job_circular_2026_1205_080355.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/12/team_leader_outbound_sales_team_senior_officer-principal_officer_contact_center_-_one_bank_plc_job_circular_2026_1205_080402.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা (অফিসে কাজ) / ঢাকা",
+        "ageLimit": "২১–৩০ ও কমপক্ষে ৪০ বছর (পদভেদে)",
+        "salarySummary": "মাসিক ২২,০০০ টাকা এবং কেপিআই (KPI) ভাতা",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-9003",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "বেঙ্গল কমার্শিয়াল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "titleBn": "বেঙ্গল কমার্শিয়াল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬",
+      "organization": "বেঙ্গল কমার্শিয়াল ব্যাংক",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ট্রেজারি ডিভিশন (এসও থেকে এসইও) – এএলএম ডেস্ক, এফএক্স ডিলিং, মানি মার্কেট অ্যান্ড ফিক্সড ইনকাম ইনভেস্টমেন্ট (Treasury Division (SO to SEO) – ALM Desk, FX Dealing, Money Market & Fixed Income Investment)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ফাইন্যান্স, ব্যাংকিং, অর্থনীতি বা ব্যবসায় প্রশাসনে স্নাতকোত্তর ডিগ্রি। অ্যাসেট লায়াবিলিটি ম্যানেজমেন্ট (ALM), ব্যালেন্স শিট গ্যাপ, সিআরআর/এসএলআর ও লিকুইডিটি রেশিও ব্যবস্থাপনায় দক্ষতা। • সরকারি ট্রেজারি বিল, ট্রেজারি বন্ড, কর্পোরেট বন্ড ও বৈদেশিক মুদ্রা (FX) ডিলিংয়ে বাস্তব অভিজ্ঞতা।",
+          "experience": "বাণিজ্যিক ব্যাংকের ট্রেজারি ডিভিশনে (ALM, FX Dealing, Money Market) ন্যূনতম ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "অফিসার থেকে এসইও, ফাইন্যান্স অ্যান্ড অ্যাকাউন্টস ডিভিশন (Officer to SEO, Finance & Accounts Division)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে অ্যাকাউন্টিং বা ফাইন্যান্স বিষয়ে স্নাতকোত্তর ডিগ্রি। সিএ/সিএমএ আংশিক বা সম্পূর্ণ সম্পন্নকারীরা অগ্রাধিকার পাবেন। আইএএস/আইএফআরএস (IAS/IFRS), আয়কর, ভ্যাট এবং বাংলাদেশ ব্যাংকের আর্থিক প্রতিবেদন নীতিমালা সম্পর্কে গভীর জ্ঞান। • হিসাব সংরক্ষণ, লেজার রিকনসিলিয়েশন ও ফাইন্যান্সিয়াল স্টেটমেন্ট প্রস্তুতে দক্ষতা।",
+          "experience": "বাণিজ্যিক ব্যাংক বা আর্থিক প্রতিষ্ঠানের ফাইন্যান্স অ্যান্ড অ্যাকাউন্টস বিভাগে ন্যূনতম ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "চিফ রিস্ক অফিসার (সিআরও) (Chief Risk Officer (CRO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে অর্থনীতি, ফাইন্যান্স, ব্যাংকিং, অ্যাকাউন্টিং বা ব্যবসায় প্রশাসনে স্নাতকোত্তর ডিগ্রি। বাংলাদেশ ব্যাংকের রিস্ক ম্যানেজমেন্ট গাইডলাইন, ব্যাসেল-৩ (Basel III) এবং আইসিএএপি (ICAAP) বিষয়ে গভীর জ্ঞান। • ব্যাংকের ক্রেডিট, অপারেশনাল, মার্কেট ও লিকুইডিটি রিস্ক কাঠামো প্রণয়ন ও পরিচালনায় অসাধারণ নেতৃত্ব।",
+          "experience": "বাণিজ্যিক ব্যাংকের রিস্ক ম্যানেজমেন্ট, ক্রেডিট রিস্ক, মার্কেট রিস্ক বা শীর্ষ ব্যবস্থাপনা পদে দীর্ঘ বাস্তব কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-11-13",
+      "closingDate": "2026-11-30",
+      "closingDateRaw": "পদভেদে ২১, ৩০ নভেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1555489?ln=1",
+      "circularUrl": "https://bdgovtjob.net/bengal-commercial-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bengal_commercial_bank_plc_-_treasury_division_so_to_seo_-_alm_desk_fx_dealing_money_market_fixed_income_investment_job_circular_2026_1117_200707.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bengal_commercial_bank_plc_-_officer_to_seo_finance_accounts_division_job_circular_2026_1117_200729.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bengal_commercial_bank_plc_-_chief_risk_officer_cro_job_circular_2026_1117_200839.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা / বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বোচ্চ ৫৫ বছর (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "স্নাতকোত্তর / প্রফেশনাল ডিগ্রি ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-6324",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "ব্যাংক এশিয়া নিয়োগ বিজ্ঞপ্তি ২০২৬ Bank Asia Job Circular 2026",
+      "titleBn": "ব্যাংক এশিয়া নিয়োগ বিজ্ঞপ্তি ২০২৬ Bank Asia Job Circular 2026",
+      "organization": "ব্যাংক এশিয়া",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হেড অব কর্পোরেট লিগ্যাল অ্যাফেয়ার্স ইউনিট (এফভিপি পর্যন্ত) (Head of Corporate Legal Affairs Unit (Up to FVP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে আইন বিষয়ে স্নাতক (LLB) এবং স্নাতকোত্তর (LLM) ডিগ্রি। কর্পোরেট চুক্তি, সিন্ডিকেশন ডকুমেন্ট, ব্যাংকিং আইন ও রেগুলেটরি কমপ্লায়েন্সে গভীর জ্ঞান। • জটিল আইনি ঝুঁকি নিরূপণ ও টিম নেতৃত্বের অসাধারণ সক্ষমতা। • ড্রাফটিং ও নেগোসিয়েশনে পারদর্শী।",
+          "experience": "বাণিজ্যিক ব্যাংকের লিগ্যাল ডিভিশন বা কর্পোরেট ল ফার্মে কর্পোরেট আইন ও ব্যাংকিং লিগ্যাল অ্যাফেয়ার্স পরিচালনায় ন্যূনতম ৮ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ল অফিসার: ডকুমেন্টেশন (ইও পর্যন্ত) (Law Officer: Documentation (Up to EO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে আইন বিষয়ে স্নাতক (LLB) বা স্নাতকোত্তর (LLM) ডিগ্রি। মর্টগেজ দলিল, পাওয়ার অব অ্যাটর্নি ও বিভিন্ন সুরক্ষা দলিলপত্র (Security Instruments) ড্রাফটিং ও রিভিউ করার দক্ষতা। • সম্পত্তির মালিকানা, রেজিস্ট্রেশন আইন ও ব্যাংকিং ডকুমেন্টেশন প্রসিডিউরে স্পষ্ট জ্ঞান।",
+          "experience": "বাণিজ্যিক ব্যাংকে লোন ডকুমেন্টেশন, মর্টগেজ ও লিগ্যাল ড্রাফটিংয়ে ন্যূনতম ৪ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ল অফিসার: লিটিগেশন, ঢাকা (এসইও পর্যন্ত) (Law Officer: Litigation, Dhaka (Up to SEO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে আইন বিষয়ে স্নাতক (LLB) বা স্নাতকোত্তর (LLM) ডিগ্রি। অর্থ ঋণ আদালত, এনআই অ্যাক্ট এবং হাইকোর্ট বিভাগের ব্যাংকিং মামলা পরিচালনায় দক্ষতা। • মর্টগেজ সম্পত্তি ও পার্সোনাল গ্যারান্টি সংক্রান্ত আইনি পদক্ষেপ গ্রহণে অভিজ্ঞতা।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে লিটিগেশন ও অর্থ ঋণ আদালতের মামলা পরিচালনায় ন্যূনতম ৪ থেকে ৮ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "অফিসার – এমআইএস, রেগুলেটরি রিপোর্টিং (ইও পর্যন্ত) (Officer-MIS, Regulatory Reporting (Up to EO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে পরিসংখ্যান, গণিত, ফাইন্যান্স, অ্যাকাউন্টিং, অর্থনীতি বা কম্পিউটার সায়েন্সে স্নাতক বা স্নাতকোত্তর ডিগ্রি। বাংলাদেশ ব্যাংকের অনলাইন রিপোর্টিং পোর্টাল ও নির্ধারিত রিটার্নসমূহ (RIT/SBS) প্রস্তুতে দক্ষতা। • ডাটাবেজ, এসকিউএল (SQL) এবং অ্যাডভান্সড এক্সেলে পারদর্শিতা।",
+          "experience": "বাণিজ্যিক ব্যাংকের এমআইএস ও রেগুলেটরি রিপোর্টিং বিভাগে ন্যূনতম ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "জোনাল লিটিগেশন অফিসার – কুমিল্লা জোন (ইও পর্যন্ত) (Zonal Litigation Officer-Cumilla Zone (Up to EO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে আইন বিষয়ে স্নাতক (LLB) বা স্নাতকোত্তর (LLM) ডিগ্রি। কুমিল্লা, ব্রাহ্মণবাড়িয়া ও চাঁদপুর জোনের স্থানীয় আদালত ও আইনজীবীদের সাথে কাজের বাস্তব অভিজ্ঞতা। • মর্টগেজ প্রপার্টি ও পার্সোনাল গ্যারান্টির বিরুদ্ধে আইনি ব্যবস্থা গ্রহণে দক্ষতা।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে লিটিগেশন বা আদালত সংক্রান্ত কাজে ন্যূনতম ৩ বছরের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "জোনাল লিটিগেশন অফিসার – আউটার ঢাকা (ইও পর্যন্ত) (Zonal Litigation Officer-Outer Dhaka (Up to EO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে আইন বিষয়ে স্নাতক (LLB) বা স্নাতকোত্তর (LLM) ডিগ্রি। গাজীপুর, মুন্সীগঞ্জ ও নারায়ণগঞ্জ জেলার আদালতসমূহে মামলা পরিচালনা ও তদারকির অভিজ্ঞতা। • অর্থ ঋণ আদালত ও এনআই অ্যাক্ট মামলা সম্পর্কে স্পষ্ট ধারণা।",
+          "experience": "বাণিজ্যিক ব্যাংক বা ল ফার্মে মামলা পরিচালনা ও রিকভারি কার্যক্রমে ন্যূনতম ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "বিজনেস ডেভেলপমেন্ট ম্যানেজার – স্মল বিজনেস (এসইও পর্যন্ত) (Business Development Manager- Small Business (Up to SEO))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ন্যূনতম স্নাতক বা স্নাতকোত্তর ডিগ্রি। এসএমই ও স্মল বিজনেস গ্রাহক সংগ্রহ, ঋণ প্রোডাক্ট বিক্রয় এবং পোর্টফোলিও বৃদ্ধিতে দক্ষতা। • ক্রেডিট অ্যাসেসমেন্ট ও আর্থিক কাগজপত্র যাচাইয়ের বাস্তব অভিজ্ঞতা। • চমৎকার যোগাযোগ ও মাঠ পর্যায়ে কাজের মানসিকতা।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে ক্ষুদ্র ব্যবসা (Small Business) বা এসএমই ব্যাংকিংয়ে ন্যূনতম ৫ বছরের বাস্তব কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "রিলেশনশিপ অফিসার (স্মল বিজনেস) – এসও পর্যন্ত (Relationship Officer (Small Business)-Up to SO)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ন্যূনতম স্নাতক বা স্নাতকোত্তর ডিগ্রি। ক্ষুদ্র ব্যবসায়ীদের সাথে কার্যকর যোগাযোগ ও সম্পর্ক উন্নয়নের সক্ষমতা। • ঋণ আবেদন প্রক্রিয়াকরণ, ডকুমেন্ট সংগ্রহ ও ক্রেডিট বিশ্লেষণে পারদর্শিতা।",
+          "experience": "ব্যাংক বা এনবিএফআই-তে স্মল বিজনেস বা এসএমই সেলস ও রিলেশনশিপ ম্যানেজমেন্টে ন্যূনতম ৩ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "টেরিটরি ম্যানেজার – সিএমএসএমই (এফএভিপি পর্যন্ত) (Territory Manager-CMSE (Up to FAVP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ব্যবসায় প্রশাসন, অর্থনীতি বা প্রাসঙ্গিক বিষয়ে স্নাতকোত্তর ডিগ্রি। আঞ্চলিক পর্যায়ে বিডিএম (BDM) ও রিলেশনশিপ অফিসারদের (RO) সেলস টিমকে নেতৃত্ব দেওয়ার সক্ষমতা। • সিএমএসএমই ক্রেডিট অ্যাসেসমেন্ট, পোর্টফোলিও ম্যানেজমেন্ট ও ব্যবসার কৌশল প্রণয়নে গভীর জ্ঞান।",
+          "experience": "বাণিজ্যিক ব্যাংকে সিএমএসএমই (CMSME) ব্যবসা পরিচালনায় ন্যূনতম ৭ বছরের বাস্তব কাজের অভিজ্ঞতা থাকতে হবে, যার মধ্যে সেলস টিম পরিচালনার অভিজ্ঞতা কাম্য।"
+        },
+        {
+          "title": "ইউনিট হেড, রিটেইল সেলস (ভিপি পর্যন্ত) (Unit Head, Retail Sales (Up to VP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর ডিগ্রি। দেশব্যাপী রিটেইল সেলস নেটওয়ার্ক পরিচালনা, রিটেইল লোন, কার্ড ও ডিপোজিট লক্ষ্যমাত্রা অর্জনে প্রমাণিত নেতৃত্ব। • স্টেকহোল্ডারদের সাথে ত্রৈমাসিক পর্যালোচনা ও পোর্টফোলিও হেলথ মূল্যায়নে দক্ষতা।",
+          "experience": "বাণিজ্যিক ব্যাংকে রিটেইল ব্যাংকিং সেলস এবং ডাইরেক্ট সেলস টিম (DST) পরিচালনায় ন্যূনতম ৮ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-11-17",
+      "closingDate": "2026-11-26",
+      "closingDateRaw": "পদভেদে ১৮, ২২, ২৬ নভেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1557545?ln=1",
+      "circularUrl": "https://bdgovtjob.net/bank-asia-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_head_of_corporae_legal_affairs_unit_up_to_fvp_job_circular_2026_1117_200606.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_law_officer_documentation_up_to_eo_job_circular_2026_1117_200601.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_law_officer_litigation_dhaka_up_to_seo_job_circular_2026_1117_200548.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_officer-mis_regulatory_reporting_up_to_eo_job_circular_2026_1117_200553.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_zonal_litigation_officer-cumilla_zone_up_to_eo_job_circular_2026_1117_200618.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_zonal_litigation_officer-outer_dhaka_up_to_eo_job_circular_2026_1117_200613.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_business_development_manager-_small_business_up_to_seo_job_circular_2026_1117_200656.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_relationship_officer_small_business_-up_to_so_job_circular_2026_1117_200651.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_territory_manager-cmse_up_to_favp_job_circular_2026_1117_200701.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/bank_asia_plc_-_unit_head_retail_sales_up_to_vp_job_circular_2026_1117_200828.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা / ব্রাহ্মণবাড়িয়া, চাঁদপুর ও কুমিল্লা জোন",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "বিএসসি ইঞ্জিনিয়ারিং / স্নাতক / স্নাতকোত্তর / প্রফেশনাল ডিগ্রি ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-4755",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "প্রাইম ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Prime Bank Job Circular 2026",
+      "titleBn": "প্রাইম ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Prime Bank Job Circular 2026",
+      "organization": "প্রাইম ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ম্যানেজার – সিনিয়র ম্যানেজার, সিআইবি রিপোর্টিং অ্যান্ড অপারেশনস ইউনিট – ক্রেডিট অ্যাডমিনিস্ট্রেশন (Manager-Senior Manager, CIB Reporting & Operations Unit, Credit Administration)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ব্যবসায় প্রশাসন, ফাইন্যান্স, অর্থনীতি বা প্রাসঙ্গিক বিষয়ে স্নাতক/স্নাতকোত্তর ডিগ্রি। বাংলাদেশ ব্যাংকের সিআইবি অনলাইন পোর্টাল (CIB Online), লোন ক্লাসিফিকেশন ও সিআইবি ডাটা আপলোড প্রসিডিউরে গভীর দক্ষতা। • ক্রেডিট ইনকোয়ারি ফর্ম যাচাই, সিআইবি রিপোর্ট বিশ্লেষণ ও অসঙ্গতি দূরীকরণে অভিজ্ঞতা।",
+          "experience": "বাণিজ্যিক ব্যাংকের ক্রেডিট অ্যাডমিনিস্ট্রেশন ডিপার্টমেন্ট (CAD) বা সিআইবি (CIB) রিপোর্টিং ইউনিটে ন্যূনতম ৩ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "১ জন",
+      "publishedDate": "2026-11-15",
+      "closingDate": "2026-11-26",
+      "closingDateRaw": "২৬ নভেম্বর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1555486?ln=1",
+      "circularUrl": "https://bdgovtjob.net/prime-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/prime_bank_plc_-_manager-senior_manager_cib_reporting_operations_unit_credit_administration_job_circular_2026_1117_200712.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-24487",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "এনসিসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NCC Bank Job Circular 2026",
+      "titleBn": "এনসিসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NCC Bank Job Circular 2026",
+      "organization": "এনসিসি ব্যাংক",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "জুনিয়র অফিসার থেকে সিনিয়র অফিসার – এনসিসি ইসলামিক ব্যাংকিং (Junior Officer – Senior Officer, NCC Islamic Banking)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় বেতন প্যাকেজ ও সুবিধাদি",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ব্যবসায় প্রশাসন, ইসলামিক স্টাডিজ, অর্থনীতি, ফাইন্যান্স, ব্যাংকিং বা প্রাসঙ্গিক বিষয়ে ন্যূনতম স্নাতক/স্নাতকোত্তর ডিগ্রি। সিএমএসএমই, রিটেইল এবং ট্রেড ফাইন্যান্স (আমদানি-রপ্তানি) খাতে শরিয়াহ-সম্মত বিনিয়োগ ব্যবসা সম্প্রসারণে দক্ষতা। • অ্যাকাউন্ট খোলা, কেওয়াইসি যাচাই, পেমেন্ট প্রসেসিং এবং গ্রাহকসেবায় পারদর্শিতা। • চমৎকার আন্তঃব্যক্তিক ও যোগাযোগ দক্ষতা।",
+          "experience": "ইসলামী ব্যাংকিং বা শরিয়াহ ভিত্তিক ব্রাঞ্চ ব্যাংকিং (ইনভেস্টমেন্ট, জেনারেল ব্যাংকিং ও ক্যাশ) কার্যক্রমে সংশ্লিষ্ট অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-11-14",
+      "closingDate": "2026-11-18",
+      "closingDateRaw": "১৮ নভেম্বর ২০২৬",
+      "applyUrl": "https://www.nccbank.com.bd/career",
+      "circularUrl": "https://bdgovtjob.net/ncc-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/national_credit_and_commerce_bank_plc_-_ncc_bank_job_circular_2026_1117_200523.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "ব্যাংকের নীতিমালা অনুযায়ী",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী আকর্ষণীয় বেতন ও ভাতাদি",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-8287",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "মার্কেন্টাইল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Mercantile Bank Job Circular 2026",
+      "titleBn": "মার্কেন্টাইল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Mercantile Bank Job Circular 2026",
+      "organization": "মার্কেন্টাইল ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "হেড অব জেনারেল সার্ভিসেস ডিভিশন (Head of General Services Division)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় ও আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর ডিগ্রি। সিভিল/ইলেকট্রিক্যাল বা মেকানিক্যাল ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ডের প্রার্থীরা বাড়তি অগ্রাধিকার পাবেন। ব্যাংক শাখা ও প্রধান কার্যালয়ের স্থাপনা ব্যবস্থাপনা, নিরাপত্তা এবং রক্ষণাবেক্ষণ কার্যক্রমে গভীর জ্ঞান। • স্বচ্ছ প্রকিউরমেন্ট নীতিমালা, ভেন্ডর ম্যানেজমেন্ট, দরপত্র মূল্যায়ন ও চুক্তি সম্পাদনে অভিজ্ঞতা। • শক্তিশালী প্রশাসনিক নিয়ন্ত্রণ, সংকট মোকাবিলা ও টিম লিডারশিপের সক্ষমতা। • উন্নত আলোচনা ও সিদ্ধান্ত গ্রহণের দক্ষতা।",
+          "experience": "কোনো শীর্ষ বাণিজ্যিক ব্যাংকে জেনারেল সার্ভিসেস, প্রকিউরমেন্ট, লজিস্টিকস ও ফ্যাসিলিটিজ ম্যানেজমেন্টে ন্যূনতম ১২ থেকে ১৫ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "হেড অব ইন্টারনাল অডিট (এইচওআইএ) (Head of Internal Audit (HoIA))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় ও আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে বাণিজ্য, ফাইন্যান্স বা অ্যাকাউন্টিংয়ে স্নাতকোত্তর ডিগ্রি। এফসিএ (FCA), এফসিএমএ (FCMA), সিআইএ (CIA) বা সিআইএসএ (CISA) প্রফেশনাল সনদধারী হওয়া আবশ্যক। ব্যাংক কোম্পানি আইন ১৯৯১, বাংলাদেশ ব্যাংকের আইসিএমএস (ICMS) ও আরবিএস (RBS) নীতিমালার গভীর জ্ঞান। • গ্লোবাল ইন্টারনাল অডিট স্ট্যান্ডার্ডস, অডিট রিস্ক অ্যাসেসমেন্ট এবং এএমএল/সিএফটি বিধিমালার পুঙ্খানুপুঙ্খ ধারণা। • ট্রেড ফাইন্যান্স, ক্রেডিট, ট্রেজারি এবং আইটি/সাইবার সিকিউরিটি অডিটের বাস্তব জ্ঞান। • সততা, বস্তুনিষ্ঠতা এবং আপসহীন পেশাদারিত্ব।",
+          "experience": "বাণিজ্যিক ব্যাংকে ইন্টারনাল অডিট, কমপ্লায়েন্স ও ইন্সপেকশন ডিভিশনে ন্যূনতম ১৫ বছরের কাজের অভিজ্ঞতা, যার মধ্যে শীর্ষ অডিট নেতৃত্বে থাকার অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ফ্যাকাল্টি মেম্বার, মার্কেন্টাইল ব্যাংক ট্রেনিং ইনস্টিটিউট (Faculty Member, Mercantile Bank Training Institute)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় ও আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ন্যূনতম স্নাতকোত্তর ডিগ্রি। ব্যাংকিং ডিপ্লোমা (JAIBB & DAIBB) সম্পন্ন প্রার্থীরা বিশেষ অগ্রাধিকার পাবেন। ব্যাংকিং পলিসি, বাংলাদেশ ব্যাংক প্রজ্ঞাপন ও আধুনিক ব্যাংকিং ধারণাসমূহ চমৎকারভাবে উপস্থাপনার দক্ষতা। • মডিউল ও ট্রেনিং কারিকুলাম প্রণয়ন, প্রশিক্ষণ কর্মসূচি পরিচালনা ও মূল্যায়ন করার সক্ষমতা। • বাংলা ও ইংরেজি উভয় ভাষায় অনবদ্য বক্তৃতা ও প্রশিক্ষণ প্রদানের দক্ষতা। • আধুনিক অডিও-ভিজ্যুয়াল এবং ডিজিটাল লার্নিং টুলস ব্যবহারে পারদর্শী।",
+          "experience": "ব্যাংকিং অপারেশন্স, জেনারেল ব্যাংকিং, ক্রেডিট বা ফরেইন ট্রেড ক্ষেত্রে অথবা কোনো স্বনামধন্য প্রশিক্ষণ প্রতিষ্ঠানে ট্রেইনার/ফ্যাকাল্টি হিসেবে ন্যূনতম ১০ বছরের অভিজ্ঞতা।"
+        },
+        {
+          "title": "হেড অব ফাইন্যান্সিয়াল প্ল্যানিং, অ্যানালাইসিস অ্যান্ড বিজনেস ফাইন্যান্স (Head of Financial Planning, Analysis and Business Finance)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আকর্ষণীয় ও আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ফাইন্যান্স, অ্যাকাউন্টিং বা সমমানের বিষয়ে স্নাতকোত্তর ডিগ্রি। সিএ (ACA/FCA), সিএমএ (ACMA/FCMA), সিএফএ (CFA) বা সমমানের প্রফেশনাল ডিগ্রিধারীরা অগ্রাধিকার পাবেন। ফাইন্যান্সিয়াল মডেলিং, ভ্যারিয়েন্স অ্যানালাইসিস, ড্যাশবোর্ড ও স্ট্র্যাটেজিক বাজেটিংয়ে অনন্য দক্ষতা। • এক্সেল, পাওয়ারপয়েন্ট এবং আন্তর্জাতিক ব্যাংকিং ইআরপি সফটওয়্যার পরিচালনায় উচ্চমানের দক্ষতা। • এআই (AI) টুলস, পাওয়ার বিআই (Power BI) এবং আধুনিক বিজনেস অ্যানালিটিক্স প্ল্যাটফর্মে কাজের অভিজ্ঞতা অগ্রাধিকার পাবে। • বাংলা ও ইংরেজি উভয় ভাষায় চমৎকার যোগাযোগ ও উপস্থাপনা দক্ষতা।",
+          "experience": "বাণিজ্যিক ব্যাংকে ফাইন্যান্সিয়াল প্ল্যানিং, বাজেটিং, বিজনেস মডেলিং ও ফাইন্যান্সিয়াল অ্যানালাইসিসে ন্যূনতম ১২ থেকে ১৫ বছরের কাজের অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-11-04",
+      "closingDate": "2026-11-12",
+      "closingDateRaw": "১২ নভেম্বর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/mercantile-bank-plc-/mercantile70b.html",
+      "circularUrl": "https://bdgovtjob.net/mercantile-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/mercantile_bank_plc_-_2_job_circular_2026_1104_140715.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/mercantile_bank_plc_-_3_job_circular_2026_1104_140719.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/mercantile_bank_plc_-_4_job_circular_2026_1104_140724.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/11/mercantile_bank_plc_job_circular_2026_1104_140711.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা (প্রধান কার্যালয়) / ঢাকা (এমবিটিআই – প্রধান কার্যালয়)",
+        "ageLimit": "সর্বোচ্চ ৫৫ বছর (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "স্নাতকোত্তর / প্রফেশনাল ডিগ্রি ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-7033",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "govt_bank",
+      "title": "১২৭ পদে সোনালী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Sonali Bank Job Circular 2026",
+      "titleBn": "১২৭ পদে সোনালী ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Sonali Bank Job Circular 2026",
+      "organization": "সোনালী ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "সাপোর্টিং স্টাফ-২ (ড্রাইভার)",
+          "vacancies": "১২৭টি",
+          "salaryScale": "১৬তম গ্রেড: ২১,৯০০-৫২,৯০০/- (জাতীয় বেতন স্কেল-২০২৬)",
+          "qualification": "কোনো স্বীকৃত স্কুল/বোর্ড হতে ন্যূনতম ৮ম শ্রেণি/জুনিয়র স্কুল সার্টিফিকেট (JSC) বা সমমানের পরীক্ষায় উত্তীর্ণ। হালকা/ভারী যানবাহন চালনার হালনাগাদ ও বৈধ ড্রাইভিং লাইসেন্স থাকতে হবে। • সন্তোষজনক পুলিশ প্রতিবেদন (Police Verification) ও শিক্ষাগত যোগ্যতার সনদ যাচাই প্রতিবেদন প্রাপ্তি সাপেক্ষে নিয়মিতকরণ বিবেচনা করা হবে। • সন্তোষজনক মেডিকেল ফিটনেস সার্টিফিকেট এবং নেগেটিভ ডোপ টেস্ট রিপোর্ট (Negative Dope Test Report) থাকতে হবে। • মৌখিক পরীক্ষা (Viva): মৌখিক পরীক্ষার জন্য বরাদ্দকৃত মোট নম্বর ৫০; সর্বনিম্ন পাস নম্বর ২৫। মৌখিক পরীক্ষায় উত্তীর্ণ প্রার্থীদের মধ্য হতে কর্তৃপক্ষীয় অনুমোদনক্রমে নিয়মিতকরণ/স্থায়ীকরণ করা হবে। • মৌখিক পরীক্ষার সময় সকল শিক্ষাগত যোগ্যতার মূল সনদ, হালনাগাদ ড্রাইভিং লাইসেন্স, জাতীয় পরিচয়পত্র (NID) এবং সিটি কর্পোরেশনের মেয়র/কাউন্সিলর/পৌরসভার মেয়র/ইউনিয়ন পরিষদ চেয়ারম্যান কর্তৃক প্রদত্ত চারিত্রিক ও নাগরিকত্ব সনদপত্রের মূল কপি প্রদর্শন করতে হবে।",
+          "experience": "সোনালী ব্যাংক পিএলসি-এ বর্তমানে দৈনিক মজুরি ভিত্তিতে নিয়োজিত ড্রাইভারদের নিয়মিতকরণ/স্থায়ীকরণের লক্ষ্যে তাদের নিকট হতে আবেদনপত্র আহ্বান করা যাচ্ছে এবং প্রার্থীর পরিচ্ছন্ন সার্ভিস রেকর্ডের অধিকারী হতে হবে।"
+        }
+      ],
+      "totalVacancies": "১২৭ জন",
+      "publishedDate": "2026-10-31",
+      "closingDate": "2026-11-08",
+      "closingDateRaw": "০৮ নভেম্বর ২০২৬",
+      "circularUrl": "https://bdgovtjob.net/sonali-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/sonali-bank-job-circular-2026_1.jpg",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/sonali-bank-job-circular-2026_2.jpg"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "শিথিলযোগ্য (বয়সের ক্ষেত্রে এফিডেভিট গ্রহণযোগ্য হবে না। দাখিলকৃত জাতীয় পরিচয়পত্র, শিক্ষা সনদ ও ড্রাইভিং লাইসেন্সে উল্লিখিত জন্ম তারিখ আবশ্যিকভাবে মিল থাকতে হবে)",
+        "salarySummary": "১৬তম গ্রেড: ২১,৯০০-৫২,৯০০/- (জাতীয় বেতন স্কেল-২০২৬)",
+        "qualificationSummary": "৮ম শ্রেণি / সমমান"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-3449",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "স্ট্যান্ডার্ড ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Standard Bank Job Circular 2026",
+      "titleBn": "স্ট্যান্ডার্ড ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Standard Bank Job Circular 2026",
+      "organization": "স্ট্যান্ডার্ড ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ব্রাঞ্চ ম্যানেজার (এসইও থেকে ইভিপি) (Branch Manager (SEO to EVP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর (Masters) ডিগ্রি। চাকরিতে বিরতি (Break in service) থাকা প্রার্থীরা আবেদন করতে পারবেন না। • এমএস প্যাকেজ (Word, Excel, PowerPoint ইত্যাদি) ব্যবহারে ভালো জ্ঞান থাকতে হবে। • আত্মবিশ্বাসী যোগাযোগকারী এবং দক্ষ উপস্থাপক হতে হবে। • মিডিয়ার প্রয়োজনীয়তা ও মিডিয়া সম্পর্ক বিষয়ে পূর্ণ ধারণা থাকতে হবে। • তথ্য গোপনীয় রাখার সক্ষমতা থাকতে হবে। • উচ্চমানের সৃজনশীল চিন্তাভাবনা থাকতে হবে। • ব্রাঞ্চ অপারেশন, বিজনেস ডেভেলপমেন্ট, এইচআর ম্যানেজমেন্ট, প্রোডাক্ট প্রমোশন এবং রেগুলেটরি কমপ্লায়েন্সে পারদর্শী হতে হবে।",
+          "experience": "ব্যাংকিং খাতে সংশ্লিষ্ট ক্ষেত্রে কমপক্ষে ৫ বছরের বাস্তব কাজের অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "ম্যানেজার অপারেশনস (এসও থেকে এসএভিপি) (Manager Operations (SO to SAVP))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতকোত্তর (Masters) ডিগ্রি। চাকরিতে বিরতি (Break in service) থাকা প্রার্থীরা আবেদন করতে পারবেন না। • এমএস প্যাকেজ (Word, Excel, PowerPoint ইত্যাদি) ব্যবহারে ভালো জ্ঞান। • চমৎকার যোগাযোগ ও উপস্থাপনা দক্ষতা। • প্রাতিষ্ঠানিক তথ্যের গোপনীয়তা রক্ষা করার সক্ষমতা। • ব্রাঞ্চ অপারেশন, অপারেশনাল অডিট, রেগুলেটরি কমপ্লায়েন্স এবং টিম সুপারভিশনে বিশেষ দক্ষতা থাকতে হবে।",
+          "experience": "ব্যাংকিং খাতে অপারেশনস সংক্রান্ত কাজে কমপক্ষে ২ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-10-12",
+      "closingDate": "2026-10-29",
+      "closingDateRaw": "২৯ অক্টোবর ২০২৬",
+      "applyUrl": "https://career.standardbankbd.com/user/home",
+      "circularUrl": "https://bdgovtjob.net/standard-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/standard_islami_bank_plc_-_branch_manager_seo_to_evp_job_circular_2026_1012_122753.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/standard_islami_bank_plc_-_manager_operations_so_to_savp_job_circular_2026_1012_122800.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "সর্বোচ্চ ৫৫ বছর (পদভেদে)",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "স্নাতকোত্তর / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-10808",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "এনআরবিসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NRBC Bank Job Circular 2026",
+      "titleBn": "এনআরবিসি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NRBC Bank Job Circular 2026",
+      "organization": "এনআরবি কমার্শিয়াল ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "চিফ রিস্ক অফিসার (সিআরও) (Chief Risk Officer (CRO))",
+          "vacancies": "০১ জন",
+          "salaryScale": "আকর্ষণীয় ও আলোচনা সাপেক্ষে (শীর্ষ নির্বাহী স্কেল)",
+          "qualification": "যেকোনো স্বনামধন্য বিশ্ববিদ্যালয় থেকে ব্যাংকিং ম্যানেজমেন্ট (MBM), এমবিএ, ফাইন্যান্স, অ্যাকাউন্টিং, ইকোনমিক্স বা প্রাসঙ্গিক বিষয়ে স্নাতকোত্তর ডিগ্রি। এফআরএম (FRM), সিএফএ, সিএ, সিএমএ বা এসিসিএ প্রফেশনাল ডিগ্রিধারীদের বিশেষ অগ্রাধিকার। ক্রেডিট রিস্ক, মার্কেট ও লিকুইডিটি রিস্ক, অপারেশনাল রিস্ক ও কমপ্লায়েন্সে অনন্য দক্ষতা। • বাংলাদেশ ব্যাংকের রিস্ক বেসড সুপারভিশন ও এন্টারপ্রাইজ রিস্ক ম্যানেজমেন্ট ফ্রেমওয়ার্কে পারদর্শী।",
+          "experience": "ব্যাংকিং সেক্টরে কমপক্ষে ২০ বছরের সামগ্রিক অভিজ্ঞতা, যার মধ্যে কোর রিস্ক ম্যানেজমেন্টে অন্তত ৩ বছরের সরাসরি উচ্চপর্যায়ের অভিজ্ঞতা আবশ্যক।"
+        },
+        {
+          "title": "হেড অব অডিট (Head of Audit)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "কোনো স্বনামধন্য বিশ্ববিদ্যালয় থেকে এমবিএম, এমবিএ, অ্যাকাউন্টিং, ফাইন্যান্স বা অর্থনীতিতে স্নাতকোত্তর ডিগ্রি। সিএ, সিএমএ, এসিসিএ, সিআইএ, সিআইএসএ বা সিএফইধারীদের অগ্রাধিকার। রিস্ক বেসড ইন্টারনাল অডিট (RBIA) পরিচালনা ও অডিট গভর্নেন্সে গভীর জ্ঞান। • ব্যাংকের কেন্দ্রীয় ও শাখা পর্যায়ের অডিট রিপোর্টিংয়ে পারদর্শিতা।",
+          "experience": "ব্যাংকিং সেক্টরে কমপক্ষে ১৫ বছরের অভিজ্ঞতা, যার মধ্যে ইন্টারনাল অডিট/অডিট অ্যান্ড ইন্সপেকশনে সিনিয়র পর্যায়ে ৩ থেকে ৫ বছরের নেতৃত্ব দেওয়ার অভিজ্ঞতা থাকতে হবে।"
+        },
+        {
+          "title": "হেড অব কমপ্লায়েন্স (Head of Compliance)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে এমবিএম, এমবিএ, ফাইন্যান্স, অ্যাকাউন্টিং বা আইনে স্নাতকোত্তর ডিগ্রি। কমপ্লায়েন্স, রিস্ক বা এএমএল/সিএফটি সার্টিফিকেশন থাকলে বিশেষ সুবিধা। ব্যাংক কোম্পানি আইন, বিএফআইইউ গাইডলাইন ও মানিলন্ডারিং প্রতিরোধ আইনে গভীর দক্ষতা। • রেগুলেটরি বডি এবং বাংলাদেশ ব্যাংকের সাথে কমপ্লায়েন্স সমন্বয়ে অভিজ্ঞতা।",
+          "experience": "বাণিজ্যিক ব্যাংকে কমপক্ষে ১২ বছরের অভিজ্ঞতা, যার মধ্যে রেগুলেটরি কমপ্লায়েন্স বা আইসিসি-তে সিনিয়র পদে ৩ থেকে ৫ বছরের বাস্তব অভিজ্ঞতা।"
+        },
+        {
+          "title": "হেড অব জেনারেল ব্যাংকিং অপারেশনস / অপারেশনস (Head of General Banking Operations / Operations)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে এমবিএম, এমবিএ, ফাইন্যান্স, অ্যাকাউন্টিং বা ম্যানেজমেন্টে স্নাতকোত্তর ডিগ্রি। সেন্ট্রালাইজড অপারেশনস, পেমেন্ট ও ক্লিয়ারিং সিস্টেমে গভীর অভিজ্ঞতা। • প্রসেস স্ট্যান্ডার্ডাইজেশন ও গ্রাহকসেবার মান উন্নয়নে দূরদর্শী দক্ষতা।",
+          "experience": "ব্যাংকিং খাতে কমপক্ষে ১৫ বছরের অভিজ্ঞতা, যার মধ্যে জেনারেল ব্যাংকিং ও ব্রাঞ্চ অপারেশনসে ৩ থেকে ৫ বছরের সিনিয়র নেতৃত্ব আবশ্যক।"
+        },
+        {
+          "title": "হেড অব ইন্টারনাল কন্ট্রোল অ্যান্ড কমপ্লায়েন্স (আইসিসি) (Head of Internal Control & Compliance (ICC))",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বনামধন্য বিশ্ববিদ্যালয় থেকে এমবিএম, এমবিএ, ফাইন্যান্স বা অ্যাকাউন্টিংয়ে স্নাতকোত্তর ডিগ্রি। সিএ, সিএমএ, এসিসিএ, সিআইএ ডিগ্রিধারীদের অগ্রাধিকার। শক্তিশালী অভ্যন্তরীণ নিয়ন্ত্রণ পরিবেশ প্রতিষ্ঠা ও ঝুঁকি ব্যবস্থাপনায় দক্ষতা। • বাংলাদেশ ব্যাংকের আইসিসি গাইডলাইন বাস্তবায়নে পারদর্শিতা।",
+          "experience": "ব্যাংকিং খাতে কমপক্ষে ২০ বছরের অভিজ্ঞতা, যার মধ্যে আইসিসি, অডিট বা কমপ্লায়েন্সে ৩ থেকে ৫ বছরের সিনিয়র পর্যায়ের নেতৃত্ব।"
+        },
+        {
+          "title": "কোম্পানি সেক্রেটারি (Company Secretary)",
+          "vacancies": "০১ জন",
+          "salaryScale": "আলোচনা সাপেক্ষে",
+          "qualification": "যেকোনো স্বনামধন্য বিশ্ববিদ্যালয় থেকে এমবিএম, এমবিএ, আইন (LL.M), ফাইন্যান্স বা অ্যাকাউন্টিংয়ে স্নাতকোত্তর ডিগ্রি। ইনস্টিটিউট অব চার্টার্ড সেক্রেটারিজ অব বাংলাদেশ (ICSB) থেকে FCS/ACS কোয়ালিফিকেশন সম্পন্ন হতে হবে। ব্যাংক কোম্পানি আইন, কোম্পানি আইন, বিএসইসি করপোরেট গভর্ন্যান্স কোড ও লিস্টিং রুলসে গভীর দখল। • বোর্ড মেমোরেন্ডা ড্রাফটিং, বোর্ড পরিচালনা এবং রেগুলেটরি ফাইলিংয়ে অসাধারণ পারদর্শিতা।",
+          "experience": "সেক্রেটারিয়াল প্র্যাকটিসে কমপক্ষে ১৫ বছরের অভিজ্ঞতা, যার মধ্যে তফসিলি ব্যাংকে কোম্পানি সেক্রেটারি হিসেবে অন্তত ৩ বছরের অভিজ্ঞতা আবশ্যক।"
+        }
+      ],
+      "totalVacancies": "৬ জন",
+      "publishedDate": "2026-10-13",
+      "closingDate": "2026-10-24",
+      "closingDateRaw": "২৪ অক্টোবর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/nrbc-bank-plc/nrbcbank.html",
+      "circularUrl": "https://bdgovtjob.net/nrbc-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_-_chief_risk_officer_cro_job_circular_2026_1013_170859.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_-_head_of_audit_job_circular_2026_1013_170907.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_-_head_of_compliance_job_circular_2026_1013_170911.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_-_head_of_general_banking_operations_operations_job_circular_2026_1013_170920.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_-_head_of_internal_control_compliance_icc_job_circular_2026_1013_170903.png",
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrbc_bank_plc_job_circular_2026_1013_170916.png"
+      ],
+      "additionalInfo": {
+        "location": "পদভেদে ঢাকা (প্রধান কার্যালয়) / ঢাকা",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী (পদভেদে)",
+        "salarySummary": "আকর্ষণীয় ও আলোচনা সাপেক্ষে (শীর্ষ নির্বাহী স্কেল)",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর / প্রফেশনাল ডিগ্রি ডিগ্রি (পদভেদে)"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-29200",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "কমার্শিয়াল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Commercial Bank Job Circular 2026",
+      "titleBn": "কমার্শিয়াল ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ Commercial Bank Job Circular 2026",
+      "organization": "কমার্শিয়াল ব্যাংক অফ সিলন পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "সিনিয়র মার্কেটিং এক্সিকিউটিভ / মার্কেটিং এক্সিকিউটিভ – কার্ড সেন্টার (Senior Marketing Executive / Marketing Executive, Card Center)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও ইনসেনটিভ)",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে স্নাতক বা স্নাতকোত্তর ডিগ্রি। কার্ড বিজনেস, পিওএস অ্যাকোয়ারিং এবং রিটেল ব্যাংকিং প্রোডাক্টে ভালো জ্ঞান। • সেলস টার্গেট অর্জনে দৃঢ় মনোভাব এবং চমৎকার যোগাযোগ দক্ষতা। • প্রার্থীদের ভিডিও সিভি (Video CV) জমা দিতে উৎসাহিত করা হচ্ছে।",
+          "experience": "ব্যাংক বা আর্থিক প্রতিষ্ঠানে ক্রেডিট/ডেবিট কার্ড সেলস ও মার্কেটিংয়ে কমপক্ষে ১ থেকে ৩ বছরের বাস্তব অভিজ্ঞতা (ফ্রেশাররাও আবেদন করতে পারবেন)।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-10-12",
+      "closingDate": "2026-10-24",
+      "closingDateRaw": "২৪ অক্টোবর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1544362?ln=1",
+      "circularUrl": "https://bdgovtjob.net/commercial-bank-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/commercial_bank_of_ceylon_plc_-_senior_marketing_executive_marketing_executive_card_center_job_circular_2026_1013_170929.png"
+      ],
+      "additionalInfo": {
+        "location": "ঢাকা",
+        "ageLimit": "বিজ্ঞপ্তি অনুযায়ী",
+        "salarySummary": "আলোচনা সাপেক্ষে (আকর্ষণীয় বেতন ও সুবিধাদি)",
+        "qualificationSummary": "স্নাতক / স্নাতকোত্তর ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-4773",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "এনআরবি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NRB Bank Job Circular 2026",
+      "titleBn": "এনআরবি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ NRB Bank Job Circular 2026",
+      "organization": "এনআরবি ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ফ্রন্ট ডেস্ক এক্সিকিউটিভ (এইচআরসি) (Front Desk Executive (HRC))",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "ব্যাংকের নীতিমালা অনুযায়ী আকর্ষণীয় বেতন ও সুবিধাদি",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে যেকোনো বিষয়ে ন্যূনতম স্নাতক ডিগ্রি। মার্জিত ব্যক্তিত্ব, পেশাদার শিষ্টাচার এবং চমৎকার যোগাযোগ দক্ষতা। • বাংলা ও ইংরেজি উভয় ভাষায় সাবলীল কথোপকথন এবং এমএস অফিস অ্যাপ্লিকেশনে পারদর্শিতা। • চাপ সামলে আন্তরিকতার সাথে মাল্টিটাস্কিংয়ের সক্ষমতা।",
+          "experience": "ফ্রন্ট ডেস্ক বা কাস্টমার সার্ভিসে ১ থেকে ৩ বছরের অভিজ্ঞতা (যোগ্য ও স্মার্ট ফ্রেশাররাও আবেদন করতে পারবেন)।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-10-17",
+      "closingDate": "2026-10-22",
+      "closingDateRaw": "২২ অক্টোবর ২০২৬",
+      "applyUrl": "https://bdjobs.com/h/details/1545641?ln=1",
+      "circularUrl": "https://bdgovtjob.net/nrb-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/nrb_bank_plc_-_front_desk_executive_hrc_job_circular_2026_1022_111401.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "২২ থেকে ৩৫ বছর",
+        "salarySummary": "ব্যাংকের নীতিমালা অনুযায়ী আকর্ষণীয় বেতন ও সুবিধাদি",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
+    },
+    {
+      "id": "bank-bdgovtjob-720",
+      "category": "bank_mto",
+      "isMto": false,
+      "bankType": "private_bank",
+      "title": "সিটি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ City Bank Job Circular 2026",
+      "titleBn": "সিটি ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ City Bank Job Circular 2026",
+      "organization": "সিটি ব্যাংক পিএলসি",
+      "grades": [],
+      "matchingPosts": [
+        {
+          "title": "ট্রেইনি অ্যাসিস্ট্যান্ট ম্যানেজার, ব্রাঞ্চ ব্যাংকিং (Trainee Assistant Manager, Branch Banking)",
+          "vacancies": "নির্দিষ্ট নয়",
+          "salaryScale": "ট্রেইনি অ্যাসিস্ট্যান্ট ম্যানেজার হিসেবে ৬ মাসের লার্নিং অ্যাটাচমেন্টকালীন মাসিক সর্বসাকুল্যে বেতন ৫০,০০০ টাকা এবং পদবী হবে “Senior Officer”। লার্নিং অ্যাটাচমেন্ট সফলভাবে সম্পন্ন করার পর মাসিক সর্বসাকুল্যে বেতন হবে ৬৫,০০০ টাকা এবং পদবী হবে “Assistant Relationship Manager”। অন্যান্য সুযোগ-সুবিধা: পারফরম্যান্স বোনাস, প্রভিডেন্ট ফান্ড, গ্র্যাচুইটি, সপ্তাহে ২ দিন ছুটি, বিমা, ক্রেডিট কার্ড, চিকিৎসা ভাতা ও বছরে ২টি উৎসব বোনাস।",
+          "qualification": "যেকোনো স্বীকৃত বিশ্ববিদ্যালয় থেকে ৪ বছর মেয়াদি স্নাতক/সম্মান ডিগ্রি (Bachelor/Honors) চমৎকার নেতৃত্ব দেওয়ার ক্ষমতা ও বিশ্লেষণাত্মক দক্ষতা (Strong Leadership & Analytical skills) • উৎকৃষ্ট আন্তঃব্যক্তিক ও যোগাযোগ দক্ষতা (Excellent interpersonal and communication skills) • সময় ব্যবস্থাপনা ও সাংগঠনিক দক্ষতা (Excellent time management and organization skill) • যোগাযোগ রক্ষা ও নেটওয়ার্কিংয়ে পারদর্শিতা (Good at maintaining contacts and networking) • লক্ষ্য অর্জনে প্রতিশ্রুতিবদ্ধ এবং মানসিক চাপে কাজ করার সক্ষমতা (Drive for result & Ability to work under pressure)",
+          "experience": "পূর্ব অভিজ্ঞতার প্রয়োজন নেই (ফ্রেশার)। ভালো একাডেমিক ব্যাকগ্রাউন্ডের প্রার্থীদের অগ্রাধিকার দেওয়া হবে। নারী প্রার্থীদের আবেদনে উৎসাহিত করা হচ্ছে।"
+        }
+      ],
+      "totalVacancies": "নির্দিষ্ট নয়",
+      "publishedDate": "2026-10-10",
+      "closingDate": "2026-10-15",
+      "closingDateRaw": "১৫ অক্টোবর ২০২৬",
+      "applyUrl": "https://hotjobs1.bdjobs.com/city-bank-plc/citybank50.html",
+      "circularUrl": "https://bdgovtjob.net/city-bank-limited-job-circular/",
+      "circularImages": [
+        "https://i0.wp.com/bdgovtjobnet6.wordpress.com/wp-content/uploads/2026/10/city_bank_plc_-_trainee_assistant_manager_branch_banking_job_circular_2026_1012_122554.png"
+      ],
+      "additionalInfo": {
+        "location": "বাংলাদেশের যেকোনো স্থান (Anywhere in Bangladesh)",
+        "ageLimit": "ন্যূনতম ২২ বছর",
+        "salarySummary": "ট্রেইনি অ্যাসিস্ট্যান্ট ম্যানেজার হিসেবে ৬ মাসের লার্নিং অ্যাটাচমেন্টকালীন মাসিক সর্বসাকুল্যে বেতন ৫০,০০০ টাকা এবং পদবী হবে “Senior Officer”। লার্নিং অ্যাটাচমেন্ট সফলভাবে সম্পন্ন করার পর মাসিক সর্বসাকুল্যে বেতন হবে ৬৫,০০০ টাকা এবং পদবী হবে “Assistant Relationship Manager”। অন্যান্য সুযোগ-সুবিধা: পারফরম্যান্স বোনাস, প্রভিডেন্ট ফান্ড, গ্র্যাচুইটি, সপ্তাহে ২ দিন ছুটি, বিমা, ক্রেডিট কার্ড, চিকিৎসা ভাতা ও বছরে ২টি উৎসব বোনাস।",
+        "qualificationSummary": "স্নাতক / সমমান ডিগ্রি"
+      },
+      "sources": [
+        "bdgovtjob"
+      ],
+      "firstSeenAt": "2026-12-10T07:47:20.196Z",
+      "lastSeenAt": "2026-12-10T07:47:20.196Z"
     }
   ],
   "notificationState": {
@@ -942,6 +3603,22 @@
     "bdgovtjob-20913": {
       "lastClosingDateNotified": "2026-12-21",
       "newSentAt": "2026-12-10T05:20:29.538Z"
+    },
+    "bank-bdgovtjob-1573": {
+      "lastClosingDateNotified": "2026-12-10",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bdjobs-bank-1559814": {
+      "lastClosingDateNotified": "2026-12-10",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bank-bdgovtjob-1687": {
+      "lastClosingDateNotified": "2026-12-27",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
+    },
+    "bank-bdgovtjob-13082": {
+      "lastClosingDateNotified": "2026-12-30",
+      "newSentAt": "2026-12-10T07:47:20.196Z"
     }
   }
 }
