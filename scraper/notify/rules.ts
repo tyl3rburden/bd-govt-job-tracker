@@ -16,24 +16,21 @@ export interface PendingAlert {
 export interface NotificationEvaluation {
   isBootstrap: boolean;
   bootstrapJobs: JobCircular[];
+  isBankBootstrap: boolean;
+  bankBootstrapJobs: JobCircular[];
   alerts: PendingAlert[];
 }
 
+export function isNotifiableJob(job: JobCircular): boolean {
+  if ((job.category ?? 'govt_grade_9_10') === 'govt_grade_9_10') {
+    return true;
+  }
+  // For Bank section: notify for MTO/PO/Trainee Officer jobs and State-Owned Banks
+  return Boolean(job.isMto || job.bankType === 'govt_bank');
+}
+
 /**
- * Evaluates which WhatsApp notifications should be sent on today's 10:00 AM BST run.
- *
- * Rules:
- *  - Expired circulars (daysRemaining < 0) are never notified.
- *  - If a circular's closingDate was extended compared to lastClosingDateNotified,
- *    remind_7d and remind_2d flags are reset so fresh reminders fire for the new deadline.
- *  - First run (bootstrapComplete === false): seeds existing active circulars into state
- *    and sends a single bootstrap summary instead of flooding individual alerts.
- *  - Subsequent runs:
- *      1. `new`: circular hasn't been notified as new yet.
- *      2. `remind_7d`: closingDate is 3..7 days away (target: 7 days), remind7dSentAt not set,
- *         and not already alerted as `new` in the exact same run.
- *      3. `remind_2d`: closingDate is 0..2 days away (target: 2 days), remind2dSentAt not set,
- *         and not already alerted as `new` in the exact same run.
+ * Evaluates which push/WhatsApp notifications should be sent on today's run.
  */
 export function evaluateNotifications(
   jobs: JobCircular[],
@@ -50,13 +47,24 @@ export function evaluateNotifications(
     return {
       isBootstrap: true,
       bootstrapJobs: activeJobs,
+      isBankBootstrap: false,
+      bankBootstrapJobs: [],
       alerts: [],
     };
   }
 
+  const bankBootstrapNeeded = !state.bankBootstrapComplete;
+  const bankBootstrapJobs = bankBootstrapNeeded
+    ? activeJobs.filter((j) => j.category === 'bank_mto' && isNotifiableJob(j))
+    : [];
+
   const alerts: PendingAlert[] = [];
 
   for (const job of activeJobs) {
+    if (!isNotifiableJob(job)) continue;
+    // Skip alerting individual bank jobs on the exact run they are being bootstrapped
+    if (bankBootstrapNeeded && job.category === 'bank_mto') continue;
+
     const days = job.closingDate ? daysUntilDate(job.closingDate, now) : null;
     if (days !== null && days < 0) continue;
 
@@ -73,25 +81,21 @@ export function evaluateNotifications(
         }
       : (prev ?? {});
 
-    // 1. New circular alert
     if (!effectiveRecord.newSentAt) {
       alerts.push({ type: 'new', job, daysRemaining: days });
-      continue; // Don't double-notify on the exact same morning it was discovered
+      continue;
     }
 
-    // 2. 2-day urgent closing reminder (0..2 days left)
     if (days !== null && days >= 0 && days <= 2 && !effectiveRecord.remind2dSentAt) {
       alerts.push({ type: 'remind_2d', job, daysRemaining: days });
       continue;
     }
 
-    // 3. 7-day closing reminder (3..7 days left; fires at 7d, or catches 6..3d if missed)
     if (days !== null && days >= 3 && days <= 7 && !effectiveRecord.remind7dSentAt) {
       alerts.push({ type: 'remind_7d', job, daysRemaining: days });
     }
   }
 
-  // Sort urgent first: remind_2d -> remind_7d -> new
   const priority: Record<AlertType, number> = {
     remind_2d: 0,
     remind_7d: 1,
@@ -106,12 +110,14 @@ export function evaluateNotifications(
   return {
     isBootstrap: false,
     bootstrapJobs: [],
+    isBankBootstrap: bankBootstrapNeeded && bankBootstrapJobs.length > 0,
+    bankBootstrapJobs,
     alerts,
   };
 }
 
 /**
- * Applies sent notifications onto state (mutates/returns updated copy).
+ * Applies sent notifications onto state.
  */
 export function markNotificationSent(
   state: PersistedState,

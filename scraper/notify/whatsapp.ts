@@ -42,14 +42,23 @@ function formatDaysLeft(days: number | null): string {
   return ` (${days} days left)`;
 }
 
-function alertHeader(type: AlertType): string {
+function alertHeader(type: AlertType, job: JobCircular): string {
+  const isBank = job.category === 'bank_mto';
+  const tag = isBank
+    ? job.isMto
+      ? 'BANK MTO / PO'
+      : 'BANK JOB'
+    : '9th/10th GRADE GOVT JOB';
+
   switch (type) {
     case 'new':
-      return '🆕 *NEW 9th/10th GRADE GOVT JOB CIRCULAR*';
+      return isBank
+        ? `🏦 *NEW ${tag} CIRCULAR*`
+        : `🆕 *NEW ${tag} CIRCULAR*`;
     case 'remind_7d':
-      return '⏰ *7-DAY CLOSING REMINDER — GOVT JOB*';
+      return `⏰ *7-DAY CLOSING REMINDER — ${tag}*`;
     case 'remind_2d':
-      return '🚨 *URGENT: 2-DAY CLOSING REMINDER*';
+      return `🚨 *URGENT: 2-DAY CLOSING REMINDER (${tag})*`;
   }
 }
 
@@ -63,11 +72,16 @@ export function formatJobAlertMessage(
   dashboardUrl?: string
 ): string {
   const { job, type, daysRemaining } = alert;
+  const isBank = job.category === 'bank_mto';
+  const categoryLine = isBank
+    ? `🏷️ *Track:* ${job.isMto ? 'MTO / Probationary / Trainee Officer' : 'Bank Job'}${job.bankType === 'govt_bank' ? ' (Govt Bank)' : job.bankType === 'nbfi' ? ' (NBFI)' : ' (Private Bank)'}`
+    : `🏷️ *Grade:* ${formatGradeLabel(job.grades)}`;
+
   const lines: string[] = [
-    alertHeader(type),
+    alertHeader(type, job),
     '',
     `🏛️ *Organization:* ${job.organization}`,
-    `🏷️ *Grade:* ${formatGradeLabel(job.grades)}`,
+    categoryLine,
     `📅 *Closing Date:* ${formatDateReadable(job.closingDate)}${formatDaysLeft(daysRemaining)}`,
   ];
 
@@ -83,13 +97,23 @@ export function formatJobAlertMessage(
     lines.push('', `📋 *Post Details (${job.matchingPosts.length}):*`);
     const shown = job.matchingPosts.slice(0, MAX_POSTS_IN_MSG);
     shown.forEach((post, idx) => {
-      const gradeTag = post.grade === 9 ? '9th Grade' : '10th Grade';
+      const tag = post.isMto
+        ? 'MTO/PO'
+        : post.grade === 9
+          ? '9th Grade'
+          : post.grade === 10
+            ? '10th Grade'
+            : 'Bank Post';
       const vac = post.vacancies ? ` | Vacancies: ${post.vacancies}` : '';
-      lines.push(`${idx + 1}. *${post.title}* (${gradeTag}${vac})`);
+      lines.push(`${idx + 1}. *${post.title}* (${tag}${vac})`);
       const salary =
         post.salaryScale ??
         job.additionalInfo?.salarySummary ??
-        (post.grade === 9 ? 'Grade-9 National Pay Scale' : 'Grade-10 National Pay Scale');
+        (post.grade === 9
+          ? 'Grade-9 National Pay Scale'
+          : post.grade === 10
+            ? 'Grade-10 National Pay Scale'
+            : 'As per Bank Pay Scale');
       lines.push(`   💰 *Salary:* ${truncate(salary, 110)}`);
       const qual = post.qualification ?? job.additionalInfo?.qualificationSummary;
       if (qual) {
@@ -178,8 +202,14 @@ export function formatBootstrapSummaryMessage(
       .slice(0, 2)
       .map((p) => p.title)
       .join(', ');
+    const badge =
+      job.category === 'bank_mto'
+        ? job.isMto
+          ? 'Bank MTO/PO'
+          : 'Bank Job'
+        : formatGradeLabel(job.grades);
     lines.push(
-      `${i + 1}. *${job.organization}* [${formatGradeLabel(job.grades)}]` +
+      `${i + 1}. *${job.organization}* [${badge}]` +
         (postPreview ? `\n   📌 ${truncate(postPreview, 80)}` : '') +
         `\n   📅 Closes: ${formatDateReadable(job.closingDate)}${formatDaysLeft(days)}` +
         `\n   📄 ${job.circularUrl}`
@@ -193,6 +223,42 @@ export function formatBootstrapSummaryMessage(
     lines.push('', `📱 *Open Full Dashboard:* ${dashboardUrl}`);
   }
 
+  return lines.join('\n');
+}
+
+export function formatBankBootstrapSummaryMessage(
+  bankJobs: JobCircular[],
+  now: Date,
+  dashboardUrl?: string
+): string {
+  const lines: string[] = [
+    '🏦 *Bangladesh Bank & MTO Jobs Section Added!*',
+    `Tracking *${bankJobs.length}* active MTO / PO / Govt Bank circular(s) right now. You will receive instant alerts for new MTO & Govt Bank circulars plus 7-day & 2-day closing reminders.`,
+    '',
+  ];
+
+  const sorted = [...bankJobs].sort((a, b) => {
+    const da = a.closingDate ? (daysUntilDate(a.closingDate, now) ?? 999) : 999;
+    const db = b.closingDate ? (daysUntilDate(b.closingDate, now) ?? 999) : 999;
+    return da - db;
+  });
+
+  for (const [i, job] of sorted.slice(0, 8).entries()) {
+    const days = job.closingDate ? daysUntilDate(job.closingDate, now) : null;
+    const badge = job.isMto ? 'MTO/PO' : 'Govt Bank';
+    lines.push(
+      `${i + 1}. *${job.organization}* [${badge}] — ${truncate(job.title, 55)}` +
+        `\n   📅 Closes: ${formatDateReadable(job.closingDate)}${formatDaysLeft(days)}` +
+        `\n   📄 ${job.circularUrl}`
+    );
+  }
+
+  if (sorted.length > 8) {
+    lines.push(`_+ ${sorted.length - 8} more bank circular(s) on your dashboard_`);
+  }
+  if (dashboardUrl) {
+    lines.push('', `📱 *Open Bank & MTO Tab:* ${dashboardUrl}`);
+  }
   return lines.join('\n');
 }
 

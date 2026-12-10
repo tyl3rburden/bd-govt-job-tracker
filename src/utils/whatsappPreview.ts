@@ -12,19 +12,31 @@ export function buildWhatsAppPreview(
   kind: 'new' | 'remind_7d' | 'remind_2d' = 'new'
 ): string {
   const days = getDaysRemaining(job.closingDate);
+  const isBank = job.category === 'bank_mto';
+  const tag = isBank
+    ? job.isMto
+      ? 'BANK MTO / PO'
+      : 'BANK JOB'
+    : '9th/10th GRADE GOVT JOB';
   const header =
     kind === 'remind_2d'
-      ? '🚨 *URGENT: 2-DAY CLOSING REMINDER*'
+      ? `🚨 *URGENT: 2-DAY CLOSING REMINDER (${tag})*`
       : kind === 'remind_7d'
-        ? '⏰ *7-DAY CLOSING REMINDER — GOVT JOB*'
-        : '🆕 *NEW 9th/10th GRADE GOVT JOB CIRCULAR*';
+        ? `⏰ *7-DAY CLOSING REMINDER — ${tag}*`
+        : isBank
+          ? `🏦 *NEW ${tag} CIRCULAR*`
+          : `🆕 *NEW ${tag} CIRCULAR*`;
 
   const gradesLabel = job.grades.map((g) => (g === 9 ? '9th Grade' : '10th Grade')).join(' & ');
+  const trackLine = isBank
+    ? `🏷️ *Track:* ${job.isMto ? 'MTO / Probationary / Trainee Officer' : 'Bank Job'}${job.bankType === 'govt_bank' ? ' (Govt Bank)' : job.bankType === 'nbfi' ? ' (NBFI)' : ' (Private Bank)'}`
+    : `🏷️ *Grade:* ${gradesLabel}`;
+
   const lines: string[] = [
     header,
     '',
     `🏛️ *Organization:* ${job.organization}`,
-    `🏷️ *Grade:* ${gradesLabel}`,
+    trackLine,
     `📅 *Closing Date:* ${formatDisplayDate(job.closingDate)}${days !== null ? ` (${formatCountdownLabel(days)})` : ''}`,
   ];
 
@@ -37,13 +49,19 @@ export function buildWhatsAppPreview(
   if (job.matchingPosts.length > 0) {
     lines.push('', `📋 *Post Details (${job.matchingPosts.length}):*`);
     job.matchingPosts.slice(0, 4).forEach((post, idx) => {
-      const gradeTag = post.grade === 9 ? '9th Grade' : '10th Grade';
+      const postTag = post.isMto
+        ? 'MTO/PO'
+        : post.grade === 9
+          ? '9th Grade'
+          : post.grade === 10
+            ? '10th Grade'
+            : 'Bank Post';
       const vac = post.vacancies ? ` | Vacancies: ${post.vacancies}` : '';
-      lines.push(`${idx + 1}. *${post.title}* (${gradeTag}${vac})`);
+      lines.push(`${idx + 1}. *${post.title}* (${postTag}${vac})`);
       const salary =
         post.salaryScale ??
         job.additionalInfo?.salarySummary ??
-        `${gradeTag} National Pay Scale`;
+        (post.grade ? `${postTag} National Pay Scale` : 'As per Bank Pay Scale');
       lines.push(`   💰 *Salary:* ${truncate(salary, 110)}`);
       const qual = post.qualification ?? job.additionalInfo?.qualificationSummary;
       lines.push(`   🎓 *Qualification:* ${truncate(qual, 180) ?? 'See official circular'}`);

@@ -6,6 +6,8 @@ import {
   formatJobAlertMessage,
   splitMessageChunks,
 } from '../notify/whatsapp.js';
+import { classifyBankType, isMtoTitleOrText } from '../sources/bdgovtjob.js';
+import { isBankOrNbfiEmployer } from '../sources/bdjobs-bank.js';
 
 function makeJob(overrides: Partial<JobCircular> = {}): JobCircular {
   return {
@@ -151,5 +153,70 @@ describe('notification rules & message formatting', () => {
     } finally {
       vi.unstubAllGlobals();
     }
+  });
+
+  it('detects Bank MTO/PO positions and filters out non-bank Blood/Food Bank listings', () => {
+    expect(isMtoTitleOrText('Management Trainee Officer (MTO) - 2026')).toBe(true);
+    expect(isMtoTitleOrText('Probationary Officer (PO) Recruitment')).toBe(true);
+    expect(isMtoTitleOrText('ম্যানেজমেন্ট ট্রেইনি অফিসার পদে নিয়োগ')).toBe(true);
+    expect(isMtoTitleOrText('Branch Relationship Manager')).toBe(false);
+
+    expect(classifyBankType('Rupali Bank PLC')).toBe('govt_bank');
+    expect(classifyBankType('Trust Bank PLC')).toBe('private_bank');
+    expect(classifyBankType('IPDC Finance PLC')).toBe('nbfi');
+
+    expect(
+      isBankOrNbfiEmployer({
+        Jobid: '1',
+        companyName: 'Aalok Healthcare & Hospital',
+        jobTitle: 'Medical Technologist - Blood Bank',
+        Cat_id: 11,
+      })
+    ).toBe(false);
+    expect(
+      isBankOrNbfiEmployer({
+        Jobid: '3',
+        companyName: 'Esquire Knit Composite PLC',
+        jobTitle: 'Management Trainee - SCM/IE Department',
+        Cat_id: 6,
+      })
+    ).toBe(false);
+    expect(
+      isBankOrNbfiEmployer({
+        Jobid: '2',
+        companyName: 'BRAC Bank PLC',
+        jobTitle: 'Management Trainee',
+        Cat_id: 2,
+      })
+    ).toBe(true);
+  });
+
+  it('bootstraps newly added Bank & MTO section without spamming individual alerts', () => {
+    const state: PersistedState = {
+      bootstrapComplete: true,
+      bankBootstrapComplete: false,
+      jobs: {},
+      recentLogs: [],
+    };
+    const mtoJob = makeJob({
+      id: 'bank-bdgovtjob-999',
+      category: 'bank_mto',
+      isMto: true,
+      bankType: 'private_bank',
+      grades: [],
+      organization: 'Trust Bank PLC',
+    });
+    const nonMtoPrivate = makeJob({
+      id: 'bdjobs-bank-888',
+      category: 'bank_mto',
+      isMto: false,
+      bankType: 'private_bank',
+      grades: [],
+      organization: 'City Bank PLC',
+    });
+    const res = evaluateNotifications([mtoJob, nonMtoPrivate], state, now10amBst);
+    expect(res.isBankBootstrap).toBe(true);
+    expect(res.bankBootstrapJobs.map((j) => j.id)).toEqual(['bank-bdgovtjob-999']);
+    expect(res.alerts).toHaveLength(0);
   });
 });

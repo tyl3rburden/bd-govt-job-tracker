@@ -72,6 +72,9 @@ function mergeCirculars(primary: JobCircular, secondary: JobCircular): JobCircul
   // Prefer bdgovtjob's rich post qualifications/salary if available, while keeping Teletalk's official PDF & exact deadline
   return {
     ...primary,
+    category: primary.category ?? secondary.category,
+    isMto: Boolean(primary.isMto || secondary.isMto) || undefined,
+    bankType: primary.bankType ?? secondary.bankType,
     titleBn: primary.titleBn ?? secondary.titleBn,
     grades,
     matchingPosts: dedupePosts([...primary.matchingPosts, ...secondary.matchingPosts]),
@@ -113,6 +116,9 @@ export function mergeAndDeduplicateJobs(
     const itemOrg = normalizeOrgKey(item.organization);
 
     const matchIdx = merged.findIndex((other) => {
+      if ((other.category ?? 'govt_grade_9_10') !== (item.category ?? 'govt_grade_9_10')) {
+        return false;
+      }
       if (other.id === item.id) return true;
       const otherHost =
         extractTeletalkHost(other.applyUrl) ?? extractTeletalkHost(other.circularUrl);

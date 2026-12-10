@@ -7,9 +7,10 @@ interface LogsModalProps {
 }
 
 const SOURCE_NAMES: Record<string, string> = {
-  bdgovtjob: 'BD Govt Job (WP REST API)',
+  bdgovtjob: 'BD Govt Job (Govt & Bank WP API)',
   teletalk: 'AllJobs Teletalk (Public API + PDF OCR)',
   bpsc: 'BPSC Official Portal',
+  bdjobs: 'BDjobs (Bank & MTO Search API)',
 };
 
 export function LogsModal({ meta, onClose }: LogsModalProps) {

@@ -2,12 +2,20 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   Activity,
   Briefcase,
+  Building2,
   Download,
+  Landmark,
   RefreshCw,
   Search,
   SlidersHorizontal,
 } from 'lucide-react';
-import type { Grade, PublicJobsPayload, SourceId } from '../shared/types';
+import type {
+  BankType,
+  Grade,
+  JobCategory,
+  PublicJobsPayload,
+  SourceId,
+} from '../shared/types';
 import { getDaysRemaining, getUrgency } from './utils/date';
 import { JobCard } from './components/JobCard';
 import { LogsModal } from './components/LogsModal';
@@ -36,8 +44,11 @@ export function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  const [section, setSection] = useState<JobCategory>('govt_grade_9_10');
   const [search, setSearch] = useState('');
   const [gradeFilter, setGradeFilter] = useState<'all' | Grade>('all');
+  const [mtoOnly, setMtoOnly] = useState(true);
+  const [bankTypeFilter, setBankTypeFilter] = useState<'all' | BankType>('all');
   const [sourceFilter, setSourceFilter] = useState<'all' | SourceId>('all');
   const [tab, setTab] = useState<ViewTab>('active');
   const [showLogs, setShowLogs] = useState(false);
@@ -102,13 +113,44 @@ export function App() {
 
   const jobs = payload?.jobs ?? [];
 
+  const sectionCounts = useMemo(() => {
+    let govtActive = 0;
+    let bankActive = 0;
+    let mtoActive = 0;
+    for (const job of jobs) {
+      const u = getUrgency(getDaysRemaining(job.closingDate));
+      if (u === 'expired') continue;
+      if ((job.category ?? 'govt_grade_9_10') === 'bank_mto') {
+        bankActive++;
+        if (job.isMto) mtoActive++;
+      } else {
+        govtActive++;
+      }
+    }
+    return { govtActive, bankActive, mtoActive };
+  }, [jobs]);
+
+  const sectionJobs = useMemo(
+    () =>
+      jobs.filter((job) => {
+        const cat = job.category ?? 'govt_grade_9_10';
+        if (cat !== section) return false;
+        if (section === 'bank_mto') {
+          if (mtoOnly && !job.isMto) return false;
+          if (bankTypeFilter !== 'all' && job.bankType !== bankTypeFilter) return false;
+        }
+        return true;
+      }),
+    [jobs, section, mtoOnly, bankTypeFilter]
+  );
+
   const stats = useMemo(() => {
     let active = 0;
     let urgent = 0;
     let soon = 0;
     let expired = 0;
 
-    for (const job of jobs) {
+    for (const job of sectionJobs) {
       const days = getDaysRemaining(job.closingDate);
       const u = getUrgency(days);
       if (u === 'expired') {
@@ -120,11 +162,11 @@ export function App() {
       }
     }
     return { active, urgent, soon, expired };
-  }, [jobs]);
+  }, [sectionJobs]);
 
   const filteredJobs = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return jobs.filter((job) => {
+    return sectionJobs.filter((job) => {
       const days = getDaysRemaining(job.closingDate);
       const u = getUrgency(days);
 
@@ -135,7 +177,9 @@ export function App() {
       if (tab === 'saved' && !savedIds.has(job.id)) return false;
       if (tab === 'applied' && !appliedIds.has(job.id)) return false;
 
-      if (gradeFilter !== 'all' && !job.grades.includes(gradeFilter)) return false;
+      if (section === 'govt_grade_9_10' && gradeFilter !== 'all' && !job.grades.includes(gradeFilter)) {
+        return false;
+      }
       if (sourceFilter !== 'all' && !job.sources.includes(sourceFilter)) return false;
 
       if (q) {
@@ -154,11 +198,17 @@ export function App() {
 
       return true;
     });
-  }, [jobs, tab, gradeFilter, sourceFilter, search, savedIds, appliedIds]);
+  }, [sectionJobs, tab, section, gradeFilter, sourceFilter, search, savedIds, appliedIds]);
 
   const allSourcesOk = payload
     ? Object.values(payload.meta.sourceStatus).every((s) => s.ok)
     : true;
+
+  const switchSection = (next: JobCategory) => {
+    setSection(next);
+    setSourceFilter('all');
+    setTab('active');
+  };
 
   return (
     <div className="min-h-screen bg-slate-950 pb-16">
@@ -171,10 +221,10 @@ export function App() {
             </div>
             <div>
               <h1 className="text-sm font-bold leading-tight text-white sm:text-base">
-                BD 9th &amp; 10th Grade Govt Jobs
+                BD Job Circular Tracker
               </h1>
               <p className="text-[11px] text-slate-400">
-                {payload ? `Updated ${payload.meta.lastRunBst}` : 'Daily 10:00 AM BST Tracker'}
+                {payload ? `Updated ${payload.meta.lastRunBst}` : 'Daily 10 AM BST Tracker'}
               </p>
             </div>
           </div>
@@ -199,7 +249,7 @@ export function App() {
                     ? 'border-slate-800 bg-slate-900 text-emerald-300 hover:bg-slate-800'
                     : 'border-amber-500/40 bg-amber-500/10 text-amber-300'
                 }`}
-                title="Scraper Health & WhatsApp Logs"
+                title="Scraper Health & Notification Logs"
               >
                 <Activity className="h-3.5 w-3.5" />
                 <span className="hidden sm:inline">Status</span>
@@ -214,6 +264,41 @@ export function App() {
               <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
             </button>
           </div>
+        </div>
+
+        {/* Two-Section Switcher: Govt Grade 9/10 vs Bank & MTO */}
+        <div className="mx-auto grid max-w-3xl grid-cols-2 gap-2 px-4 pb-3">
+          <button
+            type="button"
+            onClick={() => switchSection('govt_grade_9_10')}
+            className={`flex items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition sm:text-sm ${
+              section === 'govt_grade_9_10'
+                ? 'border-emerald-500/60 bg-emerald-600/20 text-emerald-200'
+                : 'border-slate-800 bg-slate-900/70 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Building2 className="h-4 w-4 shrink-0" />
+            <span className="truncate">Govt (9th &amp; 10th)</span>
+            <span className="rounded-full bg-slate-950/70 px-1.5 py-0.5 text-[11px]">
+              {sectionCounts.govtActive}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => switchSection('bank_mto')}
+            className={`flex items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-semibold transition sm:text-sm ${
+              section === 'bank_mto'
+                ? 'border-amber-500/60 bg-amber-500/20 text-amber-200'
+                : 'border-slate-800 bg-slate-900/70 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Landmark className="h-4 w-4 shrink-0" />
+            <span className="truncate">Bank &amp; MTO</span>
+            <span className="rounded-full bg-slate-950/70 px-1.5 py-0.5 text-[11px]">
+              {mtoOnly ? sectionCounts.mtoActive : sectionCounts.bankActive}
+            </span>
+          </button>
         </div>
       </header>
 
@@ -281,29 +366,81 @@ export function App() {
               type="search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search organization, post name, qualification (EN / বাংলা)..."
+              placeholder={
+                section === 'bank_mto'
+                  ? 'Search bank name, MTO, PO, qualification...'
+                  : 'Search organization, post name, qualification (EN / বাংলা)...'
+              }
               className="w-full rounded-xl border border-slate-800 bg-slate-900/90 py-2.5 pl-10 pr-4 text-sm text-white placeholder:text-slate-500 focus:border-emerald-500/60 focus:outline-none"
             />
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            {/* Grade filter */}
-            <div className="inline-flex rounded-xl border border-slate-800 bg-slate-900 p-0.5 text-xs">
-              {(['all', 9, 10] as const).map((g) => (
-                <button
-                  key={String(g)}
-                  type="button"
-                  onClick={() => setGradeFilter(g)}
-                  className={`rounded-lg px-2.5 py-1 font-medium transition ${
-                    gradeFilter === g
-                      ? 'bg-emerald-600 text-white'
-                      : 'text-slate-400 hover:text-slate-200'
-                  }`}
+            {section === 'govt_grade_9_10' ? (
+              <div className="inline-flex rounded-xl border border-slate-800 bg-slate-900 p-0.5 text-xs">
+                {(['all', 9, 10] as const).map((g) => (
+                  <button
+                    key={String(g)}
+                    type="button"
+                    onClick={() => setGradeFilter(g)}
+                    className={`rounded-lg px-2.5 py-1 font-medium transition ${
+                      gradeFilter === g
+                        ? 'bg-emerald-600 text-white'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    {g === 'all' ? 'All Grades' : `${g}th Grade`}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <>
+                <div className="inline-flex rounded-xl border border-slate-800 bg-slate-900 p-0.5 text-xs">
+                  <button
+                    type="button"
+                    onClick={() => setMtoOnly(true)}
+                    className={`rounded-lg px-2.5 py-1 font-semibold transition ${
+                      mtoOnly
+                        ? 'bg-amber-600 text-white'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    MTO / PO ({sectionCounts.mtoActive})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setMtoOnly(false)}
+                    className={`rounded-lg px-2.5 py-1 font-medium transition ${
+                      !mtoOnly
+                        ? 'bg-emerald-600 text-white'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    All Bank Jobs ({sectionCounts.bankActive})
+                  </button>
+                </div>
+
+                <select
+                  value={bankTypeFilter}
+                  onChange={(e) => setBankTypeFilter(e.target.value as 'all' | BankType)}
+                  className="rounded-xl border border-slate-800 bg-slate-900 px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none"
+                  aria-label="Filter by bank type"
                 >
-                  {g === 'all' ? 'All Grades' : `${g}th Grade`}
-                </button>
-              ))}
-            </div>
+                  <option value="all" className="bg-slate-900">
+                    All Bank Types
+                  </option>
+                  <option value="govt_bank" className="bg-slate-900">
+                    Govt Banks
+                  </option>
+                  <option value="private_bank" className="bg-slate-900">
+                    Private Banks
+                  </option>
+                  <option value="nbfi" className="bg-slate-900">
+                    NBFI / Finance
+                  </option>
+                </select>
+              </>
+            )}
 
             {/* Secondary view chips */}
             <div className="inline-flex items-center gap-1 text-xs">
@@ -346,12 +483,20 @@ export function App() {
                 <option value="bdgovtjob" className="bg-slate-900">
                   BD Govt Job
                 </option>
-                <option value="teletalk" className="bg-slate-900">
-                  AllJobs Teletalk
-                </option>
-                <option value="bpsc" className="bg-slate-900">
-                  BPSC
-                </option>
+                {section === 'govt_grade_9_10' ? (
+                  <>
+                    <option value="teletalk" className="bg-slate-900">
+                      AllJobs Teletalk
+                    </option>
+                    <option value="bpsc" className="bg-slate-900">
+                      BPSC
+                    </option>
+                  </>
+                ) : (
+                  <option value="bdjobs" className="bg-slate-900">
+                    BDjobs
+                  </option>
+                )}
               </select>
             </div>
           </div>
@@ -361,7 +506,7 @@ export function App() {
         <section className="mt-4 space-y-3">
           {loading && !payload ? (
             <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-8 text-center text-sm text-slate-400">
-              Loading latest 9th &amp; 10th grade circulars…
+              Loading latest circulars…
             </div>
           ) : error ? (
             <div className="rounded-2xl border border-rose-500/40 bg-rose-950/20 p-6 text-center text-sm text-rose-200">
@@ -370,7 +515,9 @@ export function App() {
             </div>
           ) : filteredJobs.length === 0 ? (
             <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-8 text-center text-sm text-slate-400">
-              No circulars match your current filter.
+              {section === 'bank_mto' && mtoOnly
+                ? 'No active MTO / PO bank circulars match your filter right now — tap "All Bank Jobs" above to see other active bank openings.'
+                : 'No circulars match your current filter.'}
             </div>
           ) : (
             filteredJobs.map((job) => (

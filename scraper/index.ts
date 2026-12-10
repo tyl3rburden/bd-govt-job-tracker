@@ -13,9 +13,10 @@ import type {
 } from '../shared/types.js';
 import { daysUntilDate, formatDhakaDateTime } from './lib/bengali.js';
 import { mergeAndDeduplicateJobs } from './lib/dedupe.js';
-import { scrapeBdGovtJob } from './sources/bdgovtjob.js';
+import { scrapeBdGovtBankJobs, scrapeBdGovtJob } from './sources/bdgovtjob.js';
 import { scrapeTeletalk } from './sources/teletalk.js';
 import { scrapeBpsc } from './sources/bpsc.js';
+import { scrapeBdJobsBank } from './sources/bdjobs-bank.js';
 import {
   getExistingRenderedPages,
   pruneUnusedCircularImages,
@@ -24,6 +25,7 @@ import {
 import { evaluateNotifications, markNotificationSent } from './notify/rules.js';
 import {
   deliverWhatsAppMessage,
+  formatBankBootstrapSummaryMessage,
   formatBootstrapSummaryMessage,
   formatJobAlertMessage,
   type NotificationEnv,
@@ -61,8 +63,8 @@ function sortJobsForDisplay(jobs: JobCircular[], now: Date): JobCircular[] {
     const aExpired = da < 0;
     const bExpired = db < 0;
     if (aExpired !== bExpired) return aExpired ? 1 : -1;
-    if (!aExpired) return da - db; // Upcoming: soonest closing first
-    return db - da; // Expired: most recently closed first
+    if (!aExpired) return da - db;
+    return db - da;
   });
 }
 
@@ -72,12 +74,13 @@ async function main(): Promise<void> {
   const nowIso = now.toISOString();
 
   console.log(
-    `[BD Govt Job Tracker] Starting scrape at ${formatDhakaDateTime(now)}${dryRun ? ' (DRY RUN)' : ''}`
+    `[BD Govt & Bank MTO Tracker] Starting scrape at ${formatDhakaDateTime(now)}${dryRun ? ' (DRY RUN)' : ''}`
   );
 
   const existingJobs = await readJsonFile<JobCircular[]>(JOBS_PATH, []);
   const state = await readJsonFile<PersistedState>(STATE_PATH, {
     bootstrapComplete: false,
+    bankBootstrapComplete: false,
     jobs: {},
     recentLogs: [],
   });
@@ -87,18 +90,26 @@ async function main(): Promise<void> {
     bdgovtjob: { ok: false, fetched: 0, matched: 0 },
     teletalk: { ok: false, fetched: 0, matched: 0 },
     bpsc: { ok: false, fetched: 0, matched: 0 },
+    bdjobs: { ok: false, fetched: 0, matched: 0 },
   };
 
   const incoming: JobCircular[] = [];
 
-  // 1. Scrape bdgovtjob.net first so Teletalk can cross-match rich post-wise qualifications & salary
+  // 1. Scrape bdgovtjob.net (both 9th/10th Govt & Bank categories)
   let bdJobs: JobCircular[] = [];
   try {
-    const res = await scrapeBdGovtJob(now);
-    bdJobs = res.jobs;
-    incoming.push(...bdJobs);
-    sourceStatus.bdgovtjob = { ok: true, fetched: res.fetched, matched: bdJobs.length };
-    console.log(`  ✓ bdgovtjob.net: fetched ${res.fetched} posts -> matched ${bdJobs.length} 9th/10th grade circulars`);
+    const govtRes = await scrapeBdGovtJob(now);
+    const bankRes = await scrapeBdGovtBankJobs(now);
+    bdJobs = govtRes.jobs;
+    incoming.push(...govtRes.jobs, ...bankRes.jobs);
+    sourceStatus.bdgovtjob = {
+      ok: true,
+      fetched: govtRes.fetched + bankRes.fetched,
+      matched: govtRes.jobs.length + bankRes.jobs.length,
+    };
+    console.log(
+      `  ✓ bdgovtjob.net: ${govtRes.jobs.length} 9th/10th govt + ${bankRes.jobs.length} bank circulars`
+    );
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     sourceStatus.bdgovtjob.error = msg;
@@ -110,7 +121,9 @@ async function main(): Promise<void> {
     const res = await scrapeTeletalk(bdJobs, ocrCache, now);
     incoming.push(...res.jobs);
     sourceStatus.teletalk = { ok: true, fetched: res.fetched, matched: res.jobs.length };
-    console.log(`  ✓ alljobs.teletalk.com.bd: fetched ${res.fetched} listings -> matched ${res.jobs.length} 9th/10th grade circulars`);
+    console.log(
+      `  ✓ alljobs.teletalk.com.bd: fetched ${res.fetched} listings -> matched ${res.jobs.length} 9th/10th grade circulars`
+    );
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     sourceStatus.teletalk.error = msg;
@@ -122,16 +135,33 @@ async function main(): Promise<void> {
     const res = await scrapeBpsc(now);
     incoming.push(...res.jobs);
     sourceStatus.bpsc = { ok: true, fetched: res.fetched, matched: res.jobs.length };
-    console.log(`  ✓ bpsc.gov.bd: scanned ${res.fetched} rows -> matched ${res.jobs.length} 9th/10th grade circulars`);
+    console.log(
+      `  ✓ bpsc.gov.bd: scanned ${res.fetched} rows -> matched ${res.jobs.length} 9th/10th grade circulars`
+    );
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     sourceStatus.bpsc.error = msg;
     console.error(`  ✗ bpsc.gov.bd failed: ${msg}`);
   }
 
+  // 4. Scrape api.bdjobs.com for Bank & MTO positions
+  try {
+    const res = await scrapeBdJobsBank(now);
+    incoming.push(...res.jobs);
+    sourceStatus.bdjobs = { ok: true, fetched: res.fetched, matched: res.jobs.length };
+    const mtoCount = res.jobs.filter((j) => j.isMto).length;
+    console.log(
+      `  ✓ bdjobs.com: scanned ${res.fetched} listings -> matched ${res.jobs.length} bank jobs (${mtoCount} MTO/PO)`
+    );
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err);
+    sourceStatus.bdjobs.error = msg;
+    console.error(`  ✗ bdjobs.com failed: ${msg}`);
+  }
+
   const mergedJobs = sortJobsForDisplay(mergeAndDeduplicateJobs(incoming, existingJobs), now);
 
-  // Render preview images for PDF-only circulars (e.g. Teletalk/BPSC) when pdftoppm is available
+  // Render preview images for PDF-only circulars when pdftoppm is available
   for (const job of mergedJobs) {
     if (job.pdfUrl && (!job.circularImages || job.circularImages.length === 0)) {
       const rendered = await renderPdfPagesToJpeg(
@@ -159,11 +189,14 @@ async function main(): Promise<void> {
     return d === null || d >= 0;
   });
 
+  const activeGovt = activeJobs.filter((j) => (j.category ?? 'govt_grade_9_10') === 'govt_grade_9_10');
+  const activeBank = activeJobs.filter((j) => j.category === 'bank_mto');
+  const activeMto = activeBank.filter((j) => j.isMto);
+
   console.log(
-    `[Summary] Total stored: ${mergedJobs.length} | Active 9th/10th grade circulars: ${activeJobs.length}`
+    `[Summary] Total stored: ${mergedJobs.length} | Active Govt 9/10: ${activeGovt.length} | Active Bank: ${activeBank.length} (${activeMto.length} MTO/PO)`
   );
 
-  // Evaluate notification rules
   const env: NotificationEnv = {
     whatsappPhone: process.env.WHATSAPP_PHONE,
     callmebotApiKey: process.env.WHATSAPP_APIKEY,
@@ -185,25 +218,13 @@ async function main(): Promise<void> {
       env.dashboardUrl
     );
     if (dryRun) {
-      console.log('\n================ DRY-RUN WHATSAPP PREVIEW (BOOTSTRAP SUMMARY) ================');
+      console.log('\n================ DRY-RUN PREVIEW (BOOTSTRAP) ================');
       console.log(summaryMsg);
-      console.log('==============================================================================');
-      // Also print full detailed previews for the top 2 active circulars so user sees exact per-circular alert format
-      for (const sampleJob of evalResult.bootstrapJobs.slice(0, 2)) {
-        const d = sampleJob.closingDate ? daysUntilDate(sampleJob.closingDate, now) : null;
-        const sampleType = d !== null && d <= 2 ? 'remind_2d' : d !== null && d <= 7 ? 'remind_7d' : 'new';
-        const detailed = formatJobAlertMessage(
-          { type: sampleType, job: sampleJob, daysRemaining: d },
-          env.dashboardUrl
-        );
-        console.log(`\n================ DRY-RUN WHATSAPP PREVIEW (${sampleType.toUpperCase()}) ================`);
-        console.log(detailed);
-        console.log('===========================================================================');
-      }
+      console.log('=============================================================');
     } else if (evalResult.bootstrapJobs.length > 0) {
       const res = await deliverWhatsAppMessage(
         summaryMsg,
-        'BD Govt Job Tracker Activated',
+        'BD Govt & Bank Job Tracker Activated',
         env,
         env.dashboardUrl
       );
@@ -220,20 +241,74 @@ async function main(): Promise<void> {
       if (res.ok) {
         notificationsSent++;
         state.bootstrapComplete = true;
+        state.bankBootstrapComplete = true;
         for (const job of evalResult.bootstrapJobs) {
           markNotificationSent(state, job, 'bootstrap', nowIso);
         }
-      } else {
-        console.warn(`  ⚠ Bootstrap notification not sent: ${res.error}`);
       }
     }
   } else {
+    // One-time bootstrap for newly added Bank & MTO section
+    if (evalResult.isBankBootstrap) {
+      const bankSummary = formatBankBootstrapSummaryMessage(
+        evalResult.bankBootstrapJobs,
+        now,
+        env.dashboardUrl
+      );
+      if (dryRun) {
+        console.log('\n================ DRY-RUN PREVIEW (BANK MTO BOOTSTRAP) ================');
+        console.log(bankSummary);
+        console.log('======================================================================');
+        const firstMto = evalResult.bankBootstrapJobs.find((j) => j.isMto) ?? evalResult.bankBootstrapJobs[0];
+        if (firstMto) {
+          console.log('\n================ DRY-RUN PREVIEW (SAMPLE BANK MTO ALERT) ================');
+          console.log(
+            formatJobAlertMessage(
+              {
+                type: 'new',
+                job: firstMto,
+                daysRemaining: firstMto.closingDate ? daysUntilDate(firstMto.closingDate, now) : null,
+              },
+              env.dashboardUrl
+            )
+          );
+          console.log('=========================================================================');
+        }
+      } else {
+        const res = await deliverWhatsAppMessage(
+          bankSummary,
+          'Bank & MTO Jobs Section Added',
+          env,
+          env.dashboardUrl
+        );
+        newLogs.push({
+          timestamp: nowIso,
+          type: 'bootstrap',
+          jobId: 'bank-bootstrap',
+          title: `Bank & MTO section added (${evalResult.bankBootstrapJobs.length} circulars)`,
+          closingDate: null,
+          provider: res.provider,
+          status: res.ok ? 'sent' : 'failed',
+          error: res.error,
+        });
+        if (res.ok) {
+          notificationsSent++;
+          state.bankBootstrapComplete = true;
+          for (const job of evalResult.bankBootstrapJobs) {
+            markNotificationSent(state, job, 'bootstrap', nowIso);
+          }
+        }
+      }
+    } else if (!state.bankBootstrapComplete) {
+      state.bankBootstrapComplete = true;
+    }
+
     for (const alert of evalResult.alerts) {
       const msg = formatJobAlertMessage(alert, env.dashboardUrl);
       if (dryRun) {
-        console.log(`\n================ DRY-RUN WHATSAPP PREVIEW (${alert.type.toUpperCase()}) ================`);
+        console.log(`\n================ DRY-RUN PREVIEW (${alert.type.toUpperCase()}) ================`);
         console.log(msg);
-        console.log('===========================================================================');
+        console.log('==================================================================');
       }
       const res = await deliverWhatsAppMessage(
         msg,

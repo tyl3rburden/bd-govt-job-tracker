@@ -37,6 +37,13 @@ const SOURCE_LABELS: Record<string, string> = {
   bdgovtjob: 'BD Govt Job',
   teletalk: 'AllJobs Teletalk',
   bpsc: 'BPSC',
+  bdjobs: 'BDjobs',
+};
+
+const BANK_TYPE_LABELS: Record<string, string> = {
+  govt_bank: 'Govt Bank',
+  private_bank: 'Private Bank',
+  nbfi: 'NBFI / Finance',
 };
 
 export function JobCard({
@@ -94,6 +101,16 @@ export function JobCard({
       {/* Top badges row */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
+          {job.category === 'bank_mto' && job.isMto && (
+            <span className="rounded-full bg-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-300 ring-1 ring-amber-500/40">
+              MTO / PO
+            </span>
+          )}
+          {job.category === 'bank_mto' && job.bankType && (
+            <span className="rounded-full bg-sky-500/15 px-2.5 py-0.5 text-xs font-semibold text-sky-300 ring-1 ring-sky-500/35">
+              {BANK_TYPE_LABELS[job.bankType] ?? 'Bank'}
+            </span>
+          )}
           {job.grades.map((g) => (
             <span
               key={g}
@@ -169,7 +186,9 @@ export function JobCard({
           </span>
         </div>
         <div>
-          <span className="block text-[11px] text-slate-400">9th/10th Posts</span>
+          <span className="block text-[11px] text-slate-400">
+            {job.category === 'bank_mto' ? 'Posts' : '9th/10th Posts'}
+          </span>
           <span className="font-semibold text-slate-100">
             {job.matchingPosts.length} post{job.matchingPosts.length === 1 ? '' : 's'}
             {job.totalVacancies ? ` (${job.totalVacancies})` : ''}
@@ -233,8 +252,9 @@ export function JobCard({
             className="flex w-full items-center justify-between text-left text-xs font-semibold text-emerald-400 hover:text-emerald-300"
           >
             <span>
-              {expanded ? 'Hide' : 'View'} 9th/10th Grade Posts, Salary &amp; Qualifications (
-              {job.matchingPosts.length})
+              {expanded ? 'Hide' : 'View'}{' '}
+              {job.category === 'bank_mto' ? 'Bank Posts' : '9th/10th Grade Posts'}, Salary &amp;
+              Qualifications ({job.matchingPosts.length})
             </span>
             {expanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
           </button>
@@ -251,15 +271,22 @@ export function JobCard({
                       {idx + 1}. {post.title}
                     </span>
                     <div className="flex items-center gap-1.5">
-                      <span
-                        className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${
-                          post.grade === 9
-                            ? 'bg-emerald-500/20 text-emerald-300'
-                            : 'bg-indigo-500/20 text-indigo-300'
-                        }`}
-                      >
-                        Grade {post.grade}
-                      </span>
+                      {post.isMto && (
+                        <span className="rounded bg-amber-500/20 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">
+                          MTO / PO
+                        </span>
+                      )}
+                      {post.grade && (
+                        <span
+                          className={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${
+                            post.grade === 9
+                              ? 'bg-emerald-500/20 text-emerald-300'
+                              : 'bg-indigo-500/20 text-indigo-300'
+                          }`}
+                        >
+                          Grade {post.grade}
+                        </span>
+                      )}
                       {post.vacancies && (
                         <span className="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-300">
                           Vacancies: {post.vacancies}

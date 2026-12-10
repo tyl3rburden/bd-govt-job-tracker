@@ -1,9 +1,12 @@
 export type Grade = 9 | 10;
-export type SourceId = 'bdgovtjob' | 'teletalk' | 'bpsc';
+export type JobCategory = 'govt_grade_9_10' | 'bank_mto';
+export type BankType = 'govt_bank' | 'private_bank' | 'nbfi';
+export type SourceId = 'bdgovtjob' | 'teletalk' | 'bpsc' | 'bdjobs';
 
 export interface GradePost {
   title: string;
-  grade: Grade;
+  grade?: Grade;
+  isMto?: boolean;
   vacancies?: string;
   salaryScale?: string;
   qualification?: string;
@@ -25,6 +28,9 @@ export interface AdditionalJobInfo {
 
 export interface JobCircular {
   id: string;
+  category?: JobCategory;
+  isMto?: boolean;
+  bankType?: BankType;
   title: string;
   titleBn?: string;
   organization: string;
@@ -65,6 +71,7 @@ export interface NotificationLogEntry {
 
 export interface PersistedState {
   bootstrapComplete: boolean;
+  bankBootstrapComplete?: boolean;
   jobs: Record<string, NotificationRecord>;
   recentLogs: NotificationLogEntry[];
 }

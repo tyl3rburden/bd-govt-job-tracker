@@ -1,6 +1,7 @@
 import * as cheerio from 'cheerio';
 import type {
   AdditionalJobInfo,
+  BankType,
   Grade,
   GradePost,
   JobCircular,
@@ -18,7 +19,7 @@ import {
   extractSalaryScale,
 } from '../lib/grade-matcher.js';
 
-interface WpPost {
+export interface WpPost {
   id: number;
   date: string;
   link: string;
@@ -27,16 +28,45 @@ interface WpPost {
   content: { rendered: string };
 }
 
-// Categories: 5=govt-jobs, 195=teletalk, 358=defence, 220=university, 7=bank-jobs
+// Govt circular categories: 5=govt-jobs, 195=teletalk, 358=defence, 220=university, 7=bank-jobs
 // Excluded: 6=private, 322=ngo, 323=group-of-company, 321=pharma, 193=results, 369=admit, 363=exam-date, 365=viva, 366=written, 194=notice
-const API_URL =
+const GOVT_API_URL =
   'https://bdgovtjob.net/wp-json/wp/v2/posts?per_page=30&categories=5,195,358,220,7&categories_exclude=6,322,323,321,193,369,363,365,366,194';
+
+const BANK_API_URL =
+  'https://bdgovtjob.net/wp-json/wp/v2/posts?per_page=30&categories=7&categories_exclude=193,369,363,365,366,194';
 
 const FETCH_HEADERS = {
   'User-Agent':
     'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
   Accept: 'application/json',
 };
+
+const MTO_PATTERN =
+  /(?:\bmto\b|management\s*trainee|probationary\s*officer|trainee\s*(?:assistant\s*)?officer|\btao\b|\bm\.?t\.?o\b|ম্যানেজমেন্ট\s*ট্রেইনি|প্রবেশনারি\s*অফিসার|ট্রেইনি\s*(?:অ্যাসিস্ট্যান্ট\s*|সহকারী\s*)?অফিসার)/iu;
+
+export function isMtoTitleOrText(text: string): boolean {
+  return MTO_PATTERN.test(text);
+}
+
+export function classifyBankType(text: string): BankType {
+  const lower = text.toLowerCase();
+  if (
+    /bangladesh bank|sonali bank|rupali bank|agrani bank|janata bank|krishi bank|probashi kallyan|basic bank|karma sangsthan|ansar vdp|বাংলাদেশ ব্যাংক|সোনালী ব্যাংক|রূপালী ব্যাংক|অগ্রণী ব্যাংক|জনতা ব্যাংক|কৃষি ব্যাংক|সরকারি ব্যাংক|রাষ্ট্রায়ত্ত/iu.test(
+      lower
+    )
+  ) {
+    return 'govt_bank';
+  }
+  if (
+    /finance|leasing|investment|idlc|ipdc|lankabangla|bajaj|nagad|bkash|ফাইন্যান্স|ইনভেস্টমেন্ট/iu.test(
+      lower
+    )
+  ) {
+    return 'nbfi';
+  }
+  return 'private_bank';
+}
 
 function isPrivateBank(text: string): boolean {
   const lower = text.toLowerCase();
@@ -62,6 +92,18 @@ function isPrivateBank(text: string): boolean {
     'ncc bank',
     'standard chartered',
     'hsbc',
+    'midland bank',
+    'modhumoti bank',
+    'ific bank',
+    'shimanto bank',
+    'sbac bank',
+    'community bank',
+    'mercantile bank',
+    'one bank',
+    'national bank',
+    'premier bank',
+    'shahjalal islami',
+    'state bank of india',
   ];
   return privateIndicators.some((k) => lower.includes(k));
 }
@@ -74,11 +116,15 @@ function pickBestApplyUrl($: cheerio.CheerioAPI): string | undefined {
   $('a[href]').each((_, el) => {
     const href = ($(el).attr('href') ?? '').trim();
     if (!/^https?:\/\//i.test(href)) return;
-    if (href.includes('bdgovtjob.net') || href.includes('facebook.com') || href.includes('youtube.com')) {
+    if (
+      href.includes('bdgovtjob.net') ||
+      href.includes('facebook.com') ||
+      href.includes('youtube.com')
+    ) {
       return;
     }
     if (
-      /teletalk\.com\.bd|erecruitment\.bb\.org\.bd|police\.gov\.bd|job\.|career\.|apply\.|recruitment\./i.test(
+      /teletalk\.com\.bd|erecruitment\.bb\.org\.bd|police\.gov\.bd|bdjobs\.com|job\.|career|apply|recruitment/i.test(
         href
       )
     ) {
@@ -112,7 +158,10 @@ function extractSummaryTable($: cheerio.CheerioAPI): Record<string, string> {
   return map;
 }
 
-function extractDetailsPosts($: cheerio.CheerioAPI): GradePost[] {
+function extractDetailsPosts(
+  $: cheerio.CheerioAPI,
+  filterGrade9And10: boolean
+): GradePost[] {
   const posts: GradePost[] = [];
 
   $('details.jc-details-item').each((_, el) => {
@@ -149,10 +198,26 @@ function extractDetailsPosts($: cheerio.CheerioAPI): GradePost[] {
 
     const combinedText = `${rawTitle} ${salaryScale ?? ''}`;
     const detected = detectGradesInText(combinedText);
-    for (const grade of detected) {
+    const isMto = isMtoTitleOrText(`${rawTitle} ${qualification ?? ''}`);
+
+    if (filterGrade9And10) {
+      for (const grade of detected) {
+        posts.push({
+          title,
+          grade,
+          isMto: isMto || undefined,
+          vacancies,
+          salaryScale,
+          qualification,
+          ageLimit,
+          experience,
+        });
+      }
+    } else {
       posts.push({
         title,
-        grade,
+        grade: detected[0],
+        isMto: isMto || undefined,
         vacancies,
         salaryScale,
         qualification,
@@ -162,7 +227,6 @@ function extractDetailsPosts($: cheerio.CheerioAPI): GradePost[] {
     }
   });
 
-  // Fallback: parse standard post-wise HTML tables if no <details.jc-details-item> were found
   if (posts.length === 0) {
     $('table tr').each((_, tr) => {
       const cells = $(tr)
@@ -172,26 +236,38 @@ function extractDetailsPosts($: cheerio.CheerioAPI): GradePost[] {
       if (cells.length < 2) return;
       const rowText = cells.join(' ');
       const detected = detectGradesInText(rowText);
-      if (detected.length === 0) return;
+      if (filterGrade9And10 && detected.length === 0) return;
 
-      // Skip summary table rows (where first cell is a key label)
       const first = cells[0];
-      if (/^(বেতন|শিক্ষাগত|আবেদনের|প্রতিষ্ঠান|চাকরির)/.test(first)) return;
+      if (/^(বেতন|শিক্ষাগত|আবেদনের|প্রতিষ্ঠান|চাকরির|কার্যক্রম|মোট শূন্যপদ|জব লোকেশন|পদের ক্যাটাগরি)/.test(first)) {
+        return;
+      }
 
-      // Typically: [Sl, Post Name, Vacancy, Grade/Salary, ...] or [Post Name, Vacancy, Grade/Salary]
       const isSerial = /^[০-৯0-9]{1,3}[.)]?$/u.test(first);
       const title = cleanPostTitle(isSerial ? cells[1] ?? '' : first);
       if (!title || title.length < 2) return;
 
       const vacancies = isSerial ? cells[2] : cells[1];
       const salaryCell = cells.find((c) => detectGradesInText(c).length > 0) ?? rowText;
+      const isMto = isMtoTitleOrText(rowText);
 
-      for (const grade of detected) {
+      if (filterGrade9And10) {
+        for (const grade of detected) {
+          posts.push({
+            title,
+            grade,
+            isMto: isMto || undefined,
+            vacancies: vacancies && vacancies.length <= 35 ? vacancies : undefined,
+            salaryScale: extractSalaryScale(salaryCell) ?? salaryCell.slice(0, 80),
+          });
+        }
+      } else if (cells.length >= 2 && /পদ|অফিসার|ট্রেইনি|officer|trainee|mto|manager|executive/i.test(rowText)) {
         posts.push({
           title,
-          grade,
+          grade: detected[0],
+          isMto: isMto || undefined,
           vacancies: vacancies && vacancies.length <= 35 ? vacancies : undefined,
-          salaryScale: extractSalaryScale(salaryCell) ?? salaryCell.slice(0, 80),
+          salaryScale: extractSalaryScale(salaryCell),
         });
       }
     });
@@ -200,37 +276,15 @@ function extractDetailsPosts($: cheerio.CheerioAPI): GradePost[] {
   return posts;
 }
 
-export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCircular | null {
+function parseSharedPostFields(
+  post: WpPost,
+  $: cheerio.CheerioAPI,
+  now: Date
+) {
   const title = normalizeWhitespace(decodeHtmlEntities(post.title.rendered));
-  const $ = cheerio.load(post.content.rendered);
   const fullText = normalizeWhitespace($.text());
-
-  // Filter out private-sector jobs that may have slipped into bank/teletalk tags
   const summary = extractSummaryTable($);
-  const sectorText = `${summary['চাকরির ধরন'] ?? ''} ${summary['কার্যক্রম / খাত'] ?? ''} ${title}`;
-  if (isPrivateBank(sectorText)) {
-    return null;
-  }
 
-  // Extract structured 9th/10th grade posts first
-  const matchingPosts = extractDetailsPosts($);
-
-  // Determine grades: prefer post-level matches; fallback to summary/body if post cards missing
-  let grades: Grade[] = [...new Set(matchingPosts.map((p) => p.grade))].sort(
-    (a, b) => a - b
-  ) as Grade[];
-
-  if (grades.length === 0) {
-    // Only fall back to summary table salary row or title (avoiding false positives from sidebar/FAQ)
-    const targetText = `${title} ${summary['বেতন ও সুযোগ-সুবিধা'] ?? ''} ${summary['বেতন স্কেল'] ?? ''}`;
-    grades = detectGradesInText(targetText);
-  }
-
-  if (grades.length === 0) {
-    return null;
-  }
-
-  // Extract closing date(s) — prefer authoritative summary table row first
   const rawClosingCandidates: string[] = [];
   for (const [k, v] of Object.entries(summary)) {
     if (/শেষ\s*(তারিখ|সময়|সময়)|deadline|closing/i.test(k)) {
@@ -253,7 +307,6 @@ export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCir
   const uniqueDates = [...new Set(parsedDates)].sort();
   const closingDate = selectPrimaryClosingDate(uniqueDates, now);
 
-  // Extract additional info
   const organization =
     summary['প্রতিষ্ঠানের নাম'] ||
     title
@@ -275,7 +328,6 @@ export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCir
     qualificationSummary: summary['শিক্ষাগত যোগ্যতা'],
   };
 
-  // Strip undefined fields
   for (const key of Object.keys(additionalInfo) as (keyof AdditionalJobInfo)[]) {
     if (!additionalInfo[key]) delete additionalInfo[key];
   }
@@ -291,7 +343,6 @@ export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCir
       circularImages.push(src);
     }
   };
-
   $('#official-circular img').each((_, img) => addImg($(img).attr('src')));
   if (circularImages.length === 0) {
     $('.jc-media-figure-styled img, figure img').each((_, img) =>
@@ -299,52 +350,164 @@ export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCir
     );
   }
 
+  return {
+    title,
+    fullText,
+    summary,
+    closingDate,
+    uniqueDates,
+    closingDateRaw,
+    organization,
+    additionalInfo,
+    circularImages,
+  };
+}
+
+export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCircular | null {
+  const $ = cheerio.load(post.content.rendered);
+  const base = parseSharedPostFields(post, $, now);
+
+  const sectorText = `${base.summary['চাকরির ধরন'] ?? ''} ${base.summary['কার্যক্রম / খাত'] ?? ''} ${base.title}`;
+  if (isPrivateBank(sectorText)) {
+    return null;
+  }
+
+  const matchingPosts = extractDetailsPosts($, true);
+  let grades: Grade[] = [...new Set(matchingPosts.map((p) => p.grade))].filter(
+    (g): g is Grade => g === 9 || g === 10
+  );
+  grades.sort((a, b) => a - b);
+
+  if (grades.length === 0) {
+    const targetText = `${base.title} ${base.summary['বেতন ও সুযোগ-সুবিধা'] ?? ''} ${base.summary['বেতন স্কেল'] ?? ''}`;
+    grades = detectGradesInText(targetText);
+  }
+
+  if (grades.length === 0) {
+    return null;
+  }
+
   const nowIso = now.toISOString();
   return {
     id: `bdgovtjob-${post.id}`,
-    title,
-    titleBn: title,
-    organization,
+    category: 'govt_grade_9_10',
+    title: base.title,
+    titleBn: base.title,
+    organization: base.organization,
     grades,
     matchingPosts,
-    totalVacancies: summary['মোট শূন্যপদ'] ?? summary['শূন্যপদ'],
+    totalVacancies: base.summary['মোট শূন্যপদ'] ?? base.summary['শূন্যপদ'],
     publishedDate: isoToDhakaYmd(post.date) ?? undefined,
-    closingDate,
-    allClosingDates: uniqueDates.length > 1 ? uniqueDates : undefined,
-    closingDateRaw,
+    closingDate: base.closingDate,
+    allClosingDates: base.uniqueDates.length > 1 ? base.uniqueDates : undefined,
+    closingDateRaw: base.closingDateRaw,
     applyUrl: pickBestApplyUrl($),
     circularUrl: post.link,
     pdfUrl: pickPdfUrl($),
-    circularImages: circularImages.length > 0 ? circularImages : undefined,
-    additionalInfo: Object.keys(additionalInfo).length > 0 ? additionalInfo : undefined,
+    circularImages: base.circularImages.length > 0 ? base.circularImages : undefined,
+    additionalInfo:
+      Object.keys(base.additionalInfo).length > 0 ? base.additionalInfo : undefined,
     sources: ['bdgovtjob'],
     firstSeenAt: nowIso,
     lastSeenAt: nowIso,
   };
 }
 
-export async function scrapeBdGovtJob(now: Date = new Date()): Promise<{
-  jobs: JobCircular[];
-  fetched: number;
-}> {
+export function parseBdGovtBankPost(post: WpPost, now: Date = new Date()): JobCircular | null {
+  const $ = cheerio.load(post.content.rendered);
+  const base = parseSharedPostFields(post, $, now);
+
+  // Skip non-bank non-financial posts unless clearly bank/NBFI
+  const bankType = classifyBankType(`${base.title} ${base.organization}`);
+  const matchingPosts = extractDetailsPosts($, false);
+
+  // Build fallback single post from summary if no structured <details> blocks exist
+  if (matchingPosts.length === 0) {
+    const postTitle =
+      base.summary['পদের নাম'] ??
+      base.summary['পদের ক্যাটাগরি'] ??
+      base.title;
+    matchingPosts.push({
+      title: postTitle,
+      isMto: isMtoTitleOrText(`${base.title} ${base.fullText}`) || undefined,
+      vacancies: base.summary['মোট শূন্যপদ'] ?? base.summary['শূন্যপদ'],
+      salaryScale: base.additionalInfo.salarySummary,
+      qualification: base.additionalInfo.qualificationSummary,
+      ageLimit: base.additionalInfo.ageLimit,
+    });
+  }
+
+  const isMto =
+    matchingPosts.some((p) => p.isMto) ||
+    isMtoTitleOrText(`${base.title} ${base.fullText}`);
+
+  const grades = [...new Set(matchingPosts.map((p) => p.grade))].filter(
+    (g): g is Grade => g === 9 || g === 10
+  );
+  grades.sort((a, b) => a - b);
+
+  const nowIso = now.toISOString();
+  return {
+    id: `bank-bdgovtjob-${post.id}`,
+    category: 'bank_mto',
+    isMto,
+    bankType,
+    title: base.title,
+    titleBn: base.title,
+    organization: base.organization,
+    grades,
+    matchingPosts,
+    totalVacancies: base.summary['মোট শূন্যপদ'] ?? base.summary['শূন্যপদ'],
+    publishedDate: isoToDhakaYmd(post.date) ?? undefined,
+    closingDate: base.closingDate,
+    allClosingDates: base.uniqueDates.length > 1 ? base.uniqueDates : undefined,
+    closingDateRaw: base.closingDateRaw,
+    applyUrl: pickBestApplyUrl($),
+    circularUrl: post.link,
+    pdfUrl: pickPdfUrl($),
+    circularImages: base.circularImages.length > 0 ? base.circularImages : undefined,
+    additionalInfo:
+      Object.keys(base.additionalInfo).length > 0 ? base.additionalInfo : undefined,
+    sources: ['bdgovtjob'],
+    firstSeenAt: nowIso,
+    lastSeenAt: nowIso,
+  };
+}
+
+async function fetchWpPosts(url: string): Promise<WpPost[]> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 25_000);
-  const res = await fetch(API_URL, {
+  const res = await fetch(url, {
     headers: FETCH_HEADERS,
     signal: controller.signal,
   });
   clearTimeout(timer);
+  if (!res.ok) throw new Error(`bdgovtjob.net HTTP ${res.status}`);
+  return (await res.json()) as WpPost[];
+}
 
-  if (!res.ok) {
-    throw new Error(`bdgovtjob.net HTTP ${res.status}`);
-  }
-
-  const posts = (await res.json()) as WpPost[];
+export async function scrapeBdGovtJob(now: Date = new Date()): Promise<{
+  jobs: JobCircular[];
+  fetched: number;
+}> {
+  const posts = await fetchWpPosts(GOVT_API_URL);
   const jobs: JobCircular[] = [];
   for (const post of posts) {
     const parsed = parseBdGovtJobPost(post, now);
     if (parsed) jobs.push(parsed);
   }
+  return { jobs, fetched: posts.length };
+}
 
+export async function scrapeBdGovtBankJobs(now: Date = new Date()): Promise<{
+  jobs: JobCircular[];
+  fetched: number;
+}> {
+  const posts = await fetchWpPosts(BANK_API_URL);
+  const jobs: JobCircular[] = [];
+  for (const post of posts) {
+    const parsed = parseBdGovtBankPost(post, now);
+    if (parsed) jobs.push(parsed);
+  }
   return { jobs, fetched: posts.length };
 }

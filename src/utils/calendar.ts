@@ -11,15 +11,23 @@ function escapeIcs(text: string): string {
 export function downloadJobIcs(job: JobCircular): void {
   if (!job.closingDate) return;
   const ymd = job.closingDate.replace(/-/g, '');
-  const gradesLabel = job.grades.map((g) => `${g}th`).join('/');
+  const isBank = job.category === 'bank_mto';
+  const trackLabel = isBank
+    ? job.isMto
+      ? 'Bank MTO/PO'
+      : 'Bank Job'
+    : `${job.grades.map((g) => `${g}th`).join('/')} Grade`;
   const postsSummary = job.matchingPosts
     .slice(0, 5)
-    .map((p) => `- ${p.title} (${p.grade}th Grade${p.salaryScale ? `, ${p.salaryScale}` : ''})`)
+    .map(
+      (p) =>
+        `- ${p.title} (${p.isMto ? 'MTO/PO' : p.grade ? `${p.grade}th Grade` : 'Bank'}${p.salaryScale ? `, ${p.salaryScale}` : ''})`
+    )
     .join('\n');
 
   const description = [
     `Organization: ${job.organization}`,
-    `Grade: ${gradesLabel} Grade`,
+    `Category: ${trackLabel}`,
     postsSummary ? `Posts:\n${postsSummary}` : '',
     `Circular: ${job.circularUrl}`,
     job.applyUrl ? `Apply Online: ${job.applyUrl}` : '',
@@ -36,7 +44,7 @@ export function downloadJobIcs(job: JobCircular): void {
     `UID:${job.id}@bd-govt-job-tracker`,
     `DTSTART;VALUE=DATE:${ymd}`,
     `DTEND;VALUE=DATE:${ymd}`,
-    `SUMMARY:${escapeIcs(`[Deadline] ${job.organization} (${gradesLabel} Grade)`)}`,
+    `SUMMARY:${escapeIcs(`[Deadline] ${job.organization} (${trackLabel})`)}`,
     `DESCRIPTION:${escapeIcs(description)}`,
     `URL:${job.applyUrl ?? job.circularUrl}`,
     'BEGIN:VALARM',
