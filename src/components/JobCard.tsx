@@ -7,6 +7,7 @@ import {
   ChevronUp,
   ExternalLink,
   FileText,
+  Image as ImageIcon,
   MessageSquare,
   Bell,
   Copy,
@@ -21,6 +22,7 @@ import {
 } from '../utils/date';
 import { downloadJobIcs } from '../utils/calendar';
 import { buildWhatsAppPreview } from '../utils/whatsappPreview';
+import { CircularModal } from './CircularModal';
 
 interface JobCardProps {
   job: JobCircular;
@@ -48,6 +50,11 @@ export function JobCard({
   const [expanded, setExpanded] = useState(false);
   const [showWaPreview, setShowWaPreview] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [viewerState, setViewerState] = useState<{
+    open: boolean;
+    page: number;
+    tab?: 'images' | 'pdf';
+  }>({ open: false, page: 0 });
 
   const days = getDaysRemaining(job.closingDate);
   const urgency = getUrgency(days);
@@ -292,8 +299,61 @@ export function JobCard({
         </div>
       )}
 
+      {/* Circular Thumbnail Strip (tap any page to inspect full screen in-app) */}
+      {job.circularImages && job.circularImages.length > 0 && (
+        <div className="mt-3 flex items-center gap-2 overflow-x-auto pb-1">
+          {job.circularImages.slice(0, 4).map((src, idx) => (
+            <button
+              key={src}
+              type="button"
+              onClick={() => setViewerState({ open: true, page: idx, tab: 'images' })}
+              className="group relative h-16 w-14 shrink-0 overflow-hidden rounded-lg border border-slate-700 bg-slate-950 hover:border-emerald-500"
+              title={`View circular page ${idx + 1}`}
+            >
+              <img
+                src={src}
+                alt={`Circular page ${idx + 1}`}
+                referrerPolicy="no-referrer"
+                loading="lazy"
+                className="h-full w-full object-cover opacity-90 transition group-hover:scale-105 group-hover:opacity-100"
+              />
+              <span className="absolute bottom-0.5 right-0.5 rounded bg-black/75 px-1 text-[9px] font-semibold text-white">
+                p.{idx + 1}
+              </span>
+            </button>
+          ))}
+          {job.circularImages.length > 4 && (
+            <button
+              type="button"
+              onClick={() => setViewerState({ open: true, page: 4, tab: 'images' })}
+              className="flex h-16 w-14 shrink-0 items-center justify-center rounded-lg border border-dashed border-slate-700 bg-slate-950/60 text-xs font-semibold text-emerald-300 hover:border-emerald-500"
+            >
+              +{job.circularImages.length - 4}
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Action Buttons */}
       <div className="mt-3.5 flex flex-wrap items-center gap-2">
+        {(job.circularImages?.length || job.pdfUrl) && (
+          <button
+            type="button"
+            onClick={() =>
+              setViewerState({
+                open: true,
+                page: 0,
+                tab: job.circularImages?.length ? 'images' : 'pdf',
+              })
+            }
+            className="inline-flex items-center gap-1.5 rounded-xl bg-sky-600/20 px-3 py-1.5 text-xs font-semibold text-sky-300 ring-1 ring-sky-500/40 hover:bg-sky-600/30"
+          >
+            <ImageIcon className="h-3.5 w-3.5" />
+            {job.circularImages?.length
+              ? `View Circular (${job.circularImages.length} ${job.circularImages.length === 1 ? 'pic' : 'pics'})`
+              : 'View PDF'}
+          </button>
+        )}
         {job.applyUrl && (
           <a
             href={job.applyUrl}
@@ -312,17 +372,16 @@ export function JobCard({
           className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-100 hover:bg-slate-700"
         >
           <FileText className="h-3.5 w-3.5" />
-          Circular
+          Source
         </a>
-        {job.pdfUrl && job.pdfUrl !== job.circularUrl && (
-          <a
-            href={job.pdfUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+        {job.pdfUrl && (
+          <button
+            type="button"
+            onClick={() => setViewerState({ open: true, page: 0, tab: 'pdf' })}
             className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-200 hover:bg-slate-700"
           >
             PDF
-          </a>
+          </button>
         )}
         {job.closingDate && (
           <button
@@ -364,6 +423,14 @@ export function JobCard({
             {waText}
           </pre>
         </div>
+      )}
+      {viewerState.open && (
+        <CircularModal
+          job={job}
+          initialPage={viewerState.page}
+          initialTab={viewerState.tab}
+          onClose={() => setViewerState({ open: false, page: 0 })}
+        />
       )}
     </article>
   );

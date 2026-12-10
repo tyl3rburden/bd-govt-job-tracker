@@ -45,6 +45,17 @@ export default defineConfig({
               },
             },
           },
+          {
+            urlPattern: /\/circulars\/.*\.jpg$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'circular-images-cache',
+              expiration: {
+                maxEntries: 60,
+                maxAgeSeconds: 60 * 60 * 24 * 30,
+              },
+            },
+          },
         ],
       },
     }),

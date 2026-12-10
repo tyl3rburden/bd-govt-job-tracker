@@ -16,6 +16,11 @@ import { mergeAndDeduplicateJobs } from './lib/dedupe.js';
 import { scrapeBdGovtJob } from './sources/bdgovtjob.js';
 import { scrapeTeletalk } from './sources/teletalk.js';
 import { scrapeBpsc } from './sources/bpsc.js';
+import {
+  getExistingRenderedPages,
+  pruneUnusedCircularImages,
+  renderPdfPagesToJpeg,
+} from './lib/pdf-ocr.js';
 import { evaluateNotifications, markNotificationSent } from './notify/rules.js';
 import {
   deliverWhatsAppMessage,
@@ -28,6 +33,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const DATA_DIR = resolve(ROOT, 'data');
 const PUBLIC_DATA_DIR = resolve(ROOT, 'public', 'data');
+const PUBLIC_CIRCULARS_DIR = resolve(ROOT, 'public', 'circulars');
 
 const JOBS_PATH = resolve(DATA_DIR, 'jobs.json');
 const STATE_PATH = resolve(DATA_DIR, 'state.json');
@@ -124,6 +130,29 @@ async function main(): Promise<void> {
   }
 
   const mergedJobs = sortJobsForDisplay(mergeAndDeduplicateJobs(incoming, existingJobs), now);
+
+  // Render preview images for PDF-only circulars (e.g. Teletalk/BPSC) when pdftoppm is available
+  for (const job of mergedJobs) {
+    if (job.pdfUrl && (!job.circularImages || job.circularImages.length === 0)) {
+      const rendered = await renderPdfPagesToJpeg(
+        job.pdfUrl,
+        PUBLIC_CIRCULARS_DIR,
+        job.id,
+        4
+      );
+      if (rendered.length > 0) {
+        job.circularImages = rendered;
+      } else {
+        const cachedImgs = await getExistingRenderedPages(PUBLIC_CIRCULARS_DIR, job.id);
+        if (cachedImgs.length > 0) job.circularImages = cachedImgs;
+      }
+    }
+  }
+  await pruneUnusedCircularImages(
+    PUBLIC_CIRCULARS_DIR,
+    mergedJobs.map((j) => j.id)
+  );
+
   const activeJobs = mergedJobs.filter((j) => {
     if (!j.closingDate) return true;
     const d = daysUntilDate(j.closingDate, now);

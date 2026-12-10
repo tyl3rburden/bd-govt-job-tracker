@@ -281,12 +281,23 @@ export function parseBdGovtJobPost(post: WpPost, now: Date = new Date()): JobCir
   }
 
   const circularImages: string[] = [];
-  $('#official-circular img').each((_, img) => {
-    const src = $(img).attr('src');
-    if (src && /^https?:\/\//i.test(src)) {
+  const seenImgs = new Set<string>();
+  const addImg = (rawSrc?: string) => {
+    const src = rawSrc?.trim();
+    if (!src || !/^https?:\/\//i.test(src)) return;
+    if (/logo|icon|avatar|badge|emoji/i.test(src)) return;
+    if (!seenImgs.has(src)) {
+      seenImgs.add(src);
       circularImages.push(src);
     }
-  });
+  };
+
+  $('#official-circular img').each((_, img) => addImg($(img).attr('src')));
+  if (circularImages.length === 0) {
+    $('.jc-media-figure-styled img, figure img').each((_, img) =>
+      addImg($(img).attr('src'))
+    );
+  }
 
   const nowIso = now.toISOString();
   return {
