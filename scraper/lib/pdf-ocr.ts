@@ -49,17 +49,24 @@ export async function isOcrAvailable(): Promise<boolean> {
 
 async function fetchPdfBuffer(pdfUrl: string): Promise<Buffer | null> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 25_000);
+  const timer = setTimeout(() => controller.abort(), 40_000);
   try {
     const res = await fetch(pdfUrl, {
       headers: { 'User-Agent': 'Mozilla/5.0 (compatible; BDGovtJobTracker/1.0)' },
       signal: controller.signal,
     });
-    if (!res.ok) return null;
+    if (!res.ok) {
+      console.warn(`    [PDF] HTTP ${res.status} fetching ${pdfUrl}`);
+      return null;
+    }
     const buf = Buffer.from(await res.arrayBuffer());
-    if (buf.length < 500 || buf.length > 20 * 1024 * 1024) return null;
+    if (buf.length < 500 || buf.length > 20 * 1024 * 1024) {
+      console.warn(`    [PDF] Skipped ${pdfUrl} (size ${buf.length} bytes)`);
+      return null;
+    }
     return buf;
-  } catch {
+  } catch (err) {
+    console.warn(`    [PDF] Fetch failed for ${pdfUrl}:`, err instanceof Error ? err.message : err);
     return null;
   } finally {
     clearTimeout(timer);
@@ -197,7 +204,7 @@ export async function renderPdfPagesToJpeg(
     await execFileAsync(
       'pdftoppm',
       ['-jpeg', '-r', '140', '-f', '1', '-l', String(maxPages), pdfPath, join(workDir, 'p')],
-      { timeout: 30_000 }
+      { timeout: 45_000 }
     );
 
     const rendered = (await readdir(workDir))
