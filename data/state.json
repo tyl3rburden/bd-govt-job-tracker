@@ -60,7 +60,8 @@
     },
     "bdgovtjob-5051": {
       "lastClosingDateNotified": "2026-12-13",
-      "newSentAt": "2026-12-11T05:33:54.224Z"
+      "newSentAt": "2026-12-11T05:33:54.224Z",
+      "remind2dSentAt": "2026-12-12T05:18:36.370Z"
     },
     "teletalk-1185-2026-12-23": {
       "lastClosingDateNotified": "2026-12-23",
@@ -80,6 +81,15 @@
     }
   },
   "recentLogs": [
+    {
+      "timestamp": "2026-12-12T05:18:36.370Z",
+      "type": "remind_2d",
+      "jobId": "bdgovtjob-5051",
+      "title": "চট্টগ্রাম বন্দর কর্তৃপক্ষ",
+      "closingDate": "2026-12-13",
+      "provider": "ntfy",
+      "status": "sent"
+    },
     {
       "timestamp": "2026-12-11T05:33:54.224Z",
       "type": "remind_7d",
